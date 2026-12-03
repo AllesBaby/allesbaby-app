@@ -4,6 +4,10 @@
     "title": "Startbrei aus einem Gemüse",
     "ageRecommendation": 5,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "1 milde Gemüsesorte nach Wahl (zum Beispiel Karotte, Pastinake, Kürbis oder Süßkartoffel)",
@@ -47,6 +51,10 @@
     "title": "Hirse-Möhren-Kartoffelbrei",
     "ageRecommendation": 5,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Karotte",
@@ -95,6 +103,10 @@
     "title": "Petersilienwurzel-Süßkartoffel-Brei mit Dinkel",
     "ageRecommendation": 5,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Petersilienwurzel",
@@ -145,6 +157,10 @@
     "title": "Pastinaken-Quinoa-Brei mit Orange",
     "ageRecommendation": 5,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Pastinake",
@@ -193,6 +209,10 @@
     "title": "Puten-Zucchini-Brei mit Süßkartoffel",
     "ageRecommendation": 5,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Zucchini",
@@ -241,6 +261,10 @@
     "title": "Hähnchen-Nudelbrei mit Schwarzwurzel und Karotte",
     "ageRecommendation": 5,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Dinkel-Vollkornnudeln (kleine Form)",
@@ -293,6 +317,10 @@
     "title": "Rindfleisch-Karotten-Brei mit Kartoffel",
     "ageRecommendation": 5,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Karotte",
@@ -341,6 +369,10 @@
     "title": "Kabeljau-Brokkoli-Brei mit Kartoffel",
     "ageRecommendation": 5,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Brokkoli",
@@ -388,6 +420,10 @@
     "title": "Lachs-Pastinaken-Brei mit Süßkartoffel",
     "ageRecommendation": 5,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Pastinake",
@@ -435,6 +471,10 @@
     "title": "Makrelen-Kürbis-Brei mit Kartoffel",
     "ageRecommendation": 5,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Speisekürbis, zum Beispiel Hokkaido oder Butternut",
@@ -481,6 +521,10 @@
     "title": "Herbstlicher Lamm-Kürbis-Brei",
     "ageRecommendation": 5,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Kürbis (Hokkaido oder Butternut)",
@@ -529,6 +573,10 @@
     "title": "Dinkelgrieß-Milchbrei mit Mango",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Kuhmilch, 3,5 % Fett (pasteurisiert)",
@@ -567,6 +615,10 @@
     "title": "Haferschmelz-Milchbrei mit Erdbeere und Banane",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Kuhmilch, 3,5 % Fett, oder Pre-Nahrung",
@@ -609,6 +661,10 @@
     "title": "Brombeer-Hirse-Milchbrei",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Kuhmilch, 3,5 % Fett (bei Allergierisiko HA-Nahrung)",
@@ -649,6 +705,10 @@
     "title": "Himbeer-Grießbrei aus Dinkel",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Kuhmilch, 3,5 % Fett (oder HA-Nahrung)",
@@ -687,6 +747,10 @@
     "title": "Mehrkorn-Milchbrei mit Birne",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Fünfkorn-Schmelzflocken (alternativ Hirse-Schmelzflocken)",
@@ -727,6 +791,10 @@
     "title": "Apfel-Hafer-Brei",
     "ageRecommendation": 7,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Haferflocken, zart",
@@ -767,6 +835,10 @@
     "title": "Melonen-Amarant-Brei",
     "ageRecommendation": 7,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Amarant-Körner (ersatzweise Reisflocken)",
@@ -809,6 +881,10 @@
     "title": "Himbeer-Hirse-Brei",
     "ageRecommendation": 7,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Hirseflocken, instant",
@@ -853,6 +929,10 @@
     "title": "Goldhirse-Pfirsich-Brei",
     "ageRecommendation": 7,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Hirseflocken, instant",
@@ -898,6 +978,10 @@
     "title": "Über-Nacht-Haferflocken mit Nektarine",
     "ageRecommendation": 12,
     "prepTime": "5 Minuten + 8 Stunden Quellzeit",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Haferflocken, zart",
@@ -944,6 +1028,10 @@
     "title": "Banane-Kiwi-Orangen-Smoothie",
     "ageRecommendation": 12,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Orangen (frisch gepresst)",
@@ -991,6 +1079,10 @@
     "title": "Kakao-Bananen-Drink mit Hafer",
     "ageRecommendation": 12,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Haferdrink ohne Zuckerzusatz (alternativ Kuhmilch 3,5 %)",
@@ -1035,6 +1127,10 @@
     "title": "Mango-Joghurt-Lassi",
     "ageRecommendation": 12,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Mango, vollreif (Fruchtfleisch)",
@@ -1075,6 +1171,10 @@
     "title": "Heidelbeer-Buchweizenbrei für alle",
     "ageRecommendation": 12,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Buchweizengrütze",
@@ -1124,6 +1224,10 @@
     "title": "Orangen-Quarkcreme mit gemahlener Mandel",
     "ageRecommendation": 12,
     "prepTime": "7 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Speisequark, 20 % Fett (oder Magerquark mit 2 EL Joghurt)",
@@ -1171,6 +1275,7 @@
     "title": "Dattel-Kakao-Creme zum Streichen",
     "ageRecommendation": 12,
     "prepTime": "5 Minuten",
+    "ergibt": "1 Glas",
     "ingredients": [
       {
         "name": "Mandelmus, hell",
@@ -1215,6 +1320,7 @@
     "title": "Birnen-Pfannkuchen-Stapel",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "ergibt": "9 Pfannkuchen",
     "ingredients": [
       {
         "name": "Dinkelmehl, Type 1050",
@@ -1246,7 +1352,7 @@
       },
       {
         "name": "Ceylon-Zimt",
-        "amount": "nach Bedarf"
+        "amount": "1 Prise"
       }
     ],
     "instructions": "1. Verrühre den Sojadrink mit dem geschroteten Leinsamen und lass die Mischung etwa 5 Minuten quellen. 2. Mische Mehl, Quinoa und Backpulver in einer Schüssel, gieße die Leinsamenmilch dazu und schlage alles mit dem Schneebesen zu einem glatten Teig. 3. Erhitze 1 TL Öl in einer beschichteten Pfanne. Gib pro Pfannkuchen 2 bis 3 EL Teig hinein und backe ihn bei mittlerer Hitze etwa 2 Minuten, bis die Unterseite goldbraun ist. Wenden und weitere 2 Minuten backen. 4. So nach und nach insgesamt 9 kleine Pfannkuchen ausbacken und dabei bei Bedarf das übrige Öl verwenden. 5. Die Birnen waschen, das Kerngehäuse mit einem Apfelausstecher entfernen und die Früchte in 9 Scheiben schneiden. Sind die Birnen noch fest, dämpfe die Scheiben 2 bis 3 Minuten. 6. Pfannkuchen und Birnenscheiben abwechselnd zu 3 Türmchen stapeln und nach Wunsch mit Zimt bestäuben.",
@@ -1277,6 +1383,7 @@
     "title": "Kerniges Roggen-Leinsamen-Brot",
     "ageRecommendation": 18,
     "prepTime": "10 Minuten + 45 Minuten Gehzeit + 45 Minuten Backzeit",
+    "ergibt": "1 Brot",
     "ingredients": [
       {
         "name": "Roggenvollkornmehl",
@@ -1331,6 +1438,10 @@
     "title": "Dreifarbiger Maisgrieß-Turm",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Vollmilch (3,5 % Fett)",
@@ -1379,6 +1490,10 @@
     "title": "Couscous-Zucchiniboote mit Käsehaube",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "kleine Zucchini (je etwa 150 g)",
@@ -1430,41 +1545,45 @@
     "title": "Zucchinihälften mit Puten-Möhren-Füllung",
     "ageRecommendation": 18,
     "prepTime": "15 Minuten + 25 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
-        "name": "kleine Zucchini (etwa 200 g)",
-        "amount": "1 Stück"
+        "name": "kleine Zucchini (je etwa 200 g)",
+        "amount": "3 Stück"
       },
       {
-        "name": "kleine Möhre",
-        "amount": "1 Stück"
+        "name": "kleine Möhren",
+        "amount": "3 Stück"
       },
       {
         "name": "gegarte Putenbrust (zum Beispiel Rest vom Vortag)",
-        "amount": "30 g"
+        "amount": "90 g"
       },
       {
         "name": "Sonnenblumenkerne, fein gehackt",
-        "amount": "1 TL"
+        "amount": "1 EL"
       },
       {
         "name": "Kräuterfrischkäse (Rahmstufe)",
-        "amount": "20 g"
+        "amount": "60 g"
       },
       {
         "name": "Gouda, fein gerieben",
-        "amount": "25 g"
+        "amount": "80 g"
       },
       {
         "name": "Pfeffer, mild",
         "amount": "1 Prise"
       },
       {
-        "name": "glatte Petersilie (1 Zweig)",
-        "amount": "1 Stück"
+        "name": "glatte Petersilie (Zweige)",
+        "amount": "3 Stück"
       }
     ],
-    "instructions": "1. Stell den Ofen auf 180 °C Ober-/Unterhitze ein. 2. Wasch die Zucchini, halbiere sie längs und löse das Fruchtfleisch mit einem Teelöffel heraus. Hack es klein und gib es in eine Schüssel. 3. Schäl die Möhre, raspel sie grob und schneide die Putenbrust in winzige Würfel. 4. Rühre Möhrenraspel, Putenwürfel, gehackte Sonnenblumenkerne und Frischkäse unter das Zucchinifleisch und würze ganz zart mit Pfeffer. 5. Verteil die Füllung auf die Zucchinihälften und setz sie in eine kleine Auflaufform; was übrig bleibt, kommt einfach daneben. 6. Streu den Gouda darüber und gare alles auf mittlerer Schiene rund 25 Minuten, bis die Zucchini weich ist. 7. Zupf die Petersilienblättchen ab, hack sie fein und streu sie vor dem Servieren über die etwas abgekühlten Zucchini.",
+    "instructions": "1. Stell den Ofen auf 180 °C Ober-/Unterhitze ein. 2. Wasch die Zucchini, halbiere sie längs und löse das Fruchtfleisch mit einem Teelöffel heraus. Hack es klein und gib es in eine Schüssel. 3. Schäl die Möhren, raspel sie grob und schneide die Putenbrust in winzige Würfel. 4. Rühre Möhrenraspel, Putenwürfel, gehackte Sonnenblumenkerne und Frischkäse unter das Zucchinifleisch und würze ganz zart mit Pfeffer. 5. Verteil die Füllung auf die Zucchinihälften und setz sie in eine Auflaufform; was übrig bleibt, kommt einfach daneben. 6. Streu den Gouda darüber und gare alles auf mittlerer Schiene rund 25 Minuten, bis die Zucchini weich ist. 7. Zupf die Petersilienblättchen ab, hack sie fein und streu sie vor dem Servieren über die etwas abgekühlten Zucchini.",
     "tips": [
       "Als Sättigungsbeilage passt eine kleine Portion Reis, für ein Kind reichen etwa 20 g Rohgewicht.",
       "Statt Aufschnitt verwendest du hier gegartes Putenfleisch: Wurst und Aufschnitt sind meist sehr salzig und enthalten oft Zusatzstoffe wie Nitritpökelsalz.",
@@ -1490,6 +1609,7 @@
     "title": "Buchweizen-Käsetaler mit Mandeln",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "ergibt": "10 Taler",
     "ingredients": [
       {
         "name": "Buchweizenmehl",
@@ -1517,7 +1637,7 @@
       },
       {
         "name": "Buchweizenmehl zum Ausrollen",
-        "amount": "nach Bedarf"
+        "amount": "2 EL"
       }
     ],
     "instructions": "1. Heiz den Backofen auf 200 °C Ober-/Unterhitze vor und belege ein Blech mit Backpapier. 2. Vermische Buchweizenmehl, gemahlene Mandeln und Backpulver in einer Schüssel. 3. Gib Frischkäse und Kräuter dazu und knete alles mit den Händen zügig zu einem glatten, geschmeidigen Teig. 4. Reib den Gouda fein. 5. Roll den Teig auf wenig Mehl etwa 2 cm dick aus und stich mit einem runden Ausstecher (etwa 6 cm) Taler aus. Knete die Reste neu zusammen, bis der Teig aufgebraucht ist, so erhältst du ungefähr 10 Stück. 6. Setz die Taler auf das Blech, bestreu sie mit dem Käse und back sie auf mittlerer Schiene in etwa 20 Minuten goldgelb. 7. Lass sie auf einem Gitter abkühlen; lauwarm schmecken sie besonders gut.",
@@ -1547,6 +1667,10 @@
     "title": "Buchweizen-Crêpes mit Blaubeer-Zimt-Quark",
     "ageRecommendation": 12,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Buchweizenmehl",
@@ -1620,37 +1744,41 @@
     "title": "Grüne Pastinakensuppe mit Rinderhack-Krümeln",
     "ageRecommendation": 12,
     "prepTime": "30 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Brokkoli",
-        "amount": "280 g"
+        "amount": "560 g"
       },
       {
-        "name": "Pastinake",
-        "amount": "1 Stück"
-      },
-      {
-        "name": "mehlig kochende Kartoffeln",
+        "name": "Pastinaken",
         "amount": "2 Stück"
       },
       {
-        "name": "kleine Zwiebel",
-        "amount": "1 Stück"
+        "name": "mehlig kochende Kartoffeln",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "kleine Zwiebeln",
+        "amount": "2 Stück"
       },
       {
         "name": "Rapsöl",
-        "amount": "2 EL"
+        "amount": "3 EL"
       },
       {
         "name": "Wasser oder ungesalzene Gemüsebrühe (selbst gekocht)",
-        "amount": "300 ml"
+        "amount": "600 ml"
       },
       {
         "name": "Rinderhackfleisch",
-        "amount": "110 g"
+        "amount": "220 g"
       }
     ],
-    "instructions": "1. Schäl die Zwiebel und würfle sie fein. Zerteil den Brokkoli in Röschen, schäl den Stiel und schneide ihn klein. Schäl Pastinake und Kartoffeln und schneide beides in ähnlich große Stücke. 2. Erwärm 1 EL Öl in einem Topf und dünste die Zwiebel darin glasig. 3. Gib Brokkoli und Pastinake dazu und lass sie etwa 2 Minuten mitdünsten, ohne dass sie braun werden. 4. Füg die Kartoffeln hinzu, gieß Wasser beziehungsweise Brühe an und bring alles zugedeckt zum Kochen. Bei mittlerer Hitze etwa 12 Minuten weich garen. 5. Brat in der Zwischenzeit das Hackfleisch im restlichen Öl in einer Pfanne krümelig an, bis es rundum durchgegart ist und kein Rosa mehr zu sehen ist. 6. Püriere das Gemüse im Topf fein. Ist die Suppe zu dick, rühre noch etwas heißes Wasser unter. 7. Füll die Suppe in Schälchen und streu die Hackkrümel darüber.",
+    "instructions": "1. Schäl die Zwiebel und würfle sie fein. Zerteil den Brokkoli in Röschen, schäl den Stiel und schneide ihn klein. Schäl Pastinaken und Kartoffeln und schneide beides in ähnlich große Stücke. 2. Erwärm 2 EL Öl in einem Topf und dünste die Zwiebel darin glasig. 3. Gib Brokkoli und Pastinaken dazu und lass sie etwa 2 Minuten mitdünsten, ohne dass sie braun werden. 4. Füg die Kartoffeln hinzu, gieß Wasser beziehungsweise Brühe an und bring alles zugedeckt zum Kochen. Bei mittlerer Hitze etwa 12 Minuten weich garen. 5. Brat in der Zwischenzeit das Hackfleisch im restlichen Öl in einer Pfanne krümelig an, bis es rundum durchgegart ist und kein Rosa mehr zu sehen ist. 6. Püriere das Gemüse im Topf fein. Ist die Suppe zu dick, rühre noch etwas heißes Wasser unter. 7. Füll die Suppe in Schälchen und streu die Hackkrümel darüber.",
     "tips": [
       "Die Kinderportion bleibt ungesalzen. Erwachsene salzen ihren Teller einfach bei Tisch nach.",
       "Rindfleisch liefert gut verfügbares Eisen; der Vitamin-C-reiche Brokkoli verbessert die Aufnahme zusätzlich.",
@@ -1680,6 +1808,10 @@
     "title": "Zimtige Apfelstück-Pfannkuchen",
     "ageRecommendation": 12,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "süß-säuerlicher Apfel (zum Beispiel Elstar oder Jonagold)",
@@ -1711,7 +1843,7 @@
       },
       {
         "name": "Apfelmark ohne Zuckerzusatz, zum Servieren",
-        "amount": "nach Bedarf"
+        "amount": "3 EL"
       }
     ],
     "instructions": "1. Schäl den Apfel, entferne das Kerngehäuse und schneide das Fruchtfleisch in ganz kleine Würfel. 2. Verquirl Ei, Buttermilch und Zimt in einer Schüssel, bis die Masse leicht schaumig ist. 3. Rühr Mehl und Mineralwasser unter und heb zum Schluss die Apfelwürfel unter den Teig. 4. Erhitz das Öl in einer großen Pfanne und gib den Teig in zwei Portionen hinein, einen großen und einen kleinen Pfannkuchen. 5. Back sie bei mittlerer Hitze 3 bis 4 Minuten, bis die Unterseite gebräunt und die Oberfläche gestockt ist, dreh sie um und lass sie weitere 2 Minuten garen. 6. Richte die Pfannkuchen an, gib einen Klecks Apfelmark dazu und schneide die Kinderportion in Streifen.",
@@ -1740,6 +1872,10 @@
     "title": "Quark-Spinat-Klößchen in Tomatensugo",
     "ageRecommendation": 12,
     "prepTime": "30 Minuten + 8 Stunden Abtropfzeit",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Magerquark",
@@ -1798,6 +1934,7 @@
     "title": "Weiche Möhren-Dinkel-Brotstangen",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 30 Minuten Gehzeit + 20 Minuten Backzeit",
+    "ergibt": "5 Brotstangen",
     "ingredients": [
       {
         "name": "Dinkelmehl Type 1050",
@@ -1854,6 +1991,7 @@
     "title": "Möhren-Apfel-Frischkäsecreme mit Schnittlauch",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten",
+    "ergibt": "1 Schälchen",
     "ingredients": [
       {
         "name": "Möhre (etwa 80 g)",
@@ -1902,6 +2040,10 @@
     "title": "Himbeer-Schmarrn aus der Pfanne",
     "ageRecommendation": 12,
     "prepTime": "20 Minuten + 10 Minuten Ruhezeit",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Eier (Größe M)",
@@ -1957,6 +2099,10 @@
     "title": "Lachs im Hirsemantel mit Möhren-Kartoffel-Stampf",
     "ageRecommendation": 12,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Möhren",
@@ -1984,7 +2130,7 @@
       },
       {
         "name": "Salatgurke in Scheiben, zum Servieren",
-        "amount": "nach Bedarf"
+        "amount": "½ Stück"
       }
     ],
     "instructions": "1. Schäl Möhren und Kartoffeln und schneide sie in grobe Stücke. Gare sie in einem Topf mit etwa 150 ml Wasser zugedeckt 12 bis 15 Minuten, bis sie weich sind, und nimm den Topf vom Herd. 2. Spül den Fisch kurz ab, tupf ihn trocken und taste ihn mit den Fingern sorgfältig nach Gräten ab. 3. Wälz das Filet in den Hirseflocken und drück sie gut an. 4. Erhitz das Öl in einer Pfanne und brat den Lachs bei mittlerer Hitze von jeder Seite etwa 3 bis 4 Minuten, bis er innen nicht mehr glasig ist und sich leicht zerpflücken lässt. 5. Gieß die Milch zum Gemüse und püriere beziehungsweise stampf alles zu einem cremigen Brei. 6. Richte Fisch und Püree an, leg ein paar Gurkenscheiben dazu und zerteil den Lachs für dein Kind in kleine Stücke.",
@@ -2013,34 +2159,38 @@
     "title": "Fischpflanzerl mit cremigem Blumenkohlmus",
     "ageRecommendation": 12,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Blumenkohl, frisch oder tiefgekühlt",
-        "amount": "380 g"
+        "amount": "570 g"
       },
       {
         "name": "Kabeljaufilet ohne Haut",
-        "amount": "100 g"
+        "amount": "150 g"
       },
       {
         "name": "Lachsfilet ohne Haut",
-        "amount": "90 g"
+        "amount": "140 g"
       },
       {
         "name": "Kartoffelpüree-Flocken (alternativ Hirseflocken, instant)",
-        "amount": "25 g"
+        "amount": "40 g"
       },
       {
-        "name": "Ei (Größe M)",
-        "amount": "1 Stück"
+        "name": "Eier (Größe M)",
+        "amount": "2 Stück"
       },
       {
         "name": "Rapsöl",
-        "amount": "1 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Vollmilch (3,5 % Fett)",
-        "amount": "50 ml"
+        "amount": "80 ml"
       },
       {
         "name": "Muskatnuss, frisch gerieben",
@@ -2048,10 +2198,10 @@
       },
       {
         "name": "glatte Petersilie (Zweige)",
-        "amount": "2 Stück"
+        "amount": "3 Stück"
       }
     ],
-    "instructions": "1. Teil den Blumenkohl in Röschen, wasch sie und gare sie in einem Topf mit etwa 100 ml ungesalzenem Wasser bei mittlerer Hitze rund 8 bis 10 Minuten weich. Vom Herd nehmen. 2. Tupf beide Fischfilets trocken, kontrollier sie gründlich auf Gräten und hack sie mit einem scharfen Messer sehr fein. 3. Verknete den Fisch mit den Flocken und dem Ei. Ist die Masse zu weich, gib noch einen Löffel Flocken dazu. 4. Form mit feuchten Händen 4 flache Frikadellen und brat sie im heißen Öl bei mittlerer Hitze von jeder Seite etwa 4 Minuten, bis sie innen durchgegart sind. 5. Gib Milch und Muskat zum Blumenkohl und püriere alles zu einem feinen Mus. 6. Hack die Petersilienblätter und streu sie über die angerichteten Frikadellen und das Mus.",
+    "instructions": "1. Teil den Blumenkohl in Röschen, wasch sie und gare sie in einem Topf mit etwa 150 ml ungesalzenem Wasser bei mittlerer Hitze rund 8 bis 10 Minuten weich. Vom Herd nehmen. 2. Tupf beide Fischfilets trocken, kontrollier sie gründlich auf Gräten und hack sie mit einem scharfen Messer sehr fein. 3. Verknete den Fisch mit den Flocken und den Eiern. Ist die Masse zu weich, gib noch einen Löffel Flocken dazu. 4. Form mit feuchten Händen 6 flache Frikadellen und brat sie im heißen Öl bei mittlerer Hitze von jeder Seite etwa 4 Minuten, bis sie innen durchgegart sind. 5. Gib Milch und Muskat zum Blumenkohl und püriere alles zu einem feinen Mus. 6. Hack die Petersilienblätter und streu sie über die angerichteten Frikadellen und das Mus.",
     "tips": [
       "Ganz ohne Salz und Pfeffer schmeckt das Gericht dank Fisch, Muskat und Petersilie trotzdem rund. Erwachsene würzen am Tisch nach.",
       "Muskat nur in Prisen verwenden, in größeren Mengen ist er für Kinder nicht geeignet.",
@@ -2079,18 +2229,22 @@
     "title": "Putenschnitzelchen mit Pastinaken-Spinat-Mus und Linsennudeln",
     "ageRecommendation": 18,
     "prepTime": "30 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Nudeln aus roten Linsen",
-        "amount": "65 g"
+        "amount": "130 g"
       },
       {
-        "name": "Pastinaken (etwa 200 g)",
-        "amount": "2 Stück"
+        "name": "Pastinaken (zusammen etwa 400 g)",
+        "amount": "4 Stück"
       },
       {
         "name": "Blattspinat, tiefgekühlt",
-        "amount": "180 g"
+        "amount": "360 g"
       },
       {
         "name": "Muskatnuss, frisch gerieben",
@@ -2098,22 +2252,22 @@
       },
       {
         "name": "Putenbrustfilet",
-        "amount": "170 g"
+        "amount": "340 g"
       },
       {
         "name": "Buchweizenmehl",
-        "amount": "2 EL"
+        "amount": "4 EL"
       },
       {
         "name": "Rapsöl",
-        "amount": "1 EL"
+        "amount": "2 EL"
       },
       {
         "name": "Crème fraîche",
-        "amount": "70 g"
+        "amount": "140 g"
       }
     ],
-    "instructions": "1. Koch die Linsennudeln in reichlich ungesalzenem Wasser nach Packungsangabe bissfest und gieß sie ab. 2. Schäl die Pastinaken, schneide sie klein und gare sie in 100 ml Wasser bei kleiner Hitze etwa 8 Minuten. Gib den gefrorenen Spinat dazu und lass alles weitere 3 bis 4 Minuten garen. 3. Klopf das Putenfilet zwischen Frischhaltefolie etwas flacher und wende es im Buchweizenmehl. 4. Brat es im heißen Öl von jeder Seite etwa 3 bis 4 Minuten, bis das Fleisch innen weiß und durchgegart ist. 5. Würz das Gemüse mit Muskat und püriere es fein. 6. Misch die Crème fraîche locker unter die warmen Nudeln. 7. Richte Mus, Nudeln und Schnitzel zusammen an und schneide das Fleisch für dein Kind in kleine Stücke.",
+    "instructions": "1. Koch die Linsennudeln in reichlich ungesalzenem Wasser nach Packungsangabe bissfest und gieß sie ab. 2. Schäl die Pastinaken, schneide sie klein und gare sie in 200 ml Wasser bei kleiner Hitze etwa 8 Minuten. Gib den gefrorenen Spinat dazu und lass alles weitere 3 bis 4 Minuten garen. 3. Klopf die Putenfilets zwischen Frischhaltefolie etwas flacher und wende sie im Buchweizenmehl. 4. Brat sie im heißen Öl von jeder Seite etwa 3 bis 4 Minuten, bis das Fleisch innen weiß und durchgegart ist. 5. Würz das Gemüse mit Muskat und püriere es fein. 6. Misch die Crème fraîche locker unter die warmen Nudeln. 7. Richte Mus, Nudeln und Schnitzel zusammen an und schneide das Fleisch für dein Kind in kleine Stücke.",
     "tips": [
       "Nudeln aus Hülsenfrüchten verhalten sich anders als Weizennudeln: Sie garen schneller, schäumen stärker und werden schnell weich, probier deshalb rechtzeitig.",
       "Hülsenfrüchte und Fleisch ergänzen sich in ihrem Eiweißprofil, sodass der Körper das Eiweiß aus der Kombination besonders gut verwerten kann.",
@@ -2141,6 +2295,10 @@
     "title": "Bunte Ofen-Gemüsestäbchen mit Tomatenquark",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 25 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "gelbe Möhren",
@@ -2214,37 +2372,41 @@
     "title": "Panierte Kohlrabitaler mit Romanesco-Stampf",
     "ageRecommendation": 18,
     "prepTime": "35 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "mehlig kochende Kartoffeln",
-        "amount": "260 g"
+        "amount": "520 g"
       },
       {
         "name": "Romanesco-Röschen, frisch oder TK (alternativ Brokkoli)",
-        "amount": "240 g"
+        "amount": "480 g"
       },
       {
-        "name": "Kohlrabi, etwa 350 g (alternativ Knollensellerie)",
-        "amount": "1 Stück"
+        "name": "Kohlrabi, je etwa 350 g (alternativ Knollensellerie)",
+        "amount": "2 Stück"
       },
       {
-        "name": "Ei (Größe M)",
-        "amount": "1 Stück"
+        "name": "Eier (Größe M)",
+        "amount": "2 Stück"
       },
       {
         "name": "Semmelbrösel",
-        "amount": "35 g"
+        "amount": "70 g"
       },
       {
         "name": "Rapsöl",
-        "amount": "2 EL"
+        "amount": "3 EL"
       },
       {
         "name": "Pfeffer (nur für Erwachsene)",
-        "amount": "nach Bedarf"
+        "amount": "1 Prise"
       }
     ],
-    "instructions": "1. Schäl die Kartoffeln, viertle sie und gare sie in einem großen Topf in etwa 300 ml ungesalzenem Wasser zugedeckt rund 12 Minuten. 2. Teil den Romanesco in Röschen, gib sie zu den Kartoffeln und lass alles weitere 8 Minuten köcheln. 3. Schäl in der Zwischenzeit den Kohlrabi und schneide ihn in 5 etwa 1 cm dicke Scheiben (Reste eignen sich für Rohkost oder Suppe). Gare die Scheiben 4 bis 5 Minuten in kochendem Wasser vor und lass sie abtropfen. 4. Verquirl das Ei in einem tiefen Teller, füll die Semmelbrösel in einen zweiten. Zieh die Kohlrabischeiben erst durchs Ei, dann durch die Brösel. 5. Brat die Taler im heißen Öl bei mittlerer Hitze von jeder Seite etwa 4 Minuten goldbraun. 6. Stampf Kartoffeln und Romanesco grob, oder püriere einen Teil, wenn dein Kind es feiner mag. 7. Richte Stampf und Kohlrabitaler an. Erwachsene pfeffern und salzen bei Tisch nach.",
+    "instructions": "1. Schäl die Kartoffeln, viertle sie und gare sie in einem großen Topf in etwa 600 ml ungesalzenem Wasser zugedeckt rund 12 Minuten. 2. Teil den Romanesco in Röschen, gib sie zu den Kartoffeln und lass alles weitere 8 Minuten köcheln. 3. Schäl in der Zwischenzeit die Kohlrabi und schneide sie in 10 etwa 1 cm dicke Scheiben (Reste eignen sich für Rohkost oder Suppe). Gare die Scheiben 4 bis 5 Minuten in kochendem Wasser vor und lass sie abtropfen. 4. Verquirl die Eier in einem tiefen Teller, füll die Semmelbrösel in einen zweiten. Zieh die Kohlrabischeiben erst durchs Ei, dann durch die Brösel. 5. Brat die Taler im heißen Öl bei mittlerer Hitze von jeder Seite etwa 4 Minuten goldbraun. 6. Stampf Kartoffeln und Romanesco grob, oder püriere einen Teil, wenn dein Kind es feiner mag. 7. Richte Stampf und Kohlrabitaler an. Erwachsene pfeffern und salzen bei Tisch nach.",
     "tips": [
       "Durch das kurze Vorgaren wird der Kohlrabi innen schön zart, ohne dass die Panade zu dunkel wird, wichtig für Kinder, die noch nicht kräftig kauen.",
       "Die Panade mit Ei muss vollständig durchgebraten sein; brat die Taler daher bei mittlerer Hitze und nicht zu heiß.",
@@ -2270,6 +2432,7 @@
     "title": "Haselnuss-Quarkbrötchen mit Dinkel",
     "ageRecommendation": 12,
     "prepTime": "20 Minuten + 75 Minuten Gehzeit + 20 Minuten Backzeit",
+    "ergibt": "12 Brötchen",
     "ingredients": [
       {
         "name": "Dinkelmehl Type 1050",
@@ -2327,6 +2490,10 @@
     "title": "Cremiger Mandel-Joghurt mit Banane",
     "ageRecommendation": 12,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Joghurt nach griechischer Art (10 % Fett)",
@@ -2373,6 +2540,10 @@
     "title": "Hirse-Milchbrei mit warmem Himbeerspiegel",
     "ageRecommendation": 12,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Goldhirse",
@@ -2420,6 +2591,7 @@
     "title": "Süßkartoffel-Apfel-Muffins mit Mandeln",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 25 Minuten Backzeit",
+    "ergibt": "12 Muffins",
     "ingredients": [
       {
         "name": "Süßkartoffel, gegart (gut vom Vortag)",
@@ -2487,6 +2659,7 @@
     "title": "Bananen-Zucchini-Waffeln aus Dinkelmehl",
     "ageRecommendation": 12,
     "prepTime": "25 Minuten",
+    "ergibt": "6 Waffeln",
     "ingredients": [
       {
         "name": "Dinkelmehl Type 1050",
@@ -2546,6 +2719,7 @@
     "title": "Möhren-Apfel-Haferplätzchen",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "ergibt": "15 Plätzchen",
     "ingredients": [
       {
         "name": "Möhre (etwa 80 g)",
@@ -2591,30 +2765,34 @@
     "title": "Blumenkohl-Hafer-Bratlinge mit Schnittlauchsauce",
     "ageRecommendation": 24,
     "prepTime": "35 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "vorwiegend festkochende Kartoffeln",
-        "amount": "320 g"
+        "amount": "640 g"
       },
       {
         "name": "Blumenkohl",
-        "amount": "140 g"
+        "amount": "280 g"
       },
       {
         "name": "zarte Haferflocken",
-        "amount": "45 g"
+        "amount": "90 g"
       },
       {
         "name": "Magerquark",
-        "amount": "30 g"
+        "amount": "60 g"
       },
       {
-        "name": "Ei (Größe L)",
-        "amount": "1 Stück"
+        "name": "Eier (Größe L)",
+        "amount": "2 Stück"
       },
       {
         "name": "Semmelbrösel",
-        "amount": "20 g"
+        "amount": "40 g"
       },
       {
         "name": "Muskatnuss, frisch gerieben",
@@ -2626,22 +2804,22 @@
       },
       {
         "name": "Rapsöl",
-        "amount": "2 EL"
+        "amount": "3 EL"
       },
       {
         "name": "Doppelrahmfrischkäse",
-        "amount": "50 g"
+        "amount": "100 g"
       },
       {
         "name": "Vollmilch (3,5 % Fett)",
-        "amount": "110 ml"
+        "amount": "220 ml"
       },
       {
         "name": "Schnittlauchhalme",
-        "amount": "8 Stück"
+        "amount": "16 Stück"
       }
     ],
-    "instructions": "1. Schäl die Kartoffeln, halbiere größere Exemplare und koch sie in ungesalzenem Wasser zugedeckt etwa 20 Minuten weich. Abgießen und kurz ausdampfen lassen. 2. Raspel den gewaschenen Blumenkohl auf der feinen Reibe oder zerkleinere ihn im Blitzhacker. 3. Verknete ihn mit Haferflocken, Quark, Ei und Semmelbröseln, würze mit Muskat und der Prise Salz und lass die Masse 5 Minuten ziehen. 4. Form daraus 4 flache Bratlinge und brat sie im heißen Öl bei mittlerer Hitze von beiden Seiten je 4 bis 5 Minuten goldbraun und durch. 5. Schneide den Schnittlauch in feine Röllchen. 6. Püriere Frischkäse und Milch schaumig, erhitz die Mischung in einem kleinen Topf und lass sie etwa 3 Minuten leise köcheln. Rühr zum Schluss den Schnittlauch und eine Prise Muskat ein. 7. Richte Kartoffeln, Bratlinge und Sauce zusammen an. Erwachsene würzen ihre Portion bei Tisch mit Salz und Pfeffer nach.",
+    "instructions": "1. Schäl die Kartoffeln, halbiere größere Exemplare und koch sie in ungesalzenem Wasser zugedeckt etwa 20 Minuten weich. Abgießen und kurz ausdampfen lassen. 2. Raspel den gewaschenen Blumenkohl auf der feinen Reibe oder zerkleinere ihn im Blitzhacker. 3. Verknete ihn mit Haferflocken, Quark, Eiern und Semmelbröseln, würze mit Muskat und der Prise Salz und lass die Masse 5 Minuten ziehen. 4. Form daraus 8 flache Bratlinge und brat sie im heißen Öl bei mittlerer Hitze von beiden Seiten je 4 bis 5 Minuten goldbraun und durch. 5. Schneide den Schnittlauch in feine Röllchen. 6. Püriere Frischkäse und Milch schaumig, erhitz die Mischung in einem Topf und lass sie etwa 3 Minuten leise köcheln. Rühr zum Schluss den Schnittlauch und eine Prise Muskat ein. 7. Richte Kartoffeln, Bratlinge und Sauce zusammen an. Erwachsene würzen ihre Portion bei Tisch mit Salz und Pfeffer nach.",
     "tips": [
       "Die Bratlinge lassen sich gut vorbereiten: Gebraten und ausgekühlt halten sie sich einen Tag im Kühlschrank und schmecken auch kalt als Fingerfood.",
       "Statt Blumenkohl kannst du Brokkoli oder Zucchini verwenden; Zucchini vorher gut ausdrücken, sonst wird die Masse zu nass.",
@@ -2667,41 +2845,45 @@
     "title": "Dinkelspaghetti mit Zucchininudeln und Lachs",
     "ageRecommendation": 24,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Dinkel-Vollkornspaghetti",
-        "amount": "65 g"
-      },
-      {
-        "name": "Zucchini (etwa 330 g)",
-        "amount": "2 Stück"
-      },
-      {
-        "name": "frisches Lachsfilet ohne Haut",
         "amount": "130 g"
       },
       {
+        "name": "Zucchini (zusammen etwa 660 g)",
+        "amount": "4 Stück"
+      },
+      {
+        "name": "frisches Lachsfilet ohne Haut",
+        "amount": "260 g"
+      },
+      {
         "name": "Vollmilch (3,5 % Fett)",
-        "amount": "100 ml"
+        "amount": "200 ml"
       },
       {
         "name": "junger Gouda, gerieben",
-        "amount": "60 g"
+        "amount": "100 g"
       },
       {
         "name": "Kirschtomaten",
-        "amount": "2 Stück"
+        "amount": "4 Stück"
       },
       {
         "name": "Schnittlauchhalme",
-        "amount": "6 Stück"
+        "amount": "10 Stück"
       },
       {
         "name": "Pfeffer (nur für Erwachsene)",
-        "amount": "nach Bedarf"
+        "amount": "1 Prise"
       }
     ],
-    "instructions": "1. Gare die Spaghetti in reichlich ungesalzenem Wasser nach Packungsangabe, meist etwa 8 Minuten. 2. Schneide die gewaschenen Zucchini mit dem Spiralschneider oder Sparschäler in lange, dünne Streifen. 3. Tupf das Lachsfilet trocken, prüf es auf Gräten und schneide es in kleine Würfel. Viertle die Tomaten und schneide den Schnittlauch in Röllchen. 4. Gib die Zucchinistreifen in der letzten Minute zu den Spaghetti, gieß dann alles ab und gib es zurück in den Topf. 5. Gieß die Milch dazu, leg die Lachswürfel hinein und lass alles bei kleiner Hitze 4 bis 5 Minuten sanft ziehen, bis der Fisch nicht mehr glasig ist. 6. Rühr den Gouda unter, bis er geschmolzen ist, und heb Tomaten und Schnittlauch unter. 7. Verteil die Pasta auf Teller und schneide sie für dein Kind etwas kleiner. Erwachsene würzen bei Tisch nach.",
+    "instructions": "1. Gare die Spaghetti in reichlich ungesalzenem Wasser nach Packungsangabe, meist etwa 8 Minuten. 2. Schneide die gewaschenen Zucchini mit dem Spiralschneider oder Sparschäler in lange, dünne Streifen. 3. Tupf die Lachsfilets trocken, prüf sie auf Gräten und schneide sie in kleine Würfel. Viertle die Tomaten und schneide den Schnittlauch in Röllchen. 4. Gib die Zucchinistreifen in der letzten Minute zu den Spaghetti, gieß dann alles ab und gib es zurück in den Topf. 5. Gieß die Milch dazu, leg die Lachswürfel hinein und lass alles bei kleiner Hitze 4 bis 5 Minuten sanft ziehen, bis der Fisch nicht mehr glasig ist. 6. Rühr den Gouda unter, bis er geschmolzen ist, und heb Tomaten und Schnittlauch unter. 7. Verteil die Pasta auf Teller und schneide sie für dein Kind etwas kleiner. Erwachsene würzen bei Tisch nach.",
     "tips": [
       "Statt Räucherlachs gart hier frischer Lachs direkt in der Sauce: Räucherfisch ist sehr salzig und kann Listerien enthalten, deshalb ist er für kleine Kinder ungeeignet.",
       "Kirschtomaten für Kleinkinder immer vierteln, ganz können sie die Atemwege blockieren.",
@@ -2726,6 +2908,10 @@
     "title": "Süßkartoffelscheiben aus dem Toaster mit Gurken-Paprika-Quark",
     "ageRecommendation": 24,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "kleine Süßkartoffel (etwa 140 g)",
@@ -2782,6 +2968,7 @@
     "title": "Bunte Paprika-Gouda-Muffins",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 25 Minuten Backzeit",
+    "ergibt": "6 Muffins",
     "ingredients": [
       {
         "name": "gelbe Paprikaschote",
@@ -2851,6 +3038,10 @@
     "title": "Ananas-Kokos-Joghurtcreme",
     "ageRecommendation": 12,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "frische, reife Ananas (1 Scheibe, etwa 80 g)",
@@ -2894,26 +3085,30 @@
     "title": "Pesto-Tortellini-Salat mit Mozzarella-Perlen",
     "ageRecommendation": 24,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "vegetarische Tortellini (Käsefüllung)",
-        "amount": "90 g"
+        "amount": "220 g"
       },
       {
         "name": "reife Kirschtomaten",
-        "amount": "180 g"
+        "amount": "450 g"
       },
       {
         "name": "Mozzarella-Perlen (Mini-Kugeln)",
-        "amount": "120 g"
+        "amount": "250 g"
       },
       {
         "name": "grünes Basilikum-Pesto",
-        "amount": "2 EL"
+        "amount": "5 EL"
       },
       {
         "name": "Pinienkerne",
-        "amount": "1,5 EL"
+        "amount": "4 EL"
       },
       {
         "name": "Pfeffer, frisch gemahlen",
@@ -2946,6 +3141,10 @@
     "title": "Curry-Dinkelpfannküchlein mit Petersilienquark",
     "ageRecommendation": 24,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Dinkelmehl Type 1050",
@@ -3013,6 +3212,10 @@
     "title": "Bananenblüte mit Zimt-Mandel-Joghurt",
     "ageRecommendation": 24,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "reife Banane mit braunen Punkten",
@@ -3059,46 +3262,50 @@
     "title": "Grünkern-Möhren-Bratlinge mit Avocadodip",
     "ageRecommendation": 24,
     "prepTime": "35 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Grünkernschrot",
-        "amount": "85 g"
+        "amount": "170 g"
       },
       {
         "name": "salzarme Gemüsebrühe",
-        "amount": "240 ml"
+        "amount": "480 ml"
       },
       {
         "name": "Möhren",
-        "amount": "110 g"
+        "amount": "220 g"
       },
       {
-        "name": "Schalotte",
-        "amount": "1 Stück"
+        "name": "Schalotten",
+        "amount": "2 Stück"
       },
       {
         "name": "Rapsöl",
-        "amount": "3 EL"
+        "amount": "5 EL"
       },
       {
         "name": "Haferflocken, zart",
-        "amount": "1 EL"
-      },
-      {
-        "name": "Ei (Größe L)",
-        "amount": "1 Stück"
-      },
-      {
-        "name": "Parmesan, fein gerieben",
-        "amount": "20 g"
-      },
-      {
-        "name": "Petersilie, gehackt",
         "amount": "2 EL"
       },
       {
+        "name": "Eier (Größe L)",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Parmesan, fein gerieben",
+        "amount": "40 g"
+      },
+      {
+        "name": "Petersilie, gehackt",
+        "amount": "4 EL"
+      },
+      {
         "name": "milder Senf",
-        "amount": "½ TL"
+        "amount": "1 TL"
       },
       {
         "name": "Muskatnuss, frisch gerieben",
@@ -3109,15 +3316,15 @@
         "amount": "1 Prise"
       },
       {
-        "name": "kleine reife Avocado",
-        "amount": "1 Stück"
+        "name": "kleine reife Avocados",
+        "amount": "2 Stück"
       },
       {
         "name": "Zitronensaft",
-        "amount": "1 EL"
+        "amount": "2 EL"
       }
     ],
-    "instructions": "1. Koche den Grünkernschrot in der Brühe auf, reduziere dann die Hitze und lass ihn mit Deckel etwa 15 Minuten ausquellen. Rühre zwischendurch um, damit nichts ansetzt. Danach etwas abkühlen lassen. 2. Schäle die Möhren und raspel sie fein. Würfle die Schalotte klein und dünste sie in 1 EL Öl rund 2 Minuten glasig; anschließend vom Herd ziehen. 3. Vermenge Grünkern, Möhrenraspel, Schalotte, Haferflocken, Ei, Parmesan, Petersilie und Senf zu einer formbaren Masse. Mit Muskat und wenig Pfeffer würzen. 4. Für den Dip das Avocadofruchtfleisch aus der Schale löffeln, mit der Gabel cremig drücken und den Zitronensaft untermischen. 5. Erhitze das restliche Öl in einer großen Pfanne. Forme aus der Masse etwa 5 flache Bratlinge, drück sie in der Pfanne leicht an und brate sie pro Seite etwa 3 bis 4 Minuten, bis sie goldbraun und innen durchgegart sind. Danach kurz auf ein Küchenpapier legen. 6. Serviere die Bratlinge mit dem Avocadodip.",
+    "instructions": "1. Koche den Grünkernschrot in der Brühe auf, reduziere dann die Hitze und lass ihn mit Deckel etwa 15 Minuten ausquellen. Rühre zwischendurch um, damit nichts ansetzt. Danach etwas abkühlen lassen. 2. Schäle die Möhren und raspel sie fein. Würfle die Schalotten klein und dünste sie in 1 EL Öl rund 2 Minuten glasig; anschließend vom Herd ziehen. 3. Vermenge Grünkern, Möhrenraspel, Schalotte, Haferflocken, Ei, Parmesan, Petersilie und Senf zu einer formbaren Masse. Mit Muskat und wenig Pfeffer würzen. 4. Für den Dip das Avocadofruchtfleisch aus der Schale löffeln, mit der Gabel cremig drücken und den Zitronensaft untermischen. 5. Erhitze das restliche Öl in einer großen Pfanne. Forme aus der Masse etwa 10 flache Bratlinge, drück sie in der Pfanne leicht an und brate sie pro Seite etwa 3 bis 4 Minuten, bis sie goldbraun und innen durchgegart sind. Danach kurz auf ein Küchenpapier legen. 6. Serviere die Bratlinge mit dem Avocadodip.",
     "tips": [
       "Für kleine Hände kannst du die Bratlinge in Streifen schneiden, so lassen sie sich gut greifen und in den Dip tunken.",
       "Parmesan und Brühe bringen schon Würze mit, deshalb kommt kein zusätzliches Salz hinein. Erwachsene salzen bei Tisch nach.",
@@ -3145,6 +3352,7 @@
     "title": "Hafer-Walnuss-Bananenbrot",
     "ageRecommendation": 24,
     "prepTime": "15 Minuten + 40 Minuten Backzeit",
+    "ergibt": "1 Kastenbrot",
     "ingredients": [
       {
         "name": "sehr reife Bananen",
@@ -3211,18 +3419,22 @@
     "title": "Seelachs-Möhrenspaghetti auf Quinoa",
     "ageRecommendation": 24,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Seelachsfilet (ohne Haut)",
-        "amount": "200 g"
+        "amount": "300 g"
       },
       {
         "name": "große Möhren",
-        "amount": "3 Stück"
+        "amount": "4 Stück"
       },
       {
         "name": "Quinoa",
-        "amount": "75 g"
+        "amount": "110 g"
       },
       {
         "name": "Schalotte",
@@ -3230,15 +3442,15 @@
       },
       {
         "name": "Rapsöl",
-        "amount": "1,5 EL"
+        "amount": "2 EL"
       },
       {
         "name": "Frischkäse (Doppelrahmstufe)",
-        "amount": "90 g"
+        "amount": "140 g"
       },
       {
         "name": "salzarme, glutenfreie Gemüsebrühe",
-        "amount": "130 ml"
+        "amount": "200 ml"
       },
       {
         "name": "Muskatnuss, frisch gerieben",
@@ -3250,7 +3462,7 @@
       },
       {
         "name": "Parmesan, gerieben (optional)",
-        "amount": "1 EL"
+        "amount": "1,5 EL"
       }
     ],
     "instructions": "1. Spül die Quinoa in einem feinen Sieb unter fließendem Wasser kräftig ab, damit die Bitterstoffe verschwinden, und gare sie dann ohne Salz laut Packung weich. 2. Schäle die Möhren und zieh sie mit dem Spiralschneider oder Sparschäler zu langen, dünnen Bändern. Die Schalotte fein würfeln. 3. Tupf den Fisch trocken, taste ihn mit den Fingern auf Gräten ab und schneide ihn in mundgerechte Streifen. 4. Erhitze das Öl in einer Pfanne und brate die Fischstreifen etwa 2 Minuten von allen Seiten an. Gib die Schalotte dazu und rühre anschließend den Frischkäse ein. 5. Gieß die Brühe an, leg die Möhrenbänder hinein und lass alles bei kleiner Hitze rund 6 bis 7 Minuten sanft köcheln, bis die Möhren weich sind und der Fisch durchgegart ist und leicht zerfällt. Mit Muskat und wenig Pfeffer würzen. 6. Verteile die Quinoa auf Teller, gib Fisch und Möhren darauf und streu nach Wunsch etwas Parmesan darüber.",
@@ -3281,30 +3493,34 @@
     "title": "Bunter Thunfisch-Gemüse-Salat mit Eivierteln",
     "ageRecommendation": 24,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "ingredients": [
       {
-        "name": "Thunfisch im eigenen Saft (Dose, abgetropft)",
-        "amount": "90 g"
+        "name": "Thunfisch im eigenen Saft",
+        "amount": "2 Dosen (je etwa 90 g abgetropft)"
       },
       {
-        "name": "Ei (Größe L)",
-        "amount": "1 Stück"
+        "name": "Eier (Größe L)",
+        "amount": "2 Stück"
       },
       {
         "name": "Kirschtomaten",
-        "amount": "180 g"
+        "amount": "360 g"
       },
       {
         "name": "Salatgurke",
-        "amount": "130 g"
+        "amount": "260 g"
       },
       {
         "name": "rote Paprikaschote",
-        "amount": "½ Stück"
+        "amount": "1 Stück"
       },
       {
         "name": "Gemüsemais (Dose, abgespült)",
-        "amount": "3 EL"
+        "amount": "6 EL"
       },
       {
         "name": "Schalotte",
@@ -3312,18 +3528,18 @@
       },
       {
         "name": "Zitronensaft oder milder Walnussessig",
-        "amount": "1,5 EL"
+        "amount": "3 EL"
       },
       {
         "name": "mildes Olivenöl",
-        "amount": "1 EL"
+        "amount": "2 EL"
       },
       {
         "name": "Pfeffer",
         "amount": "1 Prise"
       }
     ],
-    "instructions": "1. Koch das Ei etwa 10 Minuten, bis Eiweiß und Eigelb vollständig fest sind, schreck es kalt ab und lass es abkühlen. 2. Wasch Tomaten, Gurke und Paprika. Viertel die Tomaten, schneide Gurke und entkernte Paprika in kleine Würfel. Die Schalotte schälen und sehr fein würfeln. 3. Lass den Mais in einem Sieb gut abtropfen und zerpflück den Thunfisch mit einer Gabel. 4. Gib Gemüse, Mais und Thunfisch in eine Schüssel. Verrühre Öl, Zitronensaft oder Essig und eine Prise Pfeffer und mische das Dressing unter. 5. Pell das Ei, schneide es in Viertel und setz es obenauf. Als Beilage passt fein gemahlenes Vollkornbrot, dünn mit Frischkäse bestrichen.",
+    "instructions": "1. Koch die Eier etwa 10 Minuten, bis Eiweiß und Eigelb vollständig fest sind, schreck sie kalt ab und lass sie abkühlen. 2. Wasch Tomaten, Gurke und Paprika. Viertel die Tomaten, schneide Gurke und entkernte Paprika in kleine Würfel. Die Schalotte schälen und sehr fein würfeln. 3. Lass den Mais in einem Sieb gut abtropfen und zerpflück den Thunfisch mit einer Gabel. 4. Gib Gemüse, Mais und Thunfisch in eine Schüssel. Verrühre Öl, Zitronensaft oder Essig und eine Prise Pfeffer und mische das Dressing unter. 5. Pell die Eier, schneide sie in Viertel und setz sie obenauf. Als Beilage passt fein gemahlenes Vollkornbrot, dünn mit Frischkäse bestrichen.",
     "tips": [
       "Thunfisch kann Quecksilber enthalten. Biete ihn Kleinkindern deshalb nur gelegentlich und in kleinen Mengen an; als Alternative eignet sich gegarter, zerpflückter Lachs oder Seelachs. Achte beim Kauf auf Siegel für nachhaltige Fischerei.",
       "Thunfisch im eigenen Saft enthält weniger Fett als in Öl eingelegter; das Dressing liefert ausreichend hochwertiges Öl.",
@@ -3347,6 +3563,7 @@
     "title": "Süßkartoffel-Waffelsticks",
     "ageRecommendation": 6,
     "prepTime": "25 Minuten",
+    "ergibt": "4 Waffeln",
     "ingredients": [
       {
         "name": "Süßkartoffel, roh (ergibt etwa 100 g weiches Mus)",
@@ -3397,6 +3614,7 @@
     "title": "Bananen-Haferwaffeln ohne Ei",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten",
+    "ergibt": "3 Waffeln",
     "ingredients": [
       {
         "name": "reife Banane",
@@ -3446,6 +3664,7 @@
     "title": "Kürbis-Erbsen-Waffelstreifen",
     "ageRecommendation": 6,
     "prepTime": "20 Minuten",
+    "ergibt": "4 Waffeln",
     "ingredients": [
       {
         "name": "Hokkaido- oder Butternutkürbis, gedämpft und zerdrückt",
@@ -3494,6 +3713,7 @@
     "title": "Dinkel-Apfel-Waffeln mit Mandelmus",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten",
+    "ergibt": "3 Waffeln",
     "ingredients": [
       {
         "name": "süßlicher Apfel, fein gerieben",
@@ -3543,6 +3763,7 @@
     "title": "Saftige Zucchini-Vollkornwaffeln",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten",
+    "ergibt": "4 Waffeln",
     "ingredients": [
       {
         "name": "Zucchini, fein geraspelt und ausgedrückt",
@@ -3592,6 +3813,7 @@
     "title": "Apfelmus-Grieß-Waffeln",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 10 Minuten Quellzeit",
+    "ergibt": "4 Waffeln",
     "ingredients": [
       {
         "name": "Apfelmark ohne Zuckerzusatz",
@@ -3646,6 +3868,10 @@
     "title": "Linsen-Süßkartoffel-Sticks",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten + 15 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "rote Linsen, weich gegart",
@@ -3694,6 +3920,10 @@
     "title": "Rote-Linsen-Apfel-Taler",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "rote Linsen, gegart und abgekühlt",
@@ -3750,6 +3980,10 @@
     "title": "Dinkel-Crêpe-Streifen",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Ei",
@@ -3794,6 +4028,7 @@
     "title": "Eifreie Apfel-Hafer-Waffeln",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "ergibt": "2 Waffeln",
     "ingredients": [
       {
         "name": "reifer, süßlicher Apfel",
@@ -3813,7 +4048,7 @@
       },
       {
         "name": "Rapsöl für das Waffeleisen",
-        "amount": "nach Bedarf"
+        "amount": "1 TL"
       }
     ],
     "instructions": "1. Reibe den Apfel auf der feinsten Seite der Reibe. 2. Rühre Apfel, Haferflocken, Mandelmus und Wasser zu einem dicken, zähflüssigen Teig. Lass ihn ein paar Minuten ruhen, damit der Hafer bindet. 3. Pinsle das heiße Waffeleisen hauchdünn mit Öl ein und backe den Teig darin goldgelb. 4. Lass die Waffel kurz abkühlen und schneide sie in Streifen.",
@@ -3844,6 +4079,10 @@
     "title": "Blaubeer-Hafer-Taler",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "reife Banane",
@@ -3891,6 +4130,10 @@
     "title": "Feste Grießbrei-Sticks",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + Kühlzeit über Nacht",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Dinkel- oder Weichweizengrieß",
@@ -3929,6 +4172,10 @@
     "title": "Ofen-Bananen-Haferfinger",
     "ageRecommendation": 6,
     "prepTime": "5 Minuten + 15 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "sehr reife Banane",
@@ -3970,10 +4217,14 @@
     "title": "Weiche Brotfinger",
     "ageRecommendation": 6,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Scheibe feines Vollkorn- oder Dinkelbrot ohne ganze Körner",
-        "amount": "1 Stück"
+        "amount": "1 Scheibe"
       },
       {
         "name": "weißes Mandelmus oder Butter (optional)",
@@ -3998,7 +4249,6 @@
       "ohne-ei",
       "unterwegs",
       "schnell",
-      "familienessen",
       "ohne-kochen"
     ]
   },
@@ -4007,6 +4257,10 @@
     "title": "Brokkoli-Omelett-Streifen",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Ei",
@@ -4051,6 +4305,10 @@
     "title": "Bananen-Ei-Pfannküchlein",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "reife Banane",
@@ -4101,6 +4359,10 @@
     "title": "Avocado-Ei-Creme",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "reife Avocado",
@@ -4137,6 +4399,10 @@
     "title": "Obst-Joghurt-Schälchen mit Dinkelflocken",
     "ageRecommendation": 6,
     "prepTime": "3 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "Naturjoghurt (3,5 % Fett)",
@@ -4176,6 +4442,7 @@
     "title": "Linsen-Grieß-Waffeln",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 5 Minuten Quellzeit",
+    "ergibt": "4 Waffeln",
     "ingredients": [
       {
         "name": "Linsen, weich gegart und zerdrückt",
@@ -4229,6 +4496,10 @@
     "title": "Spirelli mit roter Linsensoße",
     "ageRecommendation": 6,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "ingredients": [
       {
         "name": "rote Linsen",
@@ -4283,6 +4554,7 @@
     "title": "Fruchtmus-Haferwaffeln",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 5 Minuten Quellzeit",
+    "ergibt": "6 Waffeln",
     "categories": [
       "obst",
       "getreide"
@@ -4338,6 +4610,7 @@
     "title": "Fruchtmus-Haferkekse vom Blech",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 18 Minuten Backzeit",
+    "ergibt": "16 Kekse",
     "categories": [
       "obst",
       "getreide"
@@ -4384,6 +4657,7 @@
     "title": "Knusper-Taler aus dem Gemüse-Gläschen",
     "ageRecommendation": 6,
     "prepTime": "20 Minuten + 20 Minuten Backzeit",
+    "ergibt": "12 Taler",
     "categories": [
       "gemuese"
     ],
@@ -4436,6 +4710,10 @@
     "title": "Cremiger Gemüse-Orzo aus einem Topf",
     "ageRecommendation": 6,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -4443,34 +4721,34 @@
     "ingredients": [
       {
         "name": "Brokkoli, in kleine Röschen geteilt",
-        "amount": "160 g"
+        "amount": "240 g"
       },
       {
         "name": "Zucchini, grob geraspelt",
-        "amount": "1 Stück (etwa 200 g)"
+        "amount": "300 g"
       },
       {
         "name": "Olivenöl",
-        "amount": "1 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Orzo (Reiskornnudeln)",
-        "amount": "140 g"
+        "amount": "210 g"
       },
       {
         "name": "salzfreie Gemüsebrühe (selbst gekocht) oder Wasser",
-        "amount": "450 ml"
+        "amount": "680 ml"
       },
       {
         "name": "Doppelrahm-Frischkäse",
-        "amount": "1 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Parmesan, frisch gerieben (optional)",
-        "amount": "15 g"
+        "amount": "20 g"
       }
     ],
-    "instructions": "1. Erwärme das Olivenöl in einem mittelgroßen Topf und schwitze Brokkoliröschen und Zucchiniraspel darin 2 bis 3 Minuten an, ohne dass sie Farbe nehmen. 2. Streue die Orzo dazu, gieße die Brühe an und lass alles einmal aufwallen. 3. Reduziere die Hitze und lass die Nudeln etwa 12 bis 15 Minuten leise köcheln; rühre zwischendurch um, damit nichts ansetzt. Fehlt Flüssigkeit, gib einen Schuss Wasser nach. 4. Wenn Orzo und Brokkoli schön weich sind, ziehst du den Topf vom Herd und rührst Frischkäse und, falls gewünscht. Parmesan unter, bis eine sämige Konsistenz entsteht. 5. Die Babyportion vor dem Servieren gut abkühlen lassen.",
+    "instructions": "1. Erwärme das Olivenöl in einem großen Topf und schwitze Brokkoliröschen und Zucchiniraspel darin 2 bis 3 Minuten an, ohne dass sie Farbe nehmen. 2. Streue die Orzo dazu, gieße die Brühe an und lass alles einmal aufwallen. 3. Reduziere die Hitze und lass die Nudeln etwa 12 bis 15 Minuten leise köcheln; rühre zwischendurch um, damit nichts ansetzt. Fehlt Flüssigkeit, gib einen Schuss Wasser nach. 4. Wenn Orzo und Brokkoli schön weich sind, ziehst du den Topf vom Herd und rührst Frischkäse und, falls gewünscht. Parmesan unter, bis eine sämige Konsistenz entsteht. 5. Die Babyportion vor dem Servieren gut abkühlen lassen.",
     "tips": [
       "Für Babys unter einem Jahr den Parmesan weglassen oder nur eine Prise verwenden: Hartkäse ist sehr salzreich. Erwachsene reiben sich am Tisch einfach Käse nach.",
       "Je jünger dein Kind, desto weicher sollte der Brokkoli sein, für den Beikoststart lässt sich die Babyportion grob mit der Gabel zerdrücken.",
@@ -4493,6 +4771,7 @@
     "title": "Rote-Johannisbeer-Pfannküchlein",
     "ageRecommendation": 6,
     "prepTime": "20 Minuten",
+    "ergibt": "12 Pfannküchlein",
     "categories": [
       "obst",
       "getreide"
@@ -4528,7 +4807,7 @@
       },
       {
         "name": "Kokos- oder Rapsöl zum Ausbacken",
-        "amount": "nach Bedarf"
+        "amount": "1 TL"
       }
     ],
     "instructions": "1. Verquirle Ei, Milch und Apfelmus in einer Schüssel. 2. Vermische Mehl, gemahlene Nüsse und Backpulver und rühre die trockenen Zutaten zügig unter die feuchten, bis keine Klümpchen mehr zu sehen sind. 3. Hebe die Johannisbeeren vorsichtig unter. 4. Erhitze eine beschichtete Pfanne bei mittlerer Temperatur, verteile einen Hauch Öl und setze esslöffelgroße Teigkleckse hinein. 5. Wende die Küchlein, sobald die Ränder fest werden, und brate sie von der zweiten Seite ebenfalls goldbraun und vollständig durch.",
@@ -4553,6 +4832,7 @@
     "title": "Pinke Rote-Bete-Apfel-Waffeln",
     "ageRecommendation": 6,
     "prepTime": "20 Minuten (inklusive 5 Minuten Quellzeit)",
+    "ergibt": "5 Waffeln",
     "categories": [
       "gemuese",
       "getreide"
@@ -4616,6 +4896,7 @@
     "title": "Goldhirse-Mango-Waffeln",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten + 15 Minuten Quellzeit",
+    "ergibt": "6 Waffeln",
     "categories": [
       "obst",
       "getreide"
@@ -4670,6 +4951,7 @@
     "title": "Kürbis-Paprika-Couscous-Brei mit Sesam",
     "ageRecommendation": 6,
     "prepTime": "30 Minuten",
+    "ergibt": "4 Portionen",
     "categories": [
       "gemuese",
       "getreide"
@@ -4727,6 +5009,10 @@
     "title": "Kokos-Hühnchen-Nuggets mit zarten Bohnen",
     "ageRecommendation": 6,
     "prepTime": "25 Minuten + 25 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
@@ -4776,6 +5062,10 @@
     "title": "Spinat-Rösti-Taler",
     "ageRecommendation": 6,
     "prepTime": "35 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
@@ -4790,7 +5080,7 @@
       },
       {
         "name": "Zwiebel, sehr fein gewürfelt",
-        "amount": "1/2 Stück"
+        "amount": "½ Stück"
       },
       {
         "name": "Ei",
@@ -4828,6 +5118,7 @@
     "title": "Brokkoli-Süßkartoffel-Couscous-Kugeln",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "ergibt": "16 Kugeln",
     "categories": [
       "gemuese",
       "getreide"
@@ -4884,6 +5175,7 @@
     "title": "Dattel-Karotten-Kugeln im Kokosmantel",
     "ageRecommendation": 6,
     "prepTime": "20 Minuten",
+    "ergibt": "20 Kugeln",
     "categories": [
       "gemuese",
       "obst"
@@ -4915,7 +5207,7 @@
       },
       {
         "name": "Kokosraspel zum Wälzen (optional)",
-        "amount": "nach Bedarf"
+        "amount": "2 EL"
       }
     ],
     "instructions": "1. Weiche die Datteln etwa 5 Minuten in warmem Wasser ein und lass sie dann abtropfen. 2. Schäle die Karotten und raspel sie sehr fein. Für Babys unter etwa 9 Monaten dämpfst du die Raspel anschließend 3 bis 4 Minuten, damit sie schön weich sind. 3. Zerkleinere Haferflocken, Datteln, Sesam oder Hanfsamen, Nussmus und Zimt im Mixer. 4. Knete die Karotten unter, bis ein gleichmäßiger, leicht klebriger Teig entsteht. 5. Forme kleine Kugeln und roll sie nach Belieben in Kokosraspeln. Vor dem Servieren etwa 15 Minuten kalt stellen, dann werden sie fester.",
@@ -4940,6 +5232,7 @@
     "title": "Heidelbeer-Bananen-Ofenstreifen",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 28 Minuten Backzeit",
+    "ergibt": "12 Streifen",
     "categories": [
       "obst",
       "getreide"
@@ -4963,7 +5256,7 @@
       },
       {
         "name": "Backpulver",
-        "amount": "1/2 TL"
+        "amount": "½ TL"
       },
       {
         "name": "Heidelbeeren, halbiert oder leicht angedrückt",
@@ -4971,7 +5264,7 @@
       },
       {
         "name": "Rapsöl für die Form",
-        "amount": "nach Bedarf"
+        "amount": "1 TL"
       }
     ],
     "instructions": "1. Heize den Ofen auf 180 °C Ober- und Unterhitze vor und fette eine kleine Auflaufform (etwa 20 x 20 cm) ein. 2. Zerdrück die Banane mit einer Gabel zu Mus und rühr Ei und Milch unter. 3. Gib Mehl und Backpulver dazu und verrühre alles zu einem glatten Teig. 4. Streich den Teig in die Form und verteile die Heidelbeeren gleichmäßig obendrauf. 5. Backe das Ganze 25 bis 30 Minuten goldbraun, ein Holzstäbchen sollte sauber herauskommen. 6. Abkühlen lassen und in fingerbreite Streifen schneiden.",
@@ -4996,6 +5289,7 @@
     "title": "Bananen-Hafer-Minipfannkuchen",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten",
+    "ergibt": "12 Minipfannkuchen",
     "categories": [
       "obst",
       "getreide"
@@ -5015,7 +5309,7 @@
       },
       {
         "name": "Rapsöl zum Ausbacken",
-        "amount": "nach Bedarf"
+        "amount": "1 TL"
       }
     ],
     "instructions": "1. Mahle die Haferflocken im Mixer zu feinem Mehl. 2. Zerdrück die Banane und verrühre sie mit Hafermehl und Milch zu einem dickflüssigen Teig; lass ihn 5 Minuten ruhen. 3. Erhitze eine beschichtete Pfanne mit wenig Öl bei mittlerer Hitze. 4. Setze esslöffelweise kleine Teigkleckse hinein und brate sie von beiden Seiten goldbraun. 5. Tupf die Pfannkuchen kurz auf Küchenpapier ab und lass sie lauwarm werden.",
@@ -5041,6 +5335,7 @@
     "title": "Heidelbeer-Joghurt-Pfannküchlein",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten",
+    "ergibt": "10 Pfannküchlein",
     "categories": [
       "obst",
       "getreide"
@@ -5068,7 +5363,7 @@
       },
       {
         "name": "Rapsöl zum Ausbacken",
-        "amount": "nach Bedarf"
+        "amount": "1 TL"
       }
     ],
     "instructions": "1. Verquirle Ei, Apfelmus und Joghurt in einer Schüssel. 2. Rühre das Hafermehl unter und zieh zum Schluss die zerdrückten Heidelbeeren durch den Teig. 3. Erwärme eine Pfanne mit einem Hauch Öl auf mittlerer Stufe. 4. Gib kleine Teighäufchen hinein und backe sie, bis sie unten gebräunt sind; dann wenden und fertig garen, bis kein flüssiger Teig mehr austritt. 5. Kurz auf Küchenpapier abtropfen lassen und abgekühlt servieren.",
@@ -5094,6 +5389,10 @@
     "title": "Nektarinen-Flocken-Puffer in Streifen",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
@@ -5144,6 +5443,7 @@
     "title": "Nektarinen-Dinkel-Muffins",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "ergibt": "8 Muffins",
     "categories": [
       "obst",
       "getreide"
@@ -5200,6 +5500,7 @@
     "title": "Mango-Cashew-Haferkugeln",
     "ageRecommendation": 9,
     "prepTime": "20 Minuten + 15 Minuten Kühlzeit",
+    "ergibt": "15 Kugeln",
     "categories": [
       "obst",
       "getreide"
@@ -5207,7 +5508,7 @@
     "ingredients": [
       {
         "name": "reife Mango, geschält",
-        "amount": "1/2 Stück (etwa 150 g)"
+        "amount": "½ Stück (etwa 150 g)"
       },
       {
         "name": "zarte Haferflocken",
@@ -5219,7 +5520,7 @@
       },
       {
         "name": "ungesüßte Kokosraspel zum Wälzen",
-        "amount": "nach Bedarf"
+        "amount": "2 EL"
       }
     ],
     "instructions": "1. Schneide das Mangofruchtfleisch vom Kern und gib es mit Haferflocken und Cashewmus in den Mixer. 2. Mix alles, bis eine formbare Masse entsteht; ist sie zu feucht, noch ein paar Flocken ergänzen. 3. Roll mit angefeuchteten Händen kleine Kugeln. 4. Wälze sie in Kokosraspeln und stell sie mindestens 15 Minuten kalt, bevor du sie anbietest.",
@@ -5245,6 +5546,7 @@
     "title": "Erdbeer-Wirbel-Kuchen",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 25 Minuten Backzeit",
+    "ergibt": "16 Stücke",
     "categories": [
       "obst",
       "getreide"
@@ -5300,6 +5602,7 @@
     "title": "Kakao-Bananen-Ofenkuchen",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 25 Minuten Backzeit",
+    "ergibt": "12 Stücke",
     "categories": [
       "obst",
       "getreide"
@@ -5327,7 +5630,7 @@
       },
       {
         "name": "Backpulver",
-        "amount": "1/2 TL"
+        "amount": "½ TL"
       }
     ],
     "instructions": "1. Heize den Ofen auf 190 °C Ober- und Unterhitze vor und fette eine kleine Auflaufform ein. 2. Schmilz die Butter bei niedriger Hitze und lass sie kurz abkühlen. 3. Zerdrück eine Banane sehr fein und schlag sie mit den Eiern schaumig. 4. Rühr die flüssige Butter unter. 5. Mische Mehl, Kakao und Backpulver und verrühre sie mit der Eimasse zu einem glatten Teig. 6. Füll den Teig in die Form, schneide die zweite Banane in Scheiben und leg sie obenauf. 7. Backe den Kuchen etwa 25 Minuten, bis ein eingestochenes Stäbchen trocken bleibt.",
@@ -5350,6 +5653,10 @@
     "title": "Ofen-Haferauflauf mit Waldbeeren",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 30 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
@@ -5404,6 +5711,7 @@
     "title": "Weiche Zimtapfel-Dinkelriegel",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten + 18 Minuten Backzeit",
+    "ergibt": "10 Riegel",
     "categories": [
       "obst",
       "getreide"
@@ -5431,11 +5739,11 @@
       },
       {
         "name": "Backpulver",
-        "amount": "1/2 TL"
+        "amount": "½ TL"
       },
       {
         "name": "Ceylon-Zimt",
-        "amount": "1/2 TL"
+        "amount": "½ TL"
       }
     ],
     "instructions": "1. Heize den Ofen auf 180 °C Ober- und Unterhitze vor und lege eine kleine Form mit Backpapier aus. 2. Rühre Apfelmus, Öl und, falls du magst. Nussmus glatt. 3. Gib Mehl, Haferflocken, Backpulver und Zimt dazu und arbeite alles zu einem festen, leicht klebrigen Teig. 4. Drück den Teig mit einem angefeuchteten Löffel etwa 1,5 cm hoch in die Form. 5. Backe ihn 15 bis 18 Minuten, bis die Oberfläche trocken ist. 6. Lass die Platte vollständig abkühlen und schneide sie erst dann in Riegel, warm zerbröseln sie leicht.",
@@ -5462,6 +5770,7 @@
     "title": "Buchweizen-Apfelmus-Kugeln",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
+    "ergibt": "12 Kugeln",
     "categories": [
       "obst",
       "getreide"
@@ -5517,6 +5826,7 @@
     "title": "Reste-Brei-Nuggets aus dem Ofen",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "ergibt": "10 Nuggets",
     "categories": [
       "gemuese"
     ],
@@ -5561,6 +5871,7 @@
     "title": "Herzhafte Breireste-Muffins",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten + 22 Minuten Backzeit",
+    "ergibt": "10 Muffins",
     "categories": [
       "gemuese"
     ],
@@ -5594,8 +5905,8 @@
         "amount": "1,5 TL"
       },
       {
-        "name": "Tahin oder mildes Paprikapulver (optional)",
-        "amount": "1 EL beziehungsweise 1 Prise"
+        "name": "Tahin oder 1 Prise mildes Paprikapulver (optional)",
+        "amount": "1 EL"
       }
     ],
     "instructions": "1. Heize den Ofen auf 180 °C Ober- und Unterhitze vor und fette ein Muffinblech ein oder setze Papierförmchen hinein. 2. Mische Mehl, Haferflocken und Backpulver in einer Schüssel. 3. Verquirle in einem zweiten Gefäß Brei, Ei, Fett, optional Tahin oder Paprika und zunächst nur die Hälfte der Flüssigkeit. 4. Gib die feuchte Mischung zu den trockenen Zutaten und rühr nur kurz, bis alles benetzt ist, zu langes Rühren macht die Muffins zäh. Ist der Teig sehr fest, die restliche Flüssigkeit ergänzen; er soll dick vom Löffel fallen. 5. Fülle die Förmchen zu etwa zwei Dritteln und backe die Muffins 20 bis 25 Minuten, bis ein Holzstäbchen sauber herauskommt. 6. Ganz auskühlen lassen, damit sie stabil werden.",
@@ -5622,6 +5933,10 @@
     "title": "Zimt-Armer-Ritter mit Apfelmus",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
@@ -5649,7 +5964,7 @@
       },
       {
         "name": "Rapsöl oder Butter für die Pfanne",
-        "amount": "nach Bedarf"
+        "amount": "1 TL"
       }
     ],
     "instructions": "1. Verschlag das Ei in einem tiefen Teller, bis es leicht schaumig ist, und rühr Milch und Zimt ein. 2. Leg die Brotscheibe hinein und wende sie, sodass sie sich von beiden Seiten vollsaugt. 3. Erhitze eine Pfanne mit wenig Fett auf mittlerer Stufe. 4. Brate die Scheibe pro Seite 2 bis 3 Minuten, bis sie goldbraun ist und kein flüssiges Ei mehr austritt. 5. Lass das Brot auf Esstemperatur abkühlen, bestreiche es dünn mit Apfelmus und schneide es in fingerbreite Streifen.",
@@ -5674,6 +5989,7 @@
     "title": "Karotten-Hafer-Vollkornbrötchen",
     "ageRecommendation": 6,
     "prepTime": "20 Minuten + 40 Minuten Gehzeit + 25 Minuten Backzeit",
+    "ergibt": "16 Brötchen",
     "categories": [
       "gemuese",
       "getreide"
@@ -5681,7 +5997,7 @@
     "ingredients": [
       {
         "name": "frische Hefe",
-        "amount": "1/2 Würfel (etwa 21 g)"
+        "amount": "½ Würfel (etwa 21 g)"
       },
       {
         "name": "lauwarmes Wasser",
@@ -5736,6 +6052,7 @@
     "title": "Heidelbeer-Hirseflocken-Waffeln",
     "ageRecommendation": 6,
     "prepTime": "15 Minuten + 15 Minuten Quellzeit",
+    "ergibt": "4 Waffeln",
     "categories": [
       "obst",
       "getreide"
@@ -5762,8 +6079,8 @@
         "amount": "1 TL"
       },
       {
-        "name": "Wasser (bei Bedarf)",
-        "amount": "nach Bedarf"
+        "name": "Wasser, bei Bedarf",
+        "amount": "2 EL"
       }
     ],
     "instructions": "1. Zerdrück die Heidelbeeren mit einer Gabel zu grobem Mus. 2. Rühr Ei, gemahlene Hirseflocken, Mehl und Kokosöl unter. 3. Lass den Teig 10 bis 15 Minuten quellen; wird er dabei zu fest, gib esslöffelweise Wasser dazu. 4. Heize das Waffeleisen vor und fette es dünn ein. 5. Backe die Waffeln goldgelb aus und lass sie auf einem Gitter abkühlen, damit sie nicht durchweichen.",
@@ -5790,6 +6107,7 @@
     "title": "Kürbis-Bananen-Hirsepfannkuchen",
     "ageRecommendation": 6,
     "prepTime": "25 Minuten (inklusive 10 Minuten Quellzeit)",
+    "ergibt": "14 Pfannkuchen",
     "categories": [
       "gemuese",
       "getreide"
@@ -5829,7 +6147,7 @@
       },
       {
         "name": "Rapsöl zum Ausbacken",
-        "amount": "nach Bedarf"
+        "amount": "1 TL"
       }
     ],
     "instructions": "1. Zerdrück die Banane sehr fein und verrühre sie mit Kürbispüree, Milch und Öl. 2. Gib Mehl, Hirseflocken, Backpulver und nach Wunsch Zimt dazu und rühr einen dicken Teig an. 3. Lass ihn rund 10 Minuten ruhen; ist er danach zu fest, noch etwas Milch einrühren. 4. Erhitze eine Pfanne mit wenig Öl auf mittlerer Stufe und setze kleine Teigportionen hinein. 5. Wende die Pfannkuchen, wenn sich an der Oberseite Bläschen zeigen und die Unterseite goldbraun ist, und back sie fertig.",
@@ -5858,6 +6176,7 @@
     "title": "Bananen-Kokos-Waffeln mit Cranberry-Sprenkeln",
     "ageRecommendation": 10,
     "prepTime": "10 Minuten + 10 Minuten Einweichzeit",
+    "ergibt": "4 Waffeln",
     "categories": [
       "obst",
       "getreide"
@@ -5915,6 +6234,7 @@
     "title": "Zwetschgen-Apfel-Muffins mit Kokosdecke",
     "ageRecommendation": 10,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "ergibt": "6 Muffins",
     "categories": [
       "obst",
       "getreide"
@@ -5977,6 +6297,7 @@
     "title": "Dattel-Gewürzschnitten nach Lebkuchenart",
     "ageRecommendation": 12,
     "prepTime": "20 Minuten + 25 Minuten Backzeit",
+    "ergibt": "24 Schnitten",
     "categories": [
       "getreide",
       "obst"
@@ -6049,6 +6370,10 @@
     "title": "Maracuja-Kokos-Grießbrei",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
@@ -6095,6 +6420,10 @@
     "title": "Maracuja-Hafertaler aus der Pfanne",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
@@ -6114,7 +6443,7 @@
       },
       {
         "name": "Wasser oder Kokosmilch",
-        "amount": "1 bis 2 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Rapsöl zum Braten",
@@ -6147,6 +6476,10 @@
     "title": "Cremiger Maracuja-Reispudding aus Resten",
     "ageRecommendation": 8,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
@@ -6162,7 +6495,7 @@
       },
       {
         "name": "Wasser",
-        "amount": "1 bis 2 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Maracuja-Fruchtmark, gesiebt",
@@ -6193,6 +6526,10 @@
     "title": "Maracuja-Joghurt-Dip",
     "ageRecommendation": 8,
     "prepTime": "5 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst"
     ],
@@ -6203,7 +6540,7 @@
       },
       {
         "name": "Maracuja-Fruchtmark, gesiebt",
-        "amount": "1 bis 2 TL"
+        "amount": "1,5 TL"
       }
     ],
     "instructions": "1. Streich das Fruchtfleisch der Maracuja durch ein feines Sieb. 2. Verrühre Joghurt beziehungsweise Mandelmus mit Wasser glatt. 3. Rühr das Fruchtmark nach Geschmack unter, bis eine hellgelbe Creme entsteht. 4. Serviere den Dip zu Waffelstreifen, Pfannkuchen oder gedämpften Gemüsesticks zum Eintunken.",
@@ -6228,6 +6565,7 @@
     "title": "Bananentorte zum ersten Geburtstag",
     "ageRecommendation": 12,
     "prepTime": "30 Minuten + 45 Minuten Backzeit + Kühlzeit",
+    "ergibt": "1 Torte",
     "categories": [
       "obst",
       "getreide"
@@ -6303,6 +6641,7 @@
     "title": "Hafer-Bananen-Smash-Cake mit Joghurthaube",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 25 Minuten Backzeit",
+    "ergibt": "1 Kuchen",
     "categories": [
       "obst",
       "getreide"
@@ -6350,7 +6689,7 @@
       },
       {
         "name": "Erdbeeren und Heidelbeeren zum Verzieren",
-        "amount": "nach Bedarf"
+        "amount": "100 g"
       }
     ],
     "instructions": "1. Heiz den Ofen auf 170 °C Umluft vor. Fette eine kleine Springform (etwa 16 cm) ein und leg sie mit Backpapier aus. 2. Zerdrück die Bananen und verquirle sie mit Eiern, Apfelmark, Öl und Vanille. 3. Rühr Hafermehl, Backpulver und Zimt unter, bis alles gerade verbunden ist. 4. Füll den Teig in die Form und back ihn 22 bis 28 Minuten, bis ein Holzstäbchen sauber herauskommt. 5. Lass den Kuchen auf einem Gitter komplett auskühlen. 6. Zerdrück die Banane für die Haube sehr fein, verrühr sie mit dem Joghurt und streich die Creme auf den Kuchen. 7. Verzier ihn kurz vor dem Servieren mit klein geschnittenen Erdbeeren und halbierten Heidelbeeren.",
@@ -6374,6 +6713,7 @@
     "title": "Joghurt-Bananenbrot aus Dinkelmehl",
     "ageRecommendation": 9,
     "prepTime": "15 Minuten + 40 Minuten Backzeit",
+    "ergibt": "1 Kastenbrot",
     "categories": [
       "obst",
       "getreide"
@@ -6434,6 +6774,7 @@
     "title": "Bananen-Joghurt-Minimuffins",
     "ageRecommendation": 9,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
+    "ergibt": "20 Minimuffins",
     "categories": [
       "obst",
       "getreide"
@@ -6461,7 +6802,7 @@
       },
       {
         "name": "Weinsteinbackpulver",
-        "amount": "1½ TL"
+        "amount": "1,5 TL"
       },
       {
         "name": "Ceylon-Zimt (optional)",
@@ -6490,6 +6831,7 @@
     "title": "Apfelmus-Bananen-Muffins mit Cranberrys und Kokos",
     "ageRecommendation": 10,
     "prepTime": "20 Minuten + 25 Minuten Backzeit",
+    "ergibt": "12 Muffins",
     "categories": [
       "obst",
       "getreide"
@@ -6521,7 +6863,7 @@
       },
       {
         "name": "Weinsteinbackpulver",
-        "amount": "2½ TL"
+        "amount": "2,5 TL"
       },
       {
         "name": "Kokosraspel, plus 1 EL zum Bestreuen",
@@ -6553,6 +6895,7 @@
     "title": "Herzhafte Blätterteig-Röllchen mit Frischkäse und Gemüse",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 15 Minuten Kühlzeit + 18 Minuten Backzeit",
+    "ergibt": "18 Röllchen",
     "categories": [
       "gemuese",
       "getreide"
@@ -6598,6 +6941,7 @@
     "title": "Apfel-Zimt-Röllchen aus Blätterteig",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 15 Minuten Kühlzeit + 18 Minuten Backzeit",
+    "ergibt": "18 Röllchen",
     "categories": [
       "obst",
       "getreide"
@@ -6647,6 +6991,10 @@
     "title": "Sesamcreme-Pfanne mit Tofu, Aubergine und Pak Choi",
     "ageRecommendation": 10,
     "prepTime": "30 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
@@ -6684,8 +7032,8 @@
         "amount": "½ TL"
       },
       {
-        "name": "Knoblauchzehe, fein gerieben (optional)",
-        "amount": "1 kleine"
+        "name": "kleine Knoblauchzehe, fein gerieben (optional)",
+        "amount": "1 Stück"
       },
       {
         "name": "Vollkornreis oder kleine Nudeln als Beilage (Rohgewicht)",
@@ -6716,6 +7064,10 @@
     "title": "Ofen-Aubergine mit knusprigen Tofustreifen und Sesam-Joghurt-Dip",
     "ageRecommendation": 10,
     "prepTime": "10 Minuten + 25 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
@@ -6773,6 +7125,7 @@
     "title": "Weiche Karottenkuchen-Streifen vom Blech",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten + 28 Minuten Backzeit",
+    "ergibt": "16 Streifen",
     "categories": [
       "gemuese",
       "getreide"
@@ -6834,6 +7187,7 @@
     "title": "Schnelles Karotten-Joghurt-Brot ohne Hefe",
     "ageRecommendation": 10,
     "prepTime": "10 Minuten + 40 Minuten Backzeit",
+    "ergibt": "1 Kastenbrot",
     "categories": [
       "gemuese",
       "getreide"
@@ -6853,7 +7207,7 @@
       },
       {
         "name": "geschälte Hanfsamen (optional)",
-        "amount": "1 bis 2 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Karotten, fein geraspelt",
@@ -6865,7 +7219,7 @@
       },
       {
         "name": "Wasser",
-        "amount": "3 bis 4 EL"
+        "amount": "3,5 EL"
       },
       {
         "name": "Rapsöl",
@@ -6897,6 +7251,7 @@
     "title": "Weiche Hafer-Bananen-Frühstücksmuffins",
     "ageRecommendation": 7,
     "prepTime": "10 Minuten + 22 Minuten Backzeit",
+    "ergibt": "6 Muffins",
     "categories": [
       "obst",
       "getreide"
@@ -6956,6 +7311,7 @@
     "title": "Kürbis-Apfelmark-Muffins ohne Ei",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 22 Minuten Backzeit",
+    "ergibt": "6 Muffins",
     "categories": [
       "gemuese",
       "obst",
@@ -6988,7 +7344,7 @@
       },
       {
         "name": "Säuglingsmilch, Milch oder Wasser",
-        "amount": "60 bis 80 ml"
+        "amount": "70 ml"
       }
     ],
     "instructions": "1. Heiz den Ofen auf 180 °C Ober-/Unterhitze vor. Fette 12 Mini- oder 6 normale Muffinförmchen ein. 2. Verrühr Kürbispüree, Apfelmark, Öl und 60 ml Flüssigkeit zu einer glatten Masse. 3. Misch Mehl, Backpulver und Zimt und rühr sie unter. Der Teig sollte dickcremig vom Löffel fallen, sonst noch etwas Flüssigkeit ergänzen. 4. Füll die Förmchen zu drei Vierteln und back die Muffins 20 bis 24 Minuten. 5. Mit der Stäbchenprobe prüfen, auf einem Gitter abkühlen lassen und zum Greifen halbieren oder vierteln.",
@@ -7016,14 +7372,18 @@
     "title": "Zucchini-Ei-Schnitten vom Blech",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 22 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
     ],
     "ingredients": [
       {
-        "name": "Zucchini",
-        "amount": "2 kleine (etwa 300 g)"
+        "name": "kleine Zucchini",
+        "amount": "2 Stück (etwa 300 g)"
       },
       {
         "name": "Eier (Größe M)",
@@ -7063,6 +7423,10 @@
     "title": "Blitz-Kürbissoße für Nudeln",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -7070,19 +7434,19 @@
     "ingredients": [
       {
         "name": "Hokkaido- oder Butternutkürbis, gewürfelt",
-        "amount": "150 g"
+        "amount": "100 g"
       },
       {
         "name": "Wasser",
-        "amount": "2 bis 3 EL"
+        "amount": "2 EL"
       },
       {
         "name": "Frischkäse natur oder helles Mandelmus",
-        "amount": "1 EL"
+        "amount": "2 TL"
       },
       {
         "name": "kurze Nudeln (zum Beispiel Fusilli oder Penne), Rohgewicht",
-        "amount": "50 g"
+        "amount": "30 g"
       },
       {
         "name": "Rapsöl",
@@ -7103,8 +7467,7 @@
       "vegetarisch",
       "ohne-ei",
       "unterwegs",
-      "schnell",
-      "familienessen"
+      "schnell"
     ]
   },
   {
@@ -7112,6 +7475,10 @@
     "title": "Ofen-Tofustäbchen mit Kräutern",
     "ageRecommendation": 6,
     "prepTime": "5 Minuten + 15 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
@@ -7155,28 +7522,32 @@
     "title": "Goldenes Tofu-Rührei mit Zucchini",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
     "ingredients": [
       {
         "name": "Naturtofu, fest",
-        "amount": "100 g"
+        "amount": "300 g"
       },
       {
         "name": "Zucchini, fein geraspelt (oder 1 kleine Tomate, enthäutet und gewürfelt)",
-        "amount": "50 g"
+        "amount": "150 g"
       },
       {
         "name": "Rapsöl",
-        "amount": "1 TL"
+        "amount": "1 EL"
       },
       {
         "name": "Kurkuma, gemahlen",
-        "amount": "1 Prise"
+        "amount": "¼ TL"
       }
     ],
-    "instructions": "1. Zerbrösel den Tofu mit einer Gabel, bis er an Rührei erinnert. 2. Erhitze das Öl in einer kleinen Pfanne bei mittlerer Hitze und dünste die Zucchini 2 bis 3 Minuten weich. 3. Gib Tofu und Kurkuma dazu und brate alles unter Rühren 3 bis 4 Minuten, bis der Tofu durchgewärmt und leicht gelb ist. 4. Etwas abkühlen lassen und auf dem Löffel oder zum Greifen anbieten.",
+    "instructions": "1. Zerbrösel den Tofu mit einer Gabel, bis er an Rührei erinnert. 2. Erhitze das Öl in einer Pfanne bei mittlerer Hitze und dünste die Zucchini 2 bis 3 Minuten weich. 3. Gib Tofu und Kurkuma dazu und brate alles unter Rühren 3 bis 4 Minuten, bis der Tofu durchgewärmt und leicht gelb ist. 4. Etwas abkühlen lassen und auf dem Löffel oder zum Greifen anbieten.",
     "tips": [
       "Kurkuma sorgt für die typische gelbe Farbe, eine Prise genügt.",
       "Erwachsene würzen ihre Portion mit Salz, Pfeffer, Frühlingszwiebeln oder Kala Namak (indisches Schwarzsalz mit Ei-Aroma).",
@@ -7202,6 +7573,10 @@
     "title": "Tofu-Hanf-Taler mit Karotte",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -7209,26 +7584,26 @@
     "ingredients": [
       {
         "name": "Naturtofu, fest",
-        "amount": "100 g"
+        "amount": "300 g"
       },
       {
         "name": "geschälte Hanfsamen",
-        "amount": "2 EL"
+        "amount": "6 EL"
       },
       {
         "name": "zarte Haferflocken",
-        "amount": "2,5 EL"
+        "amount": "8 EL"
       },
       {
         "name": "Karotte oder Kürbis, fein geraspelt",
-        "amount": "20 g"
+        "amount": "60 g"
       },
       {
         "name": "Rapsöl zum Braten",
-        "amount": "1 TL"
+        "amount": "1 EL"
       }
     ],
-    "instructions": "1. Zerdrück den Tofu mit der Gabel sehr fein. 2. Knete Hanfsamen, Haferflocken und Gemüseraspel unter, bis eine formbare Masse entsteht, und lass sie 5 Minuten ziehen. Ist sie zu feucht, noch etwas Haferflocken dazugeben. 3. Forme mit angefeuchteten Händen 6 bis 8 kleine, flache Taler. 4. Brate sie im Öl bei mittlerer Hitze pro Seite 3 Minuten, bis sie hellgolden und fest sind. 5. Kurz auf Küchenpapier abtropfen lassen und lauwarm servieren.",
+    "instructions": "1. Zerdrück den Tofu mit der Gabel sehr fein. 2. Knete Hanfsamen, Haferflocken und Gemüseraspel unter, bis eine formbare Masse entsteht, und lass sie 5 Minuten ziehen. Ist sie zu feucht, noch etwas Haferflocken dazugeben. 3. Forme mit angefeuchteten Händen 18 bis 24 kleine, flache Taler. 4. Brate sie portionsweise im Öl bei mittlerer Hitze pro Seite 3 Minuten, bis sie hellgolden und fest sind. 5. Kurz auf Küchenpapier abtropfen lassen und lauwarm servieren.",
     "tips": [
       "Geschälte Hanfsamen sind weich, liefern pflanzliches Eiweiß und wertvolle Fettsäuren.",
       "Erwachsene essen die Taler mit Kräuterquark oder einem würzigen Dip und salzen am Teller nach.",
@@ -7255,6 +7630,10 @@
     "title": "Über-Nacht-Haferschälchen für Babys. Grundrezept",
     "ageRecommendation": 9,
     "prepTime": "3 Minuten + mindestens 4 Stunden Quellzeit",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "getreide",
       "obst"
@@ -7278,7 +7657,7 @@
       },
       {
         "name": "Obst: ½ reife Banane, 2 EL Apfelmark oder fein geriebene Birne",
-        "amount": "etwa 50 g"
+        "amount": "50 g"
       },
       {
         "name": "Ceylon-Zimt (optional)",
@@ -7306,6 +7685,7 @@
     "title": "Apfelringe im Dinkel-Joghurt-Mantel",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
+    "ergibt": "20 Apfelringe",
     "categories": [
       "obst",
       "getreide"
@@ -7341,7 +7721,7 @@
       },
       {
         "name": "Rapsöl zum Ausbacken",
-        "amount": "1 bis 2 EL"
+        "amount": "1,5 EL"
       }
     ],
     "instructions": "1. Verquirl Ei, Joghurt und Milch und rühr Mehl, Backpulver und Zimt zu einem dickflüssigen Teig unter. Lass ihn kurz stehen, während du die Äpfel vorbereitest. 2. Schäl die Äpfel, stich das Kerngehäuse aus und schneide sie quer in etwa 5 mm dünne Ringe. 3. Erhitze etwas Öl in einer beschichteten Pfanne bei mittlerer Hitze. 4. Zieh die Apfelringe einzeln durch den Teig, lass überschüssigen Teig abtropfen und leg sie in die Pfanne. 5. Back sie pro Seite 2 bis 3 Minuten goldbraun, der Apfel soll dabei weich werden. 6. Auf Küchenpapier abtropfen und abkühlen lassen; für jüngere Babys in Viertel oder Streifen schneiden.",
@@ -7366,6 +7746,7 @@
     "title": "Sardinen-Gurken-Creme zum Aufstreichen",
     "ageRecommendation": 6,
     "prepTime": "5 Minuten",
+    "ergibt": "1 Schälchen",
     "categories": [
       "gemuese"
     ],
@@ -7384,7 +7765,7 @@
       },
       {
         "name": "Zitronensaft (optional)",
-        "amount": "einige Tropfen"
+        "amount": "½ TL"
       }
     ],
     "instructions": "1. Lass die Sardinen gut abtropfen, zupf sie auseinander und entferne größere Gräten sowie die Wirbelsäule. 2. Zerdrück das Fischfleisch mit der Gabel sehr fein. 3. Reib die Gurke, gib sie in ein Tuch und drück die Flüssigkeit kräftig aus. 4. Verrühr Fisch, Frischkäse und Gurke zu einer glatten Creme und gib nach Wunsch ein paar Tropfen Zitronensaft dazu. 5. Streich sie dünn auf weiche Brotstreifen, Dinkelwaffeln oder Reiswaffeln ohne Salz.",
@@ -7413,22 +7794,26 @@
     "title": "Kiwi-Joghurt-Schälchen mit Mandelmus",
     "ageRecommendation": 8,
     "prepTime": "5 Minuten + 5 Minuten Quellzeit",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
     ],
     "ingredients": [
       {
-        "name": "Naturjoghurt, 3,5 % Fett (oder Quark)",
+        "name": "Naturjoghurt, 3,5 % Fett",
         "amount": "90 g"
       },
       {
-        "name": "reife, weiche Kiwi",
-        "amount": "1 kleine (etwa 70 g)"
+        "name": "kleine reife, weiche Kiwi",
+        "amount": "1 Stück (etwa 70 g)"
       },
       {
         "name": "zarte Haferflocken oder Hirseflocken",
-        "amount": "1 bis 2 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "helles Mandelmus ohne Zusätze",
@@ -7459,6 +7844,10 @@
     "title": "Kiwi-Hafer-Pfannküchlein",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
@@ -7478,7 +7867,7 @@
       },
       {
         "name": "Wasser oder Milch",
-        "amount": "1 bis 2 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Rapsöl zum Ausbacken",
@@ -7509,6 +7898,10 @@
     "title": "Dinkelgrießbrei mit warmem Kiwispiegel",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "obst",
       "getreide"
@@ -7556,6 +7949,7 @@
     "title": "Apfelscheiben-Waffeln am Stiel",
     "ageRecommendation": 12,
     "prepTime": "20 Minuten + 25 Minuten Backzeit",
+    "ergibt": "10 Apfelwaffeln",
     "categories": [
       "obst",
       "getreide"
@@ -7587,7 +7981,7 @@
       },
       {
         "name": "Weinsteinbackpulver",
-        "amount": "1½ TL"
+        "amount": "1,5 TL"
       },
       {
         "name": "Ceylon-Zimt, plus etwas zum Bestreuen",
@@ -7599,7 +7993,7 @@
       },
       {
         "name": "Holzspieße oder Eisstiele aus Holz",
-        "amount": "etwa 10 Stück"
+        "amount": "10 Stück"
       }
     ],
     "instructions": "1. Wasch die Äpfel, stich das Kerngehäuse aus und schneide sie quer in etwa 1 cm dicke Scheiben. 2. Steck jede Scheibe vorsichtig von der Seite auf einen Holzstiel. 3. Rühr Butter, Eier und Apfelmark cremig und gieß nach und nach die Milch dazu. 4. Misch Mehl, Backpulver und Zimt und rühr es kurz unter, bis ein dickflüssiger, glatter Teig entsteht. 5. Heiz das Waffeleisen vor und pinsle es dünn mit Öl ein. 6. Zieh die Apfelscheiben am Stiel durch den Teig, lass ihn etwas abtropfen und back sie im Waffeleisen 4 bis 5 Minuten, bis sie goldbraun und durchgegart sind. 7. Bestreu die Waffeln noch warm mit etwas Zimt und lass sie abkühlen.",
@@ -7626,6 +8020,7 @@
     "title": "Beeren-Quarkschnitten mit Banane und Grieß",
     "ageRecommendation": 10,
     "prepTime": "10 Minuten + 35 Minuten Backzeit",
+    "ergibt": "12 Schnitten",
     "categories": [
       "obst",
       "getreide"
@@ -7680,6 +8075,10 @@
     "title": "Tomaten-Erbsen-Orzo aus einem Topf",
     "ageRecommendation": 8,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 2
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -7711,7 +8110,7 @@
       },
       {
         "name": "Frischkäse natur",
-        "amount": "1 bis 2 EL"
+        "amount": "1,5 EL"
       }
     ],
     "instructions": "1. Schneide die Tomaten in kleine Würfel. Für jüngere Babys vorher kurz überbrühen und die Haut abziehen. 2. Erhitze das Öl in einem großen Topf und dünste die Tomatenwürfel 2 Minuten an. 3. Gib Orzo, passierte Tomaten, Erbsen und Wasser dazu und bring alles zum Köcheln. 4. Lass den Eintopf bei mittlerer Hitze 13 bis 16 Minuten unter häufigem Rühren garen, bis die Nudeln weich sind und die Flüssigkeit fast aufgenommen ist. Bei Bedarf einen Schluck Wasser ergänzen. 5. Nimm den Topf vom Herd und rühr den Frischkäse ein. 6. Nimm die Babyportion ab, zerdrück die Erbsen leicht und lass sie abkühlen. Den Rest für die Erwachsenen mit Salz, Pfeffer und Kräutern abschmecken.",
@@ -7737,6 +8136,7 @@
     "title": "Kiwi-Kokos-Pfannküchlein mit Hirse, ohne Ei",
     "ageRecommendation": 7,
     "prepTime": "15 Minuten",
+    "ergibt": "10 Pfannküchlein",
     "categories": [
       "obst",
       "getreide"
@@ -7768,7 +8168,7 @@
       },
       {
         "name": "Rapsöl oder Kokosöl zum Ausbacken",
-        "amount": "1 bis 2 TL"
+        "amount": "1,5 TL"
       }
     ],
     "instructions": "1. Mahl Hafer- und Hirseflocken im Mixer zu feinem Mehl. 2. Schäl die Kiwis, schneide den harten Mittelstrunk heraus und zerdrück das Fruchtfleisch in einer Schüssel mit der Gabel. 3. Rühr Flockenmehl, Kokosraspel, Apfelmark und Kokosmilch unter, bis ein dicker, streichfähiger Teig entsteht. Lass ihn 5 Minuten quellen. 4. Erhitze etwas Öl in einer beschichteten Pfanne bei mittlerer Hitze, setz esslöffelgroße Kleckse hinein und streich sie leicht flach. 5. Back die Küchlein pro Seite 3 bis 4 Minuten, bis sie fest und goldbraun sind. Ohne Ei brauchen sie etwas Geduld beim Wenden. 6. Abkühlen lassen und für kleine Hände in Streifen schneiden.",
@@ -7798,6 +8198,10 @@
     "title": "Rinderhack-Zucchini-Sticks aus der Pfanne",
     "ageRecommendation": 8,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 1,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
@@ -7832,7 +8236,7 @@
       },
       {
         "name": "Rapsöl zum Braten",
-        "amount": "1 bis 2 TL"
+        "amount": "1,5 TL"
       }
     ],
     "instructions": "1. Raspel die Zucchini fein und drück sie in einem Tuch kräftig aus. Würfel die Zwiebel so klein wie möglich. 2. Verknete Hackfleisch, Zucchini, Zwiebel, Haferflocken, Tomatenmark und Gewürze gründlich mit den Händen. Lass die Masse 5 Minuten ziehen. 3. Forme mit feuchten Händen 9 bis 10 fingerlange, etwa daumendicke Sticks, so kann dein Baby sie gut festhalten. 4. Brat sie im Öl bei mittlerer Hitze rundum 8 bis 10 Minuten, bis sie gebräunt und innen vollständig durchgegart sind. Bei Bedarf den Deckel kurz auflegen. 5. Auf Küchenpapier abtropfen und lauwarm abkühlen lassen.",
@@ -7858,6 +8262,7 @@
     "title": "Kakao-Heidelbeer-Bananenbrot mit Buchweizen",
     "ageRecommendation": 12,
     "prepTime": "15 Minuten + 45 Minuten Backzeit",
+    "ergibt": "1 Kastenbrot",
     "categories": [
       "obst",
       "getreide"
@@ -7932,6 +8337,7 @@
     "title": "Grüne Avocado-Bananen-Waffeln",
     "ageRecommendation": 7,
     "prepTime": "10 Minuten",
+    "ergibt": "2 Waffeln",
     "categories": [
       "obst",
       "getreide"
@@ -7987,6 +8393,7 @@
     "title": "Rote-Bete-Hafer-Knabberstangen",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten + 15 Minuten Backzeit",
+    "ergibt": "16 Stangen",
     "categories": [
       "gemuese",
       "getreide"
@@ -8014,7 +8421,7 @@
       },
       {
         "name": "Wasser",
-        "amount": "40 bis 60 ml"
+        "amount": "50 ml"
       }
     ],
     "instructions": "1. Heiz den Ofen auf 180 °C Ober-/Unterhitze vor und leg ein Blech mit Backpapier aus. 2. Verknete Rote-Bete-Püree, Mehl, Haferflocken, Backpulver und Öl. Gib nach und nach so viel Wasser dazu, dass ein weicher, nicht klebender Teig entsteht. 3. Roll den Teig auf etwas Mehl etwa 1 cm dick aus und schneide ihn in fingerlange Stangen. 4. Leg die Stangen mit Abstand aufs Blech und back sie 12 bis 15 Minuten. Sie sollen fest werden, aber innen weich bleiben. 5. Auf einem Gitter abkühlen lassen.",
@@ -8041,6 +8448,7 @@
     "title": "Pinke Rote-Bete-Bananen-Muffins",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten + 20 Minuten Backzeit",
+    "ergibt": "12 Muffins",
     "categories": [
       "gemuese",
       "obst",
@@ -8069,7 +8477,7 @@
       },
       {
         "name": "Weinsteinbackpulver",
-        "amount": "1½ TL"
+        "amount": "1,5 TL"
       },
       {
         "name": "Wasser oder Apfel-Direktsaft",
@@ -8101,6 +8509,10 @@
     "title": "Grüne Spinat-Frischkäse-Nudeln aus einem Topf",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -8108,19 +8520,19 @@
     "ingredients": [
       {
         "name": "kurze Nudeln (zum Beispiel Fusilli oder Penne)",
-        "amount": "160 g"
+        "amount": "240 g"
       },
       {
         "name": "TK-Blattspinat, aufgetaut und fein gehackt",
-        "amount": "110 g"
+        "amount": "160 g"
       },
       {
         "name": "Wasser, ungesalzen",
-        "amount": "420 ml"
+        "amount": "630 ml"
       },
       {
-        "name": "Frischkäse natur (oder 1 EL helles Mandelmus)",
-        "amount": "2 bis 3 EL"
+        "name": "Frischkäse natur (oder 1,5 EL helles Mandelmus)",
+        "amount": "4 EL"
       }
     ],
     "instructions": "1. Gib Nudeln, gehackten Spinat und Wasser zusammen in einen Topf und bring alles zum Kochen. 2. Lass es bei mittlerer Hitze 10 bis 12 Minuten offen köcheln und rühr dabei öfter um, bis die Nudeln weich sind und das Wasser fast aufgenommen ist. 3. Zieh den Topf vom Herd und rühr den Frischkäse ein, bis eine sämige grüne Soße an den Nudeln haftet. 4. Nimm die Babyportion ab und lass sie abkühlen. 5. Den Rest für Erwachsene mit Salz, Pfeffer, Knoblauch, etwas Zitronensaft und Parmesan abschmecken.",
@@ -8146,6 +8558,7 @@
     "title": "Grüne Spinat-Bananen-Waffeln",
     "ageRecommendation": 7,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
+    "ergibt": "6 Waffeln",
     "categories": [
       "gemuese",
       "obst",
@@ -8177,8 +8590,8 @@
         "amount": "1 TL"
       },
       {
-        "name": "Rapsöl",
-        "amount": "1 EL plus etwas für das Waffeleisen"
+        "name": "Rapsöl, plus etwas für das Waffeleisen",
+        "amount": "1 EL"
       }
     ],
     "instructions": "1. Wasch den Spinat und püriere ihn mit Banane, Ei, Milch und Öl, bis die Masse gleichmäßig grün ist. 2. Rühr Mehl und Backpulver unter und lass den Teig 5 Minuten stehen. 3. Back im gefetteten, heißen Waffeleisen portionsweise grüne Waffeln. 4. Alternativ den Teig in 10 bis 12 Mini-Muffinförmchen füllen und bei 180 °C Ober-/Unterhitze etwa 15 Minuten backen. 5. Auskühlen lassen und in Streifen oder Hälften anbieten.",
@@ -8203,6 +8616,7 @@
     "title": "Weiche Heidelbeer-Dinkel-Stangen",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
+    "ergibt": "14 Stangen",
     "categories": [
       "obst",
       "getreide"
@@ -8253,6 +8667,7 @@
     "title": "Lila Heidelbeer-Bananen-Muffins",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten + 20 Minuten Backzeit",
+    "ergibt": "12 Muffins",
     "categories": [
       "obst",
       "getreide"
@@ -8309,6 +8724,10 @@
     "title": "Dünne Eier-Röllchen mit Tomaten-Kräuter-Creme",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 0,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
@@ -8326,12 +8745,12 @@
         "amount": "1 TL"
       },
       {
-        "name": "reife Tomate",
-        "amount": "½ kleine (etwa 40 g)"
+        "name": "kleine reife Tomate",
+        "amount": "½ Stück (etwa 40 g)"
       },
       {
-        "name": "glatte Petersilie oder Schnittlauch",
-        "amount": "1 TL, fein gehackt"
+        "name": "glatte Petersilie oder Schnittlauch, fein gehackt",
+        "amount": "1 TL"
       },
       {
         "name": "Frischkäse natur",
@@ -8363,6 +8782,10 @@
     "title": "Herbstliche Linsen-Nudeln mit Karotte aus einem Topf",
     "ageRecommendation": 8,
     "prepTime": "5 Minuten + 25 Minuten Kochzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -8381,19 +8804,19 @@
         "amount": "2 Stück (etwa 160 g)"
       },
       {
-        "name": "Kirschtomaten (oder 100 g Zucchini, Kürbis oder Paprika)",
-        "amount": "8 bis 10 Stück (etwa 100 g)"
+        "name": "Kirschtomaten (8 bis 10 Stück; oder 100 g Zucchini, Kürbis oder Paprika)",
+        "amount": "100 g"
       },
       {
         "name": "Wasser oder Gemüsebrühe ohne Salz",
-        "amount": "850 ml bis 1 l"
+        "amount": "900 ml"
       },
       {
         "name": "Frischkäse natur",
-        "amount": "1 gehäufter EL"
+        "amount": "1,5 EL"
       }
     ],
-    "instructions": "1. Spül die Linsen in einem Sieb ab, bis das Wasser klar abläuft. Schäl die Karotten und würfle sie klein, viertle die Tomaten. 2. Gib Nudeln, Linsen, Gemüse und 850 ml Wasser in einen großen Topf und bring alles zum Kochen. 3. Lass es bei mittlerer Hitze 20 bis 25 Minuten köcheln. Rühr regelmäßig um und gieß nach, wenn es zu trocken wird. Am Ende sollen Nudeln, Linsen und Karotten weich sein und eine cremige Masse bilden. 4. Nimm den Topf vom Herd und rühr den Frischkäse ein. 5. Nimm die Babyportion ab und zerdrück sie bei Bedarf etwas. Den Rest für Erwachsene mit Salz, Pfeffer und Kräutern würzen.",
+    "instructions": "1. Spül die Linsen in einem Sieb ab, bis das Wasser klar abläuft. Schäl die Karotten und würfle sie klein, viertle die Tomaten. 2. Gib Nudeln, Linsen, Gemüse und 900 ml Wasser in einen großen Topf und bring alles zum Kochen. 3. Lass es bei mittlerer Hitze 20 bis 25 Minuten köcheln. Rühr regelmäßig um und gieß nach, wenn es zu trocken wird. Am Ende sollen Nudeln, Linsen und Karotten weich sein und eine cremige Masse bilden. 4. Nimm den Topf vom Herd und rühr den Frischkäse ein. 5. Nimm die Babyportion ab und zerdrück sie bei Bedarf etwas. Den Rest für Erwachsene mit Salz, Pfeffer und Kräutern würzen.",
     "tips": [
       "Linsen liefern pflanzliches Eisen und Eiweiß. Ein Stück Paprika oder etwas Obst als Nachtisch bringt Vitamin C, das die Eisenaufnahme verbessert.",
       "Rote und gelbe Linsen zerfallen beim Kochen und machen das Gericht cremig. Einweichen ist nicht nötig.",
@@ -8416,6 +8839,7 @@
     "title": "Apfel-Nektarinen-Hafer-Stangen vom Blech",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten + 20 Minuten Backzeit",
+    "ergibt": "30 Stangen",
     "categories": [
       "obst",
       "getreide"
@@ -8447,7 +8871,7 @@
       },
       {
         "name": "Milch (unter 1 Jahr: Säuglingsmilch oder Wasser)",
-        "amount": "3 bis 4 EL"
+        "amount": "3,5 EL"
       },
       {
         "name": "Ceylon-Zimt (optional)",
@@ -8475,6 +8899,7 @@
     "title": "Fruchtmus-Muffins aus dem Obstgläschen",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten + 20 Minuten Backzeit",
+    "ergibt": "10 Muffins",
     "categories": [
       "obst",
       "getreide"
@@ -8498,7 +8923,7 @@
       },
       {
         "name": "Milch (unter 1 Jahr: Säuglingsmilch oder Wasser)",
-        "amount": "30 bis 50 ml"
+        "amount": "40 ml"
       },
       {
         "name": "Dinkelmehl Type 630",
@@ -8541,6 +8966,10 @@
     "title": "Couscous-Pfanne mit Erbsen, Karotte und Rührei",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -8548,38 +8977,38 @@
     "ingredients": [
       {
         "name": "Couscous (oder zarte Hirseflocken)",
-        "amount": "70 g"
+        "amount": "140 g"
       },
       {
         "name": "kochendes Wasser",
-        "amount": "110 ml"
+        "amount": "220 ml"
       },
       {
         "name": "Erbsen, tiefgekühlt",
-        "amount": "60 g"
+        "amount": "120 g"
       },
       {
-        "name": "kleine Karotte, fein geraspelt",
-        "amount": "1 Stück (etwa 60 g)"
+        "name": "kleine Karotten, fein geraspelt",
+        "amount": "2 Stück (etwa 120 g)"
       },
       {
         "name": "Eier (Größe M)",
-        "amount": "2 Stück"
+        "amount": "4 Stück"
       },
       {
         "name": "Rapsöl",
-        "amount": "1 TL"
+        "amount": "2 TL"
       },
       {
         "name": "Frischkäse natur",
-        "amount": "1 EL"
+        "amount": "2 EL"
       },
       {
         "name": "glatte Petersilie, fein gehackt (optional)",
-        "amount": "1 TL"
+        "amount": "2 TL"
       }
     ],
-    "instructions": "1. Übergieß den Couscous in einer Schüssel mit dem kochenden Wasser, deck ihn ab und lass ihn 5 Minuten quellen. 2. Erhitze inzwischen das Öl in einer Pfanne und dünste Karotte und Erbsen mit 2 EL Wasser zugedeckt etwa 5 Minuten weich. 3. Verquirl die Eier, gieß sie zum Gemüse und rühr so lange, bis sie vollständig gestockt sind. 4. Lockere den Couscous mit einer Gabel auf, gib ihn in die Pfanne und rühr den Frischkäse und die Petersilie unter. 5. Nimm die Babyportion ab, zerdrück die Erbsen leicht und lass alles etwas abkühlen. Erwachsene würzen ihre Portion mit Salz und Pfeffer.",
+    "instructions": "1. Übergieß den Couscous in einer Schüssel mit dem kochenden Wasser, deck ihn ab und lass ihn 5 Minuten quellen. 2. Erhitze inzwischen das Öl in einer Pfanne und dünste Karotte und Erbsen mit 4 EL Wasser zugedeckt etwa 5 Minuten weich. 3. Verquirl die Eier, gieß sie zum Gemüse und rühr so lange, bis sie vollständig gestockt sind. 4. Lockere den Couscous mit einer Gabel auf, gib ihn in die Pfanne und rühr den Frischkäse und die Petersilie unter. 5. Nimm die Babyportion ab, zerdrück die Erbsen leicht und lass alles etwas abkühlen. Erwachsene würzen ihre Portion mit Salz und Pfeffer.",
     "tips": [
       "Couscous muss nicht gekocht werden, er quillt in heißem Wasser. Damit ist das Gericht an hektischen Abenden schnell fertig.",
       "Erbsen für Babys unter einem Jahr leicht zerdrücken, ganz und rund können sie ein Erstickungsrisiko sein.",
@@ -8601,48 +9030,52 @@
     "title": "Warmes Rote-Linsen-Pfännchen mit Zucchini und Paprika",
     "ageRecommendation": 8,
     "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
     "ingredients": [
       {
         "name": "rote Linsen",
-        "amount": "60 g"
+        "amount": "180 g"
       },
       {
         "name": "Wasser",
-        "amount": "200 ml"
+        "amount": "600 ml"
       },
       {
         "name": "Zucchini, fein gewürfelt",
-        "amount": "80 g"
+        "amount": "240 g"
       },
       {
         "name": "rote Paprika, entkernt und fein gewürfelt",
-        "amount": "50 g"
+        "amount": "150 g"
       },
       {
         "name": "passierte Tomaten ohne Salzzusatz",
-        "amount": "3 EL"
+        "amount": "150 ml"
       },
       {
         "name": "Rapsöl",
-        "amount": "1 TL"
+        "amount": "1 EL"
       },
       {
         "name": "mildes Currypulver",
-        "amount": "1 Prise"
+        "amount": "½ TL"
       },
       {
         "name": "gemahlener Kreuzkümmel",
-        "amount": "1 Prise"
+        "amount": "½ TL"
       },
       {
         "name": "Naturjoghurt, 3,5 % Fett",
-        "amount": "2 EL"
+        "amount": "6 EL"
       }
     ],
-    "instructions": "1. Spül die Linsen in einem Sieb gründlich ab. 2. Erhitze das Öl in einer kleinen Pfanne oder einem Topf und dünste Zucchini und Paprika 2 bis 3 Minuten an. 3. Gib Linsen, Wasser, passierte Tomaten und die Gewürze dazu und lass alles zugedeckt bei kleiner Hitze 10 bis 12 Minuten köcheln, bis die Linsen zerfallen und das Gemüse weich ist. Wird es zu trocken, etwas Wasser nachgießen. 4. Lass das Pfännchen kurz abkühlen und setz einen Klecks Joghurt darauf. 5. Für jüngere Babys mit der Gabel zerdrücken, ältere löffeln es stückig.",
+    "instructions": "1. Spül die Linsen in einem Sieb gründlich ab. 2. Erhitze das Öl in einem Topf und dünste Zucchini und Paprika 2 bis 3 Minuten an. 3. Gib Linsen, Wasser, passierte Tomaten und die Gewürze dazu und lass alles zugedeckt bei kleiner Hitze 10 bis 12 Minuten köcheln, bis die Linsen zerfallen und das Gemüse weich ist. Wird es zu trocken, etwas Wasser nachgießen. 4. Lass das Pfännchen kurz abkühlen und setz einen Klecks Joghurt darauf. 5. Für jüngere Babys mit der Gabel zerdrücken, ältere löffeln es stückig.",
     "tips": [
       "Rote Linsen liefern pflanzliches Eisen und Eiweiß. Paprika und Tomate bringen Vitamin C mit, das die Eisenaufnahme verbessert.",
       "Der Joghurt mildert die Gewürze und kühlt das Gericht ab. Ohne Joghurt ist das Pfännchen vegan.",
@@ -8666,6 +9099,10 @@
     "title": "Überbackene Gemüse-Brothäppchen aus dem Ofen",
     "ageRecommendation": 12,
     "prepTime": "10 Minuten + 10 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -8673,23 +9110,23 @@
     "ingredients": [
       {
         "name": "weiches Vollkorn- oder Mischbrot",
-        "amount": "2 Scheiben"
+        "amount": "6 Scheiben"
       },
       {
         "name": "Frischkäse natur (oder Tomatenmark ohne Salzzusatz)",
-        "amount": "2 EL"
+        "amount": "6 EL"
       },
       {
-        "name": "reife Tomate, ohne Kerne fein gewürfelt",
-        "amount": "½ Stück"
+        "name": "reife Tomaten, ohne Kerne fein gewürfelt",
+        "amount": "2 Stück"
       },
       {
         "name": "Zucchini oder aufgetauter Blattspinat, fein gehackt",
-        "amount": "30 g"
+        "amount": "90 g"
       },
       {
         "name": "junger Gouda, fein gerieben",
-        "amount": "20 g"
+        "amount": "60 g"
       }
     ],
     "instructions": "1. Heiz den Ofen auf 180 °C Ober-/Unterhitze vor und leg ein Blech mit Backpapier aus. 2. Bestreich die Brotscheiben dünn mit Frischkäse. 3. Verteil Tomate und Zucchini darauf und streu den Käse darüber. 4. Back die Brote 8 bis 10 Minuten, bis der Käse geschmolzen ist. 5. Lass sie abkühlen und schneid sie in Streifen oder kleine Quadrate. Geschmolzener Käse bleibt lange heiß, deshalb vor dem Servieren die Temperatur prüfen.",
@@ -8715,6 +9152,10 @@
     "title": "Goldhirse-Gemüse-Auflauf mit Käsehaube",
     "ageRecommendation": 10,
     "prepTime": "20 Minuten + 25 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -8722,46 +9163,46 @@
     "ingredients": [
       {
         "name": "Goldhirse",
-        "amount": "100 g"
-      },
-      {
-        "name": "Wasser",
-        "amount": "250 ml"
-      },
-      {
-        "name": "Zucchini, geraspelt",
         "amount": "150 g"
       },
       {
+        "name": "Wasser",
+        "amount": "380 ml"
+      },
+      {
+        "name": "Zucchini, geraspelt",
+        "amount": "220 g"
+      },
+      {
         "name": "Karotte, geraspelt",
-        "amount": "100 g"
+        "amount": "150 g"
       },
       {
         "name": "Erbsen, tiefgekühlt",
-        "amount": "80 g"
+        "amount": "120 g"
       },
       {
         "name": "Eier (Größe M)",
-        "amount": "2 Stück"
+        "amount": "3 Stück"
       },
       {
         "name": "Milch",
-        "amount": "100 ml"
+        "amount": "150 ml"
       },
       {
         "name": "Frischkäse natur",
-        "amount": "2 EL"
+        "amount": "3 EL"
       },
       {
         "name": "junger Gouda, gerieben",
-        "amount": "40 g"
+        "amount": "60 g"
       },
       {
         "name": "Rapsöl",
-        "amount": "1 TL"
+        "amount": "1,5 TL"
       }
     ],
-    "instructions": "1. Spül die Hirse heiß ab, bring sie mit dem Wasser zum Kochen und lass sie zugedeckt bei kleiner Hitze 15 Minuten quellen. 2. Heiz den Ofen auf 180 °C Ober-/Unterhitze vor und fette eine Auflaufform mit dem Öl ein. 3. Dünste Zucchini, Karotte und Erbsen in einer Pfanne mit 3 EL Wasser etwa 5 Minuten weich. 4. Verquirl Eier, Milch und Frischkäse und misch Hirse und Gemüse darunter. 5. Füll die Masse in die Form, streu den Käse darüber und back den Auflauf 20 bis 25 Minuten, bis er fest und goldbraun ist. 6. Nimm die Babyportion ab und lass sie gut abkühlen. Erwachsene würzen am Tisch mit Salz, Pfeffer und Muskat.",
+    "instructions": "1. Spül die Hirse heiß ab, bring sie mit dem Wasser zum Kochen und lass sie zugedeckt bei kleiner Hitze 15 Minuten quellen. 2. Heiz den Ofen auf 180 °C Ober-/Unterhitze vor und fette eine Auflaufform mit dem Öl ein. 3. Dünste Zucchini, Karotte und Erbsen in einer Pfanne mit 4 EL Wasser etwa 5 Minuten weich. 4. Verquirl Eier, Milch und Frischkäse und misch Hirse und Gemüse darunter. 5. Füll die Masse in die Form, streu den Käse darüber und back den Auflauf 20 bis 25 Minuten, bis er fest und goldbraun ist. 6. Nimm die Babyportion ab und lass sie gut abkühlen. Erwachsene würzen am Tisch mit Salz, Pfeffer und Muskat.",
     "tips": [
       "Hirse ist von Natur aus glutenfrei und liefert Eisen und Magnesium.",
       "Pfannen-Variante: Die Masse ohne Ofen in einer beschichteten Pfanne bei kleiner Hitze mit Deckel 10 Minuten stocken lassen.",
@@ -8783,45 +9224,49 @@
     "title": "Süßkartoffel-Linsen-Eintopf mit Spinat",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten + 20 Minuten Kochzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
     "ingredients": [
       {
         "name": "Süßkartoffeln, gewürfelt",
-        "amount": "300 g"
+        "amount": "450 g"
       },
       {
         "name": "rote Linsen",
-        "amount": "80 g"
+        "amount": "120 g"
       },
       {
         "name": "Karotte, gewürfelt",
-        "amount": "1 Stück (etwa 80 g)"
+        "amount": "120 g"
       },
       {
         "name": "Blattspinat, tiefgekühlt",
-        "amount": "80 g"
+        "amount": "120 g"
       },
       {
         "name": "passierte Tomaten ohne Salzzusatz",
-        "amount": "200 ml"
+        "amount": "300 ml"
       },
       {
         "name": "Wasser",
-        "amount": "400 ml"
+        "amount": "600 ml"
       },
       {
         "name": "Rapsöl",
-        "amount": "1 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Kokosmilch aus der Dose, ungesüßt",
-        "amount": "3 EL"
+        "amount": "4 EL"
       },
       {
         "name": "mildes Currypulver",
-        "amount": "½ TL"
+        "amount": "1 TL"
       },
       {
         "name": "gemahlener Kreuzkümmel",
@@ -8855,6 +9300,10 @@
     "title": "Herzhafte Polenta-Zucchini-Schnitten",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten + 60 Minuten Kühlzeit + 10 Minuten Bratzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -8862,31 +9311,31 @@
     "ingredients": [
       {
         "name": "Maisgrieß (Polenta)",
-        "amount": "80 g"
+        "amount": "160 g"
       },
       {
         "name": "Milch (unter 1 Jahr: zur Hälfte Wasser)",
-        "amount": "250 ml"
+        "amount": "500 ml"
       },
       {
         "name": "Wasser",
-        "amount": "150 ml"
+        "amount": "300 ml"
       },
       {
         "name": "Zucchini, fein geraspelt und ausgedrückt (oder 40 g gehackter Blattspinat)",
-        "amount": "60 g"
+        "amount": "120 g"
       },
       {
         "name": "Butter",
-        "amount": "1 TL"
+        "amount": "2 TL"
       },
       {
         "name": "junger Gouda, fein gerieben (optional)",
-        "amount": "15 g"
+        "amount": "30 g"
       },
       {
         "name": "Rapsöl zum Braten",
-        "amount": "1 TL"
+        "amount": "2 TL"
       }
     ],
     "instructions": "1. Bring Milch und Wasser in einem Topf zum Kochen und lass den Maisgrieß unter Rühren einrieseln. 2. Rühr Zucchini, Butter und nach Wunsch den Käse ein und lass die Polenta bei kleiner Hitze 5 Minuten unter Rühren dick einkochen. 3. Streich die Masse etwa 1,5 cm dick auf ein mit Backpapier ausgelegtes Brett oder in eine flache Form und lass sie mindestens 1 Stunde fest werden. 4. Schneid die Polenta in fingerlange Streifen. 5. Brat sie im Öl bei mittlerer Hitze pro Seite 3 bis 4 Minuten an oder back sie bei 200 °C 15 Minuten im Ofen. 6. Abkühlen lassen und zum Selbstgreifen servieren.",
@@ -8916,6 +9365,10 @@
     "title": "Lachs-Reis-Pfanne mit Zucchini und Erbsen",
     "ageRecommendation": 8,
     "prepTime": "30 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -8923,42 +9376,42 @@
     "ingredients": [
       {
         "name": "Reis (Rohgewicht)",
-        "amount": "120 g"
+        "amount": "180 g"
       },
       {
         "name": "Lachsfilet ohne Haut, grätenfrei",
-        "amount": "200 g"
+        "amount": "300 g"
       },
       {
         "name": "Zucchini, gewürfelt",
-        "amount": "150 g"
+        "amount": "220 g"
       },
       {
         "name": "Karotte, fein gewürfelt",
-        "amount": "1 Stück (etwa 80 g)"
+        "amount": "120 g"
       },
       {
         "name": "Erbsen, tiefgekühlt",
-        "amount": "80 g"
+        "amount": "120 g"
       },
       {
         "name": "Rapsöl",
-        "amount": "1 EL"
+        "amount": "1,5 EL"
       },
       {
         "name": "Naturjoghurt, 3,5 % Fett, oder Kochsahne",
-        "amount": "3 EL"
+        "amount": "5 EL"
       },
       {
         "name": "Zitronensaft",
-        "amount": "1 TL"
+        "amount": "1,5 TL"
       },
       {
         "name": "Dill oder Petersilie, fein gehackt",
-        "amount": "1 TL"
+        "amount": "1,5 TL"
       }
     ],
-    "instructions": "1. Koch den Reis in reichlich ungesalzenem Wasser weich und gieß ihn ab. 2. Schneid den Lachs in kleine Würfel und prüf ihn dabei noch einmal mit den Fingern auf Gräten. 3. Dünste Karotte, Zucchini und Erbsen im Öl mit 3 EL Wasser zugedeckt etwa 6 Minuten weich. 4. Leg die Lachswürfel aufs Gemüse und gare sie zugedeckt bei kleiner Hitze 4 bis 5 Minuten, bis sie innen nicht mehr glasig sind. 5. Rühr Reis, Joghurt oder Sahne, Zitronensaft und Kräuter vorsichtig unter. 6. Nimm die Babyportion ab und zerdrück Lachs und Erbsen leicht. Erwachsene würzen mit Salz und Pfeffer nach.",
+    "instructions": "1. Koch den Reis in reichlich ungesalzenem Wasser weich und gieß ihn ab. 2. Schneid den Lachs in kleine Würfel und prüf ihn dabei noch einmal mit den Fingern auf Gräten. 3. Dünste Karotte, Zucchini und Erbsen im Öl mit 4 EL Wasser zugedeckt etwa 6 Minuten weich. 4. Leg die Lachswürfel aufs Gemüse und gare sie zugedeckt bei kleiner Hitze 4 bis 5 Minuten, bis sie innen nicht mehr glasig sind. 5. Rühr Reis, Joghurt oder Sahne, Zitronensaft und Kräuter vorsichtig unter. 6. Nimm die Babyportion ab und zerdrück Lachs und Erbsen leicht. Erwachsene würzen mit Salz und Pfeffer nach.",
     "tips": [
       "Mit Hähnchenbrust statt Lachs gelingt das Gericht genauso. Das Fleisch muss dann vollständig durchgegart sein, innen darf nichts mehr rosa sein.",
       "Lachs liefert Omega-3-Fettsäuren und Vitamin D. Ein- bis zweimal Fisch pro Woche ist für Kinder ideal.",
@@ -8981,6 +9434,10 @@
     "title": "Milde Wurzelgemüsesuppe mit Sternchennudeln",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten + 25 Minuten Kochzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -9041,6 +9498,10 @@
     "title": "Cremiger Nudel-Hack-Auflauf mit Zucchini",
     "ageRecommendation": 10,
     "prepTime": "25 Minuten + 25 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -9107,6 +9568,10 @@
     "title": "Butterweicher Hackfleisch-Kartoffel-Topf",
     "ageRecommendation": 8,
     "prepTime": "10 Minuten + 20 Minuten Kochzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese"
     ],
@@ -9168,6 +9633,10 @@
     "title": "Gefüllte Spitzpaprika mit Hack und Reis",
     "ageRecommendation": 10,
     "prepTime": "20 Minuten + 30 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -9228,6 +9697,10 @@
     "title": "Schnelle Rinderhack-Gemüse-Bolognese",
     "ageRecommendation": 8,
     "prepTime": "25 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -9287,6 +9760,7 @@
     "title": "Weiche Apfel-Lebkuchentaler ohne Zucker",
     "ageRecommendation": 12,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
+    "ergibt": "16 Taler",
     "categories": [
       "obst",
       "getreide"
@@ -9348,6 +9822,7 @@
     "title": "Weiche Apfel-Zimt-Plätzchen für die Weihnachtsdose",
     "ageRecommendation": 10,
     "prepTime": "10 Minuten + 14 Minuten Backzeit",
+    "ergibt": "16 Plätzchen",
     "categories": [
       "obst",
       "getreide"
@@ -9401,6 +9876,7 @@
     "title": "Weiche Kokos-Apfel-Häufchen",
     "ageRecommendation": 12,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
+    "ergibt": "14 Häufchen",
     "categories": [
       "obst"
     ],
@@ -9447,6 +9923,7 @@
     "title": "Weiche Mandel-Frischkäse-Kissen",
     "ageRecommendation": 10,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
+    "ergibt": "14 Kissen",
     "categories": [
       "getreide"
     ],
@@ -9503,6 +9980,10 @@
     "title": "Milder Apfel-Rotkohl ohne Zucker",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten + 45 Minuten Schmorzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "obst"
@@ -9564,6 +10045,10 @@
     "title": "Weiche Geflügel-Hackbällchen mit Kartoffelpüree",
     "ageRecommendation": 8,
     "prepTime": "25 Minuten + 20 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -9634,6 +10119,10 @@
     "title": "Festlicher Maronen-Kürbis-Nudelauflauf",
     "ageRecommendation": 10,
     "prepTime": "20 Minuten + 25 Minuten Backzeit",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
     "categories": [
       "gemuese",
       "getreide"
@@ -9691,6 +10180,7 @@
     "title": "Bratäpfel mit Hafer-Mandel-Füllung",
     "ageRecommendation": 8,
     "prepTime": "15 Minuten + 30 Minuten Backzeit",
+    "ergibt": "4 Bratäpfel",
     "categories": [
       "obst",
       "getreide"
@@ -9740,6 +10230,253 @@
       "familienessen",
       "weihnachten",
       "ofen"
+    ]
+  },
+  {
+    "id": "apfel-joghurt-zimtkuchen",
+    "title": "Saftiger Apfel-Joghurt-Zimtkuchen",
+    "ageRecommendation": 10,
+    "prepTime": "15 Minuten + 40 Minuten Backzeit",
+    "ergibt": "1 Kastenkuchen",
+    "categories": [
+      "obst",
+      "getreide"
+    ],
+    "ingredients": [
+      {
+        "name": "Naturjoghurt, 3,5 % Fett, eher stichfest",
+        "amount": "220 g"
+      },
+      {
+        "name": "kleine weiche Äpfel, fein geraspelt (oder 120 g Apfelmark ohne Zuckerzusatz)",
+        "amount": "2 Stück (etwa 200 g)"
+      },
+      {
+        "name": "Eier (Größe M)",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Rapsöl oder weiche Butter",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Dinkelmehl Type 630",
+        "amount": "240 g"
+      },
+      {
+        "name": "Weinsteinbackpulver",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ceylon-Zimt",
+        "amount": "1 TL"
+      },
+      {
+        "name": "feine Kokosraspel oder 1 Prise gemahlene Vanille (optional)",
+        "amount": "2 EL"
+      }
+    ],
+    "instructions": "1. Heiz den Ofen auf 175 °C Ober-/Unterhitze vor und leg eine Kastenform oder eine kleine Springform mit Backpapier aus. 2. Verrühr Joghurt, Eier und Öl glatt und misch die Apfelraspel unter. 3. Vermisch Mehl, Backpulver, Zimt und nach Wunsch Vanille oder Kokos und heb alles kurz unter, bis kein Mehl mehr zu sehen ist. 4. Füll den Teig in die Form und back den Kuchen 35 bis 45 Minuten. Mach die Stäbchenprobe. 5. Lass ihn 10 Minuten in der Form ruhen und dann auf einem Gitter auskühlen.",
+    "tips": [
+      "Der Joghurt macht den Kuchen besonders saftig. Ist der Joghurt sehr flüssig, nimm etwas weniger, damit der Teig nicht zu weich wird.",
+      "Für Babys in fingerdicke Streifen schneiden. Erwachsene essen ihn mit einem Klecks Joghurt, Zimt oder etwas Puderzucker.",
+      "Mit 1 TL Lebkuchengewürz statt Zimt wird daraus ein Adventskuchen, dann aber erst ab etwa einem Jahr.",
+      "In Scheiben eingefroren hält der Kuchen etwa 2 Monate."
+    ],
+    "tags": [
+      "fruehstueck",
+      "snack",
+      "fingerfood",
+      "kuchen",
+      "vegetarisch",
+      "ohne-nuesse",
+      "einfrierbar",
+      "unterwegs",
+      "familienessen",
+      "weihnachten",
+      "ofen"
+    ]
+  },
+  {
+    "id": "joghurt-lebkuchen-muffins",
+    "title": "Weiche Joghurt-Lebkuchen-Muffins",
+    "ageRecommendation": 12,
+    "prepTime": "10 Minuten + 18 Minuten Backzeit",
+    "ergibt": "12 Muffins",
+    "categories": [
+      "obst",
+      "getreide"
+    ],
+    "ingredients": [
+      {
+        "name": "Naturjoghurt, 3,5 % Fett",
+        "amount": "150 g"
+      },
+      {
+        "name": "Apfelmark ohne Zuckerzusatz (oder 1 zerdrückte reife Banane)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Ei (Größe M)",
+        "amount": "1 Stück"
+      },
+      {
+        "name": "Rapsöl oder geschmolzene Butter",
+        "amount": "40 ml"
+      },
+      {
+        "name": "Dinkelmehl Type 630 (oder halb Mehl, halb zarte Haferflocken)",
+        "amount": "180 g"
+      },
+      {
+        "name": "Weinsteinbackpulver",
+        "amount": "1,5 TL"
+      },
+      {
+        "name": "Lebkuchengewürz (oder Zimt mit je 1 Prise Kardamom und Nelke)",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": "1. Heiz den Ofen auf 175 °C Umluft vor und stell 10 bis 12 Muffinförmchen bereit oder leg ein Blech mit Backpapier aus. 2. Verrühr Joghurt, Apfelmark, Ei und Öl. 3. Misch Mehl, Backpulver und Gewürz und rühr alles kurz zu einem glatten, dickflüssigen Teig. 4. Füll den Teig in die Förmchen oder setz kleine Kleckse als Taler aufs Blech. 5. Back Muffins 15 bis 18 Minuten und Taler 12 bis 14 Minuten. Mach die Stäbchenprobe und lass alles auf einem Gitter abkühlen.",
+    "tips": [
+      "Weicher und saftiger als klassische Plätzchen und für kleine Hände gut zu greifen.",
+      "Lebkuchengewürz enthält Nelke und Muskat. Deshalb erst ab etwa einem Jahr und sparsam. Für jüngere Babys nur Zimt verwenden.",
+      "Ähnlich wie die Apfel-Lebkuchentaler, durch den Joghurt aber lockerer und muffinartig.",
+      "Einzeln eingefroren halten die Muffins etwa 3 Monate."
+    ],
+    "tags": [
+      "snack",
+      "fingerfood",
+      "muffins",
+      "vegetarisch",
+      "ohne-nuesse",
+      "einfrierbar",
+      "unterwegs",
+      "weihnachten",
+      "ofen"
+    ]
+  },
+  {
+    "id": "advents-joghurtwaffeln-zimtbirne",
+    "title": "Warme Joghurt-Waffeln mit Zimt-Birne",
+    "ageRecommendation": 8,
+    "prepTime": "25 Minuten",
+    "ergibt": "8 Waffeln",
+    "categories": [
+      "obst",
+      "getreide"
+    ],
+    "ingredients": [
+      {
+        "name": "Naturjoghurt, 3,5 % Fett",
+        "amount": "180 g"
+      },
+      {
+        "name": "Eier (Größe M)",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Rapsöl oder geschmolzene Butter",
+        "amount": "60 ml"
+      },
+      {
+        "name": "Dinkelmehl Type 630",
+        "amount": "210 g"
+      },
+      {
+        "name": "Weinsteinbackpulver",
+        "amount": "2 TL"
+      },
+      {
+        "name": "Ceylon-Zimt (davon 1 Prise für die Birnen)",
+        "amount": "½ TL"
+      },
+      {
+        "name": "Wasser oder Milch, bei Bedarf",
+        "amount": "3 EL"
+      },
+      {
+        "name": "reife Birnen oder süße Äpfel",
+        "amount": "2 Stück"
+      },
+      {
+        "name": "Rapsöl für das Waffeleisen",
+        "amount": "1 TL"
+      }
+    ],
+    "instructions": "1. Verrühr Joghurt, Eier und Öl. 2. Misch Mehl, Backpulver und Zimt und rühr sie unter. Ist der Teig sehr fest, gib so viel Wasser oder Milch dazu, dass er dickflüssig vom Löffel fällt. 3. Schäl die Birnen, entferne das Kerngehäuse und schneid sie in Spalten. Dünste sie mit 3 EL Wasser und einer Prise Zimt zugedeckt 5 bis 8 Minuten weich. 4. Heiz das Waffeleisen vor, pinsle es dünn mit Öl ein und back die Waffeln goldbraun und vollständig durch. 5. Lass die Waffeln kurz abkühlen, schneid sie für dein Baby in Streifen und leg die weichen Birnenspalten dazu.",
+    "tips": [
+      "Die Birnenspalten sollen sich zwischen zwei Fingern zerdrücken lassen, dann sind sie weich genug für Fingerfood.",
+      "Für Erwachsene passen ein Löffel Joghurt, etwas Ahornsirup oder Zimt-Zucker dazu. Die Babyportion bleibt ohne Zucker.",
+      "Unter einem Jahr statt Milch lieber Wasser oder Säuglingsmilch nehmen.",
+      "Übrige Waffeln einfrieren und im Toaster aufwärmen."
+    ],
+    "tags": [
+      "fruehstueck",
+      "snack",
+      "fingerfood",
+      "waffeln",
+      "vegetarisch",
+      "ohne-nuesse",
+      "einfrierbar",
+      "familienessen",
+      "weihnachten",
+      "waffeleisen"
+    ]
+  },
+  {
+    "id": "kokos-spinat-orzo",
+    "title": "Cremiger Kokos-Spinat-Orzo",
+    "ageRecommendation": 8,
+    "prepTime": "20 Minuten",
+    "portionen": {
+      "erwachsene": 2,
+      "kinder": 1
+    },
+    "categories": [
+      "gemuese",
+      "getreide"
+    ],
+    "ingredients": [
+      {
+        "name": "Orzo (Reiskornnudeln)",
+        "amount": "220 g"
+      },
+      {
+        "name": "frischer Blattspinat, gewaschen",
+        "amount": "170 g"
+      },
+      {
+        "name": "Kokosmilch aus der Dose, ungesüßt",
+        "amount": "220 ml"
+      },
+      {
+        "name": "Wasser oder ungesalzene, selbst gekochte Gemüsebrühe",
+        "amount": "280 ml"
+      },
+      {
+        "name": "Zucchini oder Karotte, klein gewürfelt (optional)",
+        "amount": "100 g"
+      }
+    ],
+    "instructions": "1. Gib Orzo, Kokosmilch, Wasser und nach Wunsch das Gemüse in einen Topf oder eine tiefe Pfanne und bring alles einmal zum Kochen. 2. Lass es bei mittlerer bis kleiner Hitze 8 bis 10 Minuten sanft köcheln und rühr dabei öfter um, damit nichts ansetzt. 3. Sobald der Orzo fast gar ist und die Flüssigkeit sämig eingekocht ist, heb den Spinat portionsweise unter und lass ihn 1 bis 2 Minuten zusammenfallen. 4. Nimm die Babyportion ab. Gieß bei Bedarf noch etwas Wasser dazu und lass sie abkühlen. 5. Den Rest für die Erwachsenen mit Salz, Pfeffer, Knoblauch, Curry oder Kreuzkümmel und einem Spritzer Zitrone oder Limette abschmecken.",
+    "tips": [
+      "Für mehr Eiweiß passen ein paar zerdrückte Kichererbsen, rote Linsen, weiches Hähnchen, Tofu oder durchgegartes Hackfleisch.",
+      "Erwachsene streuen sich Feta, Schafskäse oder geröstete Kerne darüber. Für Kinder unter 4 Jahren Nüsse und Kerne nur fein gemahlen.",
+      "Spinat enthält Nitrat. Reste schnell abkühlen, im Kühlschrank aufbewahren und nur einmal aufwärmen.",
+      "Orzo quillt nach. Beim Aufwärmen einen Schluck Wasser zugeben."
+    ],
+    "tags": [
+      "mittagessen",
+      "abendessen",
+      "pasta",
+      "vegetarisch",
+      "vegan",
+      "ohne-ei",
+      "ohne-milch",
+      "ohne-nuesse",
+      "one-pot",
+      "familienessen"
     ]
   }
 ]

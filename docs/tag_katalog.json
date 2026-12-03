@@ -4,28 +4,28 @@
     "label": "Frühstück",
     "group": "mahlzeit",
     "groupLabel": "Mahlzeit",
-    "count": 71
+    "count": 73
   },
   {
     "id": "mittagessen",
     "label": "Mittagessen",
     "group": "mahlzeit",
     "groupLabel": "Mahlzeit",
-    "count": 61
+    "count": 62
   },
   {
     "id": "abendessen",
     "label": "Abendessen",
     "group": "mahlzeit",
     "groupLabel": "Mahlzeit",
-    "count": 77
+    "count": 78
   },
   {
     "id": "snack",
     "label": "Snack",
     "group": "mahlzeit",
     "groupLabel": "Mahlzeit",
-    "count": 106
+    "count": 109
   },
   {
     "id": "brei",
@@ -39,14 +39,14 @@
     "label": "Fingerfood",
     "group": "essform",
     "groupLabel": "Essform",
-    "count": 104
+    "count": 107
   },
   {
     "id": "waffeln",
     "label": "Waffeln",
     "group": "gerichtsart",
     "groupLabel": "Gerichtsart",
-    "count": 17
+    "count": 18
   },
   {
     "id": "pancakes",
@@ -60,14 +60,14 @@
     "label": "Muffins",
     "group": "gerichtsart",
     "groupLabel": "Gerichtsart",
-    "count": 12
+    "count": 13
   },
   {
     "id": "kuchen",
     "label": "Kuchen",
     "group": "gerichtsart",
     "groupLabel": "Gerichtsart",
-    "count": 13
+    "count": 14
   },
   {
     "id": "brot-broetchen",
@@ -95,7 +95,7 @@
     "label": "Pasta",
     "group": "gerichtsart",
     "groupLabel": "Gerichtsart",
-    "count": 14
+    "count": 15
   },
   {
     "id": "suppe",
@@ -123,14 +123,14 @@
     "label": "Vegetarisch",
     "group": "ernaehrung",
     "groupLabel": "Ernährung",
-    "count": 156
+    "count": 160
   },
   {
     "id": "vegan",
     "label": "Vegan",
     "group": "ernaehrung",
     "groupLabel": "Ernährung",
-    "count": 35
+    "count": 36
   },
   {
     "id": "fleisch",
@@ -151,14 +151,14 @@
     "label": "Ohne Ei",
     "group": "frei-von",
     "groupLabel": "Frei von",
-    "count": 109
+    "count": 110
   },
   {
     "id": "ohne-milch",
     "label": "Ohne Milch",
     "group": "frei-von",
     "groupLabel": "Frei von",
-    "count": 67
+    "count": 68
   },
   {
     "id": "glutenfrei",
@@ -172,21 +172,21 @@
     "label": "Ohne Nüsse",
     "group": "frei-von",
     "groupLabel": "Frei von",
-    "count": 142
+    "count": 146
   },
   {
     "id": "einfrierbar",
     "label": "Einfrierbar",
     "group": "praktisch",
     "groupLabel": "Praktisch",
-    "count": 81
+    "count": 84
   },
   {
     "id": "unterwegs",
     "label": "Für unterwegs",
     "group": "praktisch",
     "groupLabel": "Praktisch",
-    "count": 40
+    "count": 42
   },
   {
     "id": "schnell",
@@ -200,7 +200,7 @@
     "label": "One-Pot",
     "group": "praktisch",
     "groupLabel": "Praktisch",
-    "count": 7
+    "count": 8
   },
   {
     "id": "reste-verwertung",
@@ -221,7 +221,7 @@
     "label": "Familienessen",
     "group": "anlass",
     "groupLabel": "Anlass",
-    "count": 42
+    "count": 43
   },
   {
     "id": "fest",
@@ -235,14 +235,14 @@
     "label": "Weihnachten",
     "group": "anlass",
     "groupLabel": "Anlass",
-    "count": 9
+    "count": 12
   },
   {
     "id": "ofen",
     "label": "Ofen",
     "group": "zubereitung",
     "groupLabel": "Zubereitung",
-    "count": 63
+    "count": 65
   },
   {
     "id": "pfanne",
@@ -256,7 +256,7 @@
     "label": "Waffeleisen",
     "group": "zubereitung",
     "groupLabel": "Zubereitung",
-    "count": 18
+    "count": 19
   },
   {
     "id": "ohne-kochen",

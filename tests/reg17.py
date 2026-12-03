@@ -1,0 +1,103 @@
+import asyncio,json,datetime,re
+from playwright.async_api import async_playwright
+R=[]
+def ok(n,c,i=''): R.append(('PASS' if c else 'FAIL',n,i))
+BAD=re.compile(r' [–—] |—|(?<![\w.])(Mon|Wo|Std|Min|ca|bzw|z\.\s?B)\.')
+def seed(birth,state,extra=''):
+    return f"""(()=>{{if(sessionStorage.getItem('s'))return;sessionStorage.setItem('s','1');localStorage.clear();localStorage.setItem('babyName','Hanna');localStorage.setItem('birthDate','{birth}');localStorage.setItem('dueDate','{birth}');localStorage.setItem('babyPronoun','sie');localStorage.setItem('h_init',new Date().toISOString());localStorage.setItem('h_statsConsent','no');localStorage.setItem('h_statsConsentAt',new Date().toISOString());localStorage.setItem('h_s',{json.dumps(json.dumps(state))});{extra}}})()"""
+async def mk(b,birth,state,extra='',when=datetime.datetime(2026,12,3,10),w=375):
+    ctx=await b.new_context(viewport={'width':w,'height':812},is_mobile=True,has_touch=True); await ctx.add_init_script(seed(birth,state,extra))
+    pg=await ctx.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
+    await pg.clock.install(time=when); await pg.goto('http://localhost:8765/'); await pg.wait_for_timeout(1500); return ctx,pg,errs
+NAVGAP="(()=>{const n=document.getElementById('nav').getBoundingClientRect();return Math.round(innerHeight-n.bottom)})()"
+async def main():
+    async with async_playwright() as p:
+        b=await p.chromium.launch(); bad=set()
+        async def scan(pg,tag):
+            t=await pg.inner_text('body')
+            for m in BAD.finditer(t): bad.add(f'{tag}:{t[max(0,m.start()-25):m.end()+5]!r}')
+        base={'beikostReady':True,'momentsInit':True,'safetyAck':True,'bdayCeleb':True,'momentsNotify':True}
+        # Erste Schritte früher abgehakt (alter Stand, ohne Datum), erster Löffel falsch
+        ctx,pg,errs=await mk(b,'2025-12-10',{**base,'moments':{'first-spoon':{'date':'2026-06-10','seen':True,'food':'Apfel'}},'beikost':{'tried':{'apfel':True,'pastinake':True}}},"localStorage.setItem('beikostStartDate','2026-06-10');")
+        sk=await pg.evaluate('__ab.stepsKey()')
+        await pg.evaluate(f"(()=>{{const st=JSON.parse(localStorage.getItem('h_s'));st.ms={{'{sk}':true}};localStorage.setItem('h_s',JSON.stringify(st))}})()"); await pg.reload(); await pg.wait_for_timeout(2200)
+        ok('S1 Früher abgehakt: kein Fenster „Erste Schritte“', not await pg.is_visible('#modal.open'))
+        await pg.click('#nb4'); await pg.evaluate("openMehrSubPage('memories')"); await pg.wait_for_timeout(400); t=await pg.inner_text('#cnt-inner')
+        ok('S2 Erinnerungen: „mit etwa … Monaten“ statt heute', 'Erste Schritte' in t and 'mit etwa' in t and '3. Dezember 2026' not in t, t[:300].replace('\n',' | '))
+        await pg.click('.mem-row:has-text("Erster Löffel")'); await pg.wait_for_timeout(600)
+        ok('L1 Erstes Lebensmittel wählbar', await pg.is_visible('#moment-food'))
+        await pg.select_option('#moment-food','Pastinake'); await pg.wait_for_timeout(600)
+        ok('L2 Pastinake gespeichert', await pg.evaluate("JSON.parse(localStorage.getItem('h_s')).moments['first-spoon'].food")=='Pastinake')
+        await pg.evaluate("closeModal()")
+        # Datum nachtragen bei Meilenstein
+        await pg.click('#nb3'); await pg.wait_for_timeout(200); await pg.click('.bk-hub-tab:has-text("Meilensteine")'); await pg.wait_for_timeout(300)
+        await pg.evaluate(f"editMsDate('{sk}')"); await pg.wait_for_timeout(300)
+        await pg.fill(f'#msd-{sk}','2026-11-15'); await pg.wait_for_timeout(200)
+        ok('S3 Datum wird erst mit „Fertig“ gespeichert', not await pg.evaluate(f"(JSON.parse(localStorage.getItem('h_s')).msDate||{{}})['{sk}']"))
+        await pg.click(f'.ms-date-edit .btn'); await pg.wait_for_timeout(300)
+        st=await pg.evaluate("JSON.parse(localStorage.getItem('h_s'))")
+        ok('S4 Datum gesetzt, Moment übernimmt es', st['msDate'].get(sk)=='2026-11-15' and st['moments']['first-steps']['date']=='2026-11-15' and not st['moments']['first-steps'].get('approx'), st['moments'].get('first-steps'))
+        # Outfit: drinnen barfuß, Spielplatz Schuhe
+        await pg.click('#nb0'); await pg.evaluate("openSubPage('outfit')"); await pg.wait_for_timeout(800)
+        t=await pg.inner_text('.shoe-card'); ok('O1 Schuhkarte mit barfuß-Hinweis', 'barfuß' in t, t)
+        await pg.evaluate("setOutfitScenario('spielplatz')"); await pg.wait_for_timeout(400)
+        ok('O2 Spielplatz: Lauflernschuhe im Outfit', 'Lauflernschuhe' in (await pg.inner_text('#outfit-grid-wrap')).replace('\xad',''))
+        await pg.evaluate("setOutfitScenario('kinderwagen')"); await pg.wait_for_timeout(400)
+        ok('O3 Kinderwagen: keine Lauflernschuhe im Outfit', 'Lauflernschuhe' not in (await pg.inner_text('#outfit-grid-wrap')).replace('\xad',''))
+        ok('X1 keine JS-Fehler', not errs, errs); await ctx.close()
+        # Familienkost und Regeln (11,7 Monate / 13 Monate)
+        ctx,pg,errs=await mk(b,'2025-12-15',base,"localStorage.setItem('beikostStartDate','2026-06-15');")
+        await pg.evaluate("document.getElementById('cnt').scrollTop=0")
+        await pg.click('.bk-teaser:has-text("Familientisch")'); await pg.wait_for_timeout(700)
+        top=await pg.evaluate("(()=>{const c=document.getElementById('cnt').getBoundingClientRect(),e=document.querySelector('.fam-card').getBoundingClientRect();return Math.round(e.top-c.top)})()")
+        ok('F1 Sprung von Home landet bei der Familienkarte', 0<=top<=40, top)
+        ok('F2 Keine Häkchen mehr, Schritte als Liste', await pg.evaluate("document.querySelectorAll('.fam-card .readiness-item').length")==0 and await pg.evaluate("document.querySelectorAll('.fam-card .fam-steps li').length")==3)
+        await scan(pg,'fam'); await pg.screenshot(path='/home/claude/tests/f_fam.png')
+        await pg.click('.fam-card .icon-btn'); await pg.wait_for_timeout(300); await pg.click('#nb0'); await pg.wait_for_timeout(300)
+        ok('F3 Ausgeblendet: auch kein Hinweis auf Home', 'Familientisch' not in await pg.inner_text('#cnt-inner'))
+        ok('X2 keine JS-Fehler', not errs, errs); await ctx.close()
+        ctx,pg,errs=await mk(b,'2025-10-20',{**base,'momentsNotify':False},"localStorage.setItem('beikostStartDate','2026-04-20');")
+        await pg.click('#nb2'); await pg.wait_for_timeout(400); t=await pg.inner_text('#cnt-inner')
+        ok('R1 Regeln oben mit „Verstanden“ und Milch-Hinweis', await pg.is_visible('.fam-rules-top') and 'Joghurt, Quark und Käse etwa 300 ml' in t)
+        await scan(pg,'regeln'); await pg.click('.fam-rules-top .btn'); await pg.wait_for_timeout(300)
+        ok('R2 Danach unten zugeklappt', not await pg.is_visible('.fam-rules-top') and 'Was ab jetzt gilt' in await pg.inner_text('#cnt-inner'))
+        # Suche Tofu
+        await pg.evaluate("setBeikostHubTab('recipes')"); await pg.wait_for_timeout(300)
+        res=await pg.evaluate("__ab.getRecipes().filter(r=>__ab.recipeMatchesSearch(r,'tofu')).map(r=>r.id)")
+        ok('Q1 Suche „Tofu“ ohne Kokos-Spinat-Orzo', 'kokos-spinat-orzo' not in res and len(res)>=3, res)
+        # Geburtstag erneut ansehen
+        await pg.click('#nb4'); await pg.evaluate("openMehrSubPage('memories')"); await pg.wait_for_timeout(400)
+        await pg.click('.mem-row:has-text("Erster Geburtstag")'); await pg.wait_for_timeout(500)
+        ok('B1 Geburtstags-Rückblick erneut aufrufbar', await pg.is_visible('#bday-overlay'))
+        await pg.click('#bday-overlay .btn-ghost'); await pg.wait_for_timeout(200)
+        ok('X3 keine JS-Fehler', not errs, errs); await ctx.close()
+        # Vorsorge und Kita
+        ctx,pg,errs=await mk(b,'2026-06-15',{**base,'momentsNotify':False})
+        await pg.click('#nb4'); await pg.evaluate("openMehrSubPage('vorsorge')"); await pg.wait_for_timeout(400)
+        await pg.evaluate("openVorsorge('u5')"); await pg.wait_for_timeout(300)
+        ok('V1 Kein „Zum Kalender hinzufügen“', 'Kalender' not in await pg.inner_text('#modal'))
+        await pg.fill('#vs-term','2026-12-04T09:30'); await pg.wait_for_timeout(200)
+        ok('V2 Termin bleibt im Fenster offen (kein Neuzeichnen)', await pg.is_visible('#vs-term'))
+        await pg.evaluate("window.scrollTo(0,300);document.documentElement.scrollTop=300"); await pg.wait_for_timeout(200)
+        await pg.click('#modal .btn-ghost:has-text("Schließen")'); await pg.wait_for_timeout(400)
+        gap=await pg.evaluate(NAVGAP); ok('V3 Nach dem Schließen: Navigation unten bündig', gap==0 and await pg.evaluate("window.scrollY")==0, gap)
+        ok('V4 Termin in der Liste', 'Termin am 4. Dezember 2026' in await pg.inner_text('#cnt-inner'))
+        await pg.evaluate("openMehrSubPage('kita')"); await pg.wait_for_timeout(400)
+        await pg.fill('#kita-date','2026-12-30'); await pg.wait_for_timeout(200)
+        ok('K1 Kita: nicht sofort gespeichert', not await pg.evaluate("JSON.parse(localStorage.getItem('h_s')).kitaStart"))
+        await pg.click('.kita-edit .btn'); await pg.wait_for_timeout(300); t=await pg.inner_text('#cnt-inner')
+        ok('K2 Nach „Eintragen“ gespeichert, kein „Kita-Start ändern“ unten', 'Noch 27 Tage' in t and 'Kita-Start ändern' not in t and 'ändern' in t, t[:200])
+        for i in range(9): await pg.click(f'.readiness-item >> nth={i}'); await pg.wait_for_timeout(80)
+        ok('K3 Alles abgehakt: Bestätigung', 'Alles vorbereitet' in await pg.inner_text('#cnt-inner'))
+        await scan(pg,'kita')
+        # strukturell: Seite lang scrollen, dann Navigation prüfen
+        await pg.click('#nb2'); await pg.wait_for_timeout(300); await pg.evaluate("setBeikostHubTab('recipes')"); await pg.wait_for_timeout(300)
+        await pg.evaluate("prepOpenRecipe('kohlrabischnitzel-mit-romanesco')"); await pg.wait_for_timeout(700)
+        await pg.evaluate("window.scrollTo(0,200)"); await pg.wait_for_timeout(200)
+        ok('N1 Rezepte: Dokument bleibt stehen, Navigation unten', await pg.evaluate(NAVGAP)==0 and await pg.evaluate("window.scrollY")==0)
+        ok('X4 keine JS-Fehler', not errs, errs); await ctx.close()
+        ok('X5 Textregeln', not bad, sorted(bad)[:6])
+        await b.close()
+    for s,n,i in R: print(f'{s}  {n}'+(f'   [{i}]' if s=='FAIL' else ''))
+    print(f"\n{sum(1 for r in R if r[0]=='PASS')}/{len(R)} bestanden")
+asyncio.run(main())

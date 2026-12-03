@@ -1629,6 +1629,93 @@ input[type="date"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date
 .prep-sheet-foot{flex-shrink:0;background:#fff;border-top:1px solid var(--rose-ll)}
 .prep-sheet-foot:empty{display:none}
 .prep-sheet-foot .prep-acts{position:static!important;margin:0!important;padding:12px var(--space-3) calc(12px + env(safe-area-inset-bottom,0px))!important;box-shadow:none!important;border:none!important;background:#fff!important}
+/* Erstes Jahr und danach (2.19) */
+.ms-celebrate{position:relative;overflow:hidden;margin-top:10px;padding:14px;border-radius:var(--radius-md);background:linear-gradient(135deg,oklch(0.95 0.025 300),oklch(0.96 0.02 355))}
+.ms-cel-deco{right:-20px;top:-24px;width:76px;height:76px;background:oklch(0.6 0.12 300 / .14)}
+.ms-cel-k{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--primary-deep)}
+.ms-cel-t{font-family:var(--font-display);font-weight:700;font-size:18px;color:var(--color-text-heading);margin:4px 0}
+.ms-cel-p{margin:0 0 10px;font-size:13px;line-height:1.5;color:var(--color-text-body)}
+.ms-date{display:block;border:none;background:none;padding:2px 0 0;font:inherit;font-size:12.5px;color:var(--text-l);cursor:pointer;text-align:left}
+.ms-date-edit{margin-top:8px;padding:10px 12px;border-radius:var(--radius-md);background:var(--secondary)}
+.ms-date-edit label{display:block;font-size:12.5px;font-weight:600;margin-bottom:6px}
+.ms-date-edit input{width:100%;min-height:42px;border-radius:12px;border:1.5px solid var(--rose-ll);padding:0 12px;font:inherit;background:#fff}
+.fam-k,.kita-k{font-size:12px;font-weight:700;color:var(--primary-deep)}
+.fam-done{display:flex;align-items:center;gap:12px}.fam-t{font-weight:600;font-size:15px;color:var(--color-text-heading);margin-top:2px}
+.vs-row{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:12px 0;border:none;border-top:1px solid var(--rose-ll);background:none;font-family:var(--font-ui);color:var(--color-text-heading);cursor:pointer}
+.vs-row.now{background:var(--secondary);border-radius:var(--radius-md);padding:12px;margin:4px 0;border-top:none}
+.vs-dot{width:28px;height:28px;flex-shrink:0;border-radius:50%;border:2px solid var(--rose-ll);box-sizing:border-box;display:flex;align-items:center;justify-content:center}
+.vs-dot.done{background:var(--color-primary);border-color:var(--color-primary);color:#fff}.vs-dot.now{border:3px solid var(--color-primary);background:#fff}
+.vs-body{flex:1;display:flex;flex-direction:column;gap:2px}.vs-top{display:flex;justify-content:space-between;gap:8px}
+.vs-name{font-weight:700;font-size:15px}.vs-row.done .vs-name{color:var(--text-l)}
+.vs-win{font-size:12px;color:var(--text-l);white-space:nowrap}.vs-sub{font-size:13px;color:var(--color-text-body)}
+.vs-desc{font-size:12.5px;line-height:1.5;color:var(--text-l);margin-top:2px}
+.vs-term{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--primary-deep);margin-top:2px}
+.vs-sec{font-size:12px;font-weight:700;color:var(--primary-deep);margin:var(--space-2) 0 2px}
+.vs-note{margin:0;padding:10px 0;border-top:1px solid var(--rose-ll);font-size:13px;line-height:1.5;color:var(--color-text-body)}
+.vs-ico{background:var(--secondary)!important;color:var(--primary-deep)!important}
+.vs-sheet-win{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--primary-deep)}
+.vs-q{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--rose-ll);font-size:14px}
+.vs-add{display:flex;gap:8px;margin:8px 0 var(--space-2)}.vs-add input{flex:1;min-height:46px;border-radius:var(--radius-md);border:1.5px dashed var(--primary-glow);padding:0 14px;font:inherit;background:#fff}
+.vs-add .btn-ghost{min-width:48px;padding:0}
+.kita-head{background:linear-gradient(135deg,oklch(0.95 0.025 300),oklch(0.96 0.02 355));border-radius:var(--r);padding:18px var(--space-2);margin-bottom:var(--space-2)}
+.kita-t{font-family:var(--font-display);font-weight:700;font-size:22px;color:var(--color-text-heading);margin:4px 0}
+.kita-p{margin:6px 0 0;font-size:13.5px;line-height:1.55;color:var(--color-text-body)}
+.fm-step{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--rose-ll)}
+.fm-n{width:26px;height:26px;flex-shrink:0;border-radius:50%;background:var(--secondary);color:var(--primary-deep);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.fm-calc{display:flex;gap:10px;align-items:flex-end;margin-top:10px}.fm-res{flex:1;min-height:52px;padding:8px 12px;border-radius:var(--radius-md);background:var(--secondary);font-size:13px;line-height:1.45}.fm-res:empty{display:none}
+.field-hint{font-size:12px;line-height:1.5;color:var(--text-l);margin-top:4px}
+#bday-overlay{position:fixed;inset:0;z-index:950;background:radial-gradient(120% 70% at 50% 0%,#efe3f8 0%,#f9e9ef 45%,var(--background) 100%)}
+.bc-scroll{position:relative;height:100%;overflow-y:auto;overflow-x:hidden;padding:calc(36px + env(safe-area-inset-top,0px)) 16px calc(20px + env(safe-area-inset-bottom,0px));max-width:520px;margin:0 auto;box-sizing:border-box}
+.bc-head{text-align:center}
+.bc-photo{position:relative;display:inline-flex;width:140px;height:140px;border-radius:50%;border:5px solid #fff;box-sizing:border-box;background:linear-gradient(140deg,#8a63c4,#c9a0dc);box-shadow:0 14px 36px rgba(138,99,196,.35);align-items:center;justify-content:center}
+.bc-photo img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.bc-one-big{color:#fff;font-family:var(--font-display);font-weight:700;font-size:84px;line-height:1}
+.bc-badge{position:absolute;right:-8px;bottom:-6px;width:56px;height:56px;border-radius:50%;border:4px solid #fff;background:linear-gradient(140deg,#8a63c4,#c9a0dc);color:#fff;font-family:var(--font-display);font-weight:700;font-size:32px;display:flex;align-items:center;justify-content:center}
+.bc-title{font-family:var(--font-display);font-weight:700;font-size:28px;color:var(--color-text-heading);margin-top:16px}
+.bc-sub{margin:4px 0 0;font-size:14px;line-height:1.6;color:var(--color-text-body)}
+.bc-stats{display:flex;gap:8px;margin:18px 0 12px}.bc-stat{flex:1;text-align:center;padding:10px 4px;border-radius:14px;background:rgba(255,255,255,.8)}
+.bc-stat b{display:block;font-family:var(--font-display);font-size:22px;color:var(--primary-deep)}.bc-stat span{font-size:11.5px;color:var(--color-text-body)}
+.bc-card{background:rgba(255,255,255,.92);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow)}
+.bc-card-t{font-family:var(--font-display);font-weight:700;font-size:17px;margin-bottom:4px;color:var(--color-text-heading)}
+.bc-row{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--rose-ll)}.bc-when{width:92px;flex-shrink:0;font-size:12px;font-weight:700;color:var(--primary-deep);padding-top:2px}
+.bc-t{font-weight:700;font-size:14.5px;color:var(--color-text-heading)}.bc-d{font-size:12.5px;color:var(--color-text-body)}
+.bc-btns{display:flex;gap:10px;margin-top:14px}.bc-btns>*{flex:1;min-height:50px;max-width:none!important}
+.bc-p{position:absolute;z-index:5;pointer-events:none;left:50%;top:110px;animation:bcburst 2.8s cubic-bezier(.15,.6,.35,1) 1 both}
+@keyframes bcburst{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:1}45%{transform:translate(var(--dx),var(--dy)) rotate(calc(var(--r) * .5))}100%{transform:translate(calc(var(--dx) * 1.15),calc(var(--dy) + var(--fall))) rotate(var(--r));opacity:0}}
+@keyframes bcpop{0%{transform:scale(.2);opacity:0}55%{transform:scale(1.15);opacity:1}75%{transform:scale(.95)}100%{transform:scale(1)}}
+@keyframes bcrise{0%{transform:translateY(18px);opacity:0}100%{transform:none;opacity:1}}
+.bc-pop{animation:bcpop .9s cubic-bezier(.2,.9,.3,1.2) .15s both}.bc-r1{animation:bcrise .6s ease-out .7s both}.bc-r2{animation:bcrise .6s ease-out 1s both}.bc-r3{animation:bcrise .6s ease-out 1.3s both}
+@media (prefers-reduced-motion:reduce){.bc-p{display:none}.bc-pop,.bc-r1,.bc-r2,.bc-r3{animation:none}}
+/* Portionsrechner (2.20) */
+.portion-box{padding:12px 14px;border-radius:var(--radius-md);background:var(--secondary);margin:var(--space-1) 0 var(--space-2)}
+.portion-q{font-size:14px;font-weight:600;color:var(--color-text-heading)}
+.portion-btns{display:flex;gap:6px;margin:8px 0}.portion-btns .rf-chip{min-width:44px;justify-content:center}
+.portion-line{font-size:13px;line-height:1.5;color:var(--color-text-body)}
+.portion-note{font-size:12px;line-height:1.5;color:var(--text-l);margin-top:6px}
+.portion-info{display:inline-block;font-size:13px;font-weight:600;color:var(--primary-deep);background:var(--secondary);border-radius:999px;padding:6px 12px;margin:var(--space-1) 0 var(--space-2)}
+/* Abnahme 2.21 */
+#app{position:fixed!important;top:0;left:0;right:0;bottom:0;height:auto!important}
+.fam-head{display:flex;gap:8px;align-items:flex-start}
+.fam-steps{margin:var(--space-1) 0 0;padding-left:1.4em;display:flex;flex-direction:column;gap:10px}
+.fam-steps li::marker{color:var(--primary-deep);font-weight:700}
+.fam-st{display:block;font-weight:700;font-size:15px;color:var(--color-text-heading)}.fam-sd{display:block;font-size:13px;line-height:1.5;color:var(--color-text-body);margin-top:2px}
+.ms-date.add{display:inline-flex;align-items:center;gap:4px;color:var(--primary-deep);font-weight:600}
+.ms-date-row{display:flex;gap:8px}.ms-date-row input{flex:1;min-width:0}.ms-date-row .btn{min-height:42px;padding:0 16px;max-width:none!important;flex-shrink:0}
+.kita-edit{margin-top:var(--space-1)}.kita-edit label{display:block;font-size:12.5px;font-weight:600;margin-bottom:6px}
+.kita-edit input{min-height:44px;border-radius:12px;border:1.5px solid var(--rose-ll);padding:0 12px;font:inherit;background:#fff}
+.kita-rm{padding:6px 0 0;font-size:13px}
+.kita-chg{border:none;background:none;padding:0;font:inherit;color:var(--primary-deep);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.kita-done{display:flex;align-items:center;gap:8px;padding:10px 12px;margin-bottom:6px;border-radius:var(--radius-md);background:var(--secondary);font-size:14px;font-weight:600;color:var(--primary-deep)}
+#moment-food{width:100%;min-height:44px;border-radius:12px;border:1.5px solid var(--rose-ll);padding:0 12px;font:inherit;background:#fff}
+/* Abnahme 2.22 */
+.home-recipe-suggestions .rec-card{margin-bottom:0!important}
+.shoe-head{display:flex;gap:12px;align-items:center;margin-bottom:var(--space-1)}
+.shoe-ico{width:40px;height:40px;flex-shrink:0;border-radius:50%;background:var(--secondary);color:var(--primary-deep);display:flex;align-items:center;justify-content:center}
+.shoe-last{margin-top:var(--space-1);font-size:13px;font-weight:600;color:var(--primary-deep)}
+.shoe-card .btn{display:flex;align-items:center;justify-content:center;gap:8px;max-width:none!important}
+.ev-rank button{width:44px!important;height:40px!important;display:flex;align-items:center;justify-content:center;background:var(--secondary)!important;color:var(--primary-deep)!important}
+.ev-rank button.on{background:var(--color-primary)!important;color:#fff!important}
+.idea-card.fav{box-shadow:inset 3px 0 0 transparent}
 </style>
 </head>
 <body>
@@ -1832,13 +1919,26 @@ input[type="date"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date
 // Adjust app height to avoid iOS viewport issues (home indicator / dynamic toolbars).
 // Set a CSS var --app-h to window.innerHeight so the app uses the real visual viewport height
 // instead of 100vh which can cause the bottom nav to be clipped on some iPhones.
-(function(){function setAppH(){document.documentElement.style.setProperty('--app-h', window.innerHeight + 'px')}setAppH();window.addEventListener('resize', setAppH);window.addEventListener('orientationchange', setAppH);})();
+(function(){function setAppH(){document.documentElement.style.setProperty('--app-h', window.innerHeight + 'px')}setAppH();window.addEventListener('resize', setAppH);window.addEventListener('orientationchange', setAppH);
+// iOS verschiebt bei Tastatur, Datumsauswahl oder scrollIntoView das ganze Dokument und setzt es nicht immer zurück.
+// Dann rutscht die Navigation hoch und darunter bleibt Weißraum. Das Dokument selbst scrollt in dieser App nie.
+const resetDocScroll=()=>{if(window.scrollY||window.scrollX||document.documentElement.scrollTop||document.body.scrollTop){window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0}};
+window.addEventListener('scroll',resetDocScroll,{passive:true});
+document.addEventListener('focusout',()=>setTimeout(()=>{resetDocScroll();setAppH()},60));
+if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>setTimeout(resetDocScroll,60));
+})();
+// Innerhalb des Inhaltsbereichs zu einem Element scrollen, ohne das Dokument zu bewegen (ersetzt scrollIntoView)
+function scrollCntTo(el,smooth=true,offset=12){const c=document.getElementById('cnt');if(!c||!el)return;const top=el.getBoundingClientRect().top-c.getBoundingClientRect().top+c.scrollTop-offset;c.scrollTo({top:Math.max(0,top),behavior:smooth?'smooth':'auto'})}
 // ════════════════ ICONS (Lucide 1.34, ISC) ═══════════════
 // Styleguide §4: ein einziges Icon-Set, stroke-width 1.75, currentColor.
 // Die Pfaddaten sind inline eingebettet, damit die PWA offline ohne
 // Runtime-Abhängigkeit funktioniert. 'tooth' ist die einzige bewusste
 // Ausnahme: Lucide hat kein Zahn-Icon (§4), eigenes SVG im gleichen Stil.
 const ICON_PATHS={
+  'calendar':"<path d='M8 2v4' /> <path d='M16 2v4' /> <rect width='18' height='18' x='3' y='4' rx='2' /> <path d='M3 10h18' />",
+  'stethoscope':"<path d='M11 2v2' /> <path d='M5 2v2' /> <path d='M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1' /> <path d='M8 15a6 6 0 0 0 12 0v-3' /> <circle cx='20' cy='10' r='2' />",
+  'school':"<path d='M14 22v-4a2 2 0 1 0-4 0v4' /> <path d='m18 10 3.447 1.724a1 1 0 0 1 .553.894V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-7.382a1 1 0 0 1 .553-.894L6 10' /> <path d='M18 5v17' /> <path d='m4 6 7.106-3.553a2 2 0 0 1 1.788 0L20 6' /> <path d='M6 5v17' /> <circle cx='12' cy='9' r='2' />",
+  'footprints':"<path d='M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z' /> <path d='M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z' /> <path d='M16 17h4' /> <path d='M4 13h4' />",
   'heart':"<path d='M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z' />",
   'share':"<path d='M12 2v13' /> <path d='m16 6-4-4-4 4' /> <path d='M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8' />",
   'cake':"<path d='M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8' /> <path d='M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1' /> <path d='M2 21h20' /> <path d='M7 8v3' /> <path d='M12 8v3' /> <path d='M17 8v3' /> <path d='M7 4h.01' /> <path d='M12 4h.01' /> <path d='M17 4h.01' />",
@@ -2684,15 +2784,18 @@ const IDEAS=[
 
 
 const RECIPES_LS='hanna_recipes';
+// Alle Kategorien kommen aus BEIKOST_CATS, damit neue (wie „Fette & Gewürze“) automatisch erscheinen
+function emptyFoodCats(){return Object.fromEntries(Object.keys(BEIKOST_CATS).map(k=>[k,[]]))}
 const BEIKOST_CATS={
   gemuese:{label:'Gemüse',icon:'carrot'},
   obst:{label:'Obst',icon:'apple'},
   getreide:{label:'Getreide',icon:'wheat'},
   proteine:{label:'Proteine & Allergene',icon:'fish'},
+  'fette-wuerzen':{label:'Fette & Gewürze',icon:'droplet'},
 };
 
 
-// Im Merkblatt steht der Hinweis immer: „ganze Nüsse erst ab 5 Jahren" oder
+// Im Merkblatt steht der Hinweis immer: „ganze Nüsse erst ab 4 Jahren" oder
 // „rohe Bohnen sind giftig" ist gerade dann wichtig, wenn das Lebensmittel
 // freigegeben ist und tatsächlich gegessen wird.
 function hasSafetyInfo(guide){return !!guide?.safety}
@@ -2723,15 +2826,15 @@ function getPrepGuide(foodId){
 }
 
 const NUTRITION_TIPS=[
-  {minMonths:5,title:'Eins nach dem anderen',text:'Neue Lebensmittel einzeln einführen, 3–5 Tage Abstand hilft, Reaktionen zu erkennen.'},
-  {minMonths:5,title:'Ein Löffel Rapsöl',text:'Rapsöl liefert wichtige Fette für die Vitaminaufnahme, täglich 1 TL in Gemüsebreie.'},
-  {minMonths:6,title:'Milch bleibt die Basis',text:'Milch bleibt Hauptnahrung bis 1 Jahr. Breie ergänzen, ersetzen nicht.'},
+  {minMonths:5,maxMonths:11,title:'Eins nach dem anderen',text:'Neue Lebensmittel einzeln einführen, 3 bis 5 Tage Abstand hilft, Reaktionen zu erkennen.'},
+  {minMonths:5,maxMonths:11,title:'Ein Löffel Rapsöl',text:'Rapsöl liefert wichtige Fette für die Vitaminaufnahme, täglich 1 TL in Gemüsebreie.'},
+  {minMonths:6,maxMonths:11,title:'Milch bleibt die Basis',text:'Milch bleibt Hauptnahrung bis 1 Jahr. Breie ergänzen, ersetzen nicht.'},
   {minMonths:6,title:'Vitamin C hilft dem Eisen',text:'Eisen aus Getreide wird besser aufgenommen mit Vitamin C, zum Beispiel Apfel oder Birne dazu.'},
-  {minMonths:7,title:'Noch keine Kuhmilch im Brei',text:'Ab dem Obst-Getreide-Brei: noch keine Kuhmilch im Brei, damit Eisen besser wirkt.'},
-  {minMonths:9,title:'Zeit für Fingerfood',text:'Fingerfood ab etwa 8 Monaten: weiche Stücke zum Selbsthalten fördern Motorik.'},
+  {minMonths:7,maxMonths:11,title:'Noch keine Kuhmilch im Brei',text:'Ab dem Obst-Getreide-Brei: noch keine Kuhmilch im Brei, damit Eisen besser wirkt.'},
+  {minMonths:9,maxMonths:14,title:'Zeit für Fingerfood',text:'Fingerfood ab etwa 8 Monaten: weiche Stücke zum Selbsthalten fördern Motorik.'},
   {minMonths:10,title:'Wasser statt Saft',text:'Wasser aus der Tasse zu den Mahlzeiten, kein Saft als Dauergetränk.'},
-  {minMonths:12,title:'Honig, Salz und Nüsse warten',text:'Honig, Salz und ganze Nüsse erst ab 1 Jahr, bis dahin tabu.'},
-  {minMonths:12,title:'Mitessen ohne Salz',text:'Familienkost ungesalzen teilen, __BABY__ gewöhnt sich an natürliche Aromen.'},
+  {minMonths:10,maxMonths:11,title:'Honig und Salz warten noch',text:'Honig und Salz erst ab dem ersten Geburtstag. Ganze Nüsse bis 4 Jahre nur gemahlen oder als Mus.'},
+  {minMonths:12,title:'Mitessen mit wenig Salz',text:'Die Kinderportion abnehmen, bevor ihr für euch würzt. So gewöhnt sich __BABY__ an natürliche Aromen.'},
   {minMonths:18,title:'Fisch und Hülsenfrüchte',text:'Regelmäßig Fisch und Hülsenfrüchte bringen Omega-3 und pflanzliches Eiweiß.'},
   {minMonths:24,title:'Gemeinsam am Tisch',text:'Gemeinsam am Tisch essen stärkt Bindung und Essverhalten langfristig.'},
 ];
@@ -3032,6 +3135,7 @@ function sanitizeBeikostCustomList(list){
 }
 function categorizeIngredient(name){
   const l=normKey(name);
+  if(/(\bol\b|oel|\bole\b|rapsol|olivenol|leinol|salz|zucker|honig|kakao|basilikum|petersilie|schnittlauch|zitronensaft|krauter|kraeuter|gewurz|zimt|pfeffer|vanille)/.test(l))return'fette-wuerzen';
   if(/(\bei\b|eier|milch|joghurt|quark|kase|fleisch|filet|lachs|fisch|thunfisch|pute|hahnchen|huhnchen|schwein|rind|lamm|makrele|kabeljau|seelachs|honig|mandel|nuss|haselnuss|walnuss|erdnuss|cashew|sesam|tahin|soja|tofu|linse|kichererbse|buttermilch|sahne|creme|parmesan|gouda|emmentaler|edamer)/.test(l))return'proteine';
   if(/(apfel|birne|banane|mango|pfirsich|nektarine|melone|brombeere|himbeere|heidelbeere|erdbeere|johannisbeere|orange|zitrone|kirsche|traube|kiwi|ananas|pflaume|aprikose|beere|dattel)/.test(l))return'obst';
   if(/(mehl|flocken|griess|nudel|pasta|reis|hafer|hirse|dinkel|quinoa|amarant|polenta|brot|semmelbrosel|grunkern|buchweizen|spaghetti|tortellini|couscous|mais|roggen|grutze|linsennudel|spirelli|weizen)/.test(l))return'getreide';
@@ -3132,13 +3236,16 @@ async function initRecipes(){
     }
     console.error('initRecipes failed:',e);
     RECIPES=[];
-    FOOD_BY_CAT={gemuese:[],obst:[],getreide:[],proteine:[]};
+    FOOD_BY_CAT=emptyFoodCats();
   }
 }
 
 
 function shouldIncludeBaseFood(food){
   if(!food||(!food.id&&!food.name))return false;
+  // Kuratierte Einträge der Kategorie „Fette & Gewürze“ (Öle, Salz, Zucker …) immer zeigen;
+  // als Rezeptzutat zählen sie weiterhin nicht als neues Lebensmittel.
+  if(food.category==='fette-wuerzen')return true;
   const key=[food.id,food.name].filter(Boolean).map(normKey).join(' ');
   return !!key && !BASE_FOOD_SKIP.test(key) && !NON_FOOD_INGREDIENT.test(key);
 }
@@ -3193,7 +3300,7 @@ function buildFoodIndex(){
       minAgeMonths:Number(cf.minAgeMonths)||0,custom:true,
     });
   });
-  FOOD_BY_CAT={gemuese:[],obst:[],getreide:[],proteine:[]};
+  FOOD_BY_CAT=emptyFoodCats();
   [...map.values()].sort((a,b)=>a.name.localeCompare(b.name,'de')).forEach(f=>{
     (FOOD_BY_CAT[f.category]||FOOD_BY_CAT.gemuese).push(f);
   });
@@ -3229,7 +3336,7 @@ function remapMergedFoodIds(){
 }
 function getFoodCatalog(){
   if(!FOOD_BY_CAT)buildFoodIndex();
-  return FOOD_BY_CAT||{gemuese:[],obst:[],getreide:[],proteine:[]};
+  return FOOD_BY_CAT||emptyFoodCats();
 }
 function getFoodById(id){
   if(!id)return null;
@@ -3451,7 +3558,7 @@ function toggleRecipeExpand(id){
 function getRotatingHomeTip(){
   const age=corrMonths();
   const day=Math.floor(Date.now()/86400000);
-  const nutrition=NUTRITION_TIPS.filter(t=>age>=t.minMonths);
+  const nutrition=NUTRITION_TIPS.filter(t=>age>=t.minMonths&&(t.maxMonths==null||age<=t.maxMonths));
   if(nutrition.length&&beikostActive()){const t=nutrition[day%nutrition.length];return{kind:'nutrition',title:t.title,text:t.text}}
   // Vor dem Beikost-Alter: eine Spielidee der Phase (nicht dieselbe wie in der Karte „Eure Phase“)
   const ph=JOURNEY_PHASES[curPhaseIndex()],idea=ph.ideas[(day+1)%ph.ideas.length];
@@ -3472,7 +3579,7 @@ let S={
   deletedLocalEvents:[],
   sleepDaily:[],
   beikost:{tried:{},reactions:{}},
-  beikostCollapsed:{gemuese:false,obst:false,getreide:false,proteine:false},
+  beikostCollapsed:{gemuese:false,obst:false,getreide:false,proteine:false,'fette-wuerzen':false},
   beikostCustom:[],
   beikostAgeOverride:{},
   beikostAddMsg:null,
@@ -3486,7 +3593,7 @@ let S={
   feedings:[],
   prepNotes:{},
   beikostSigns:{},beikostReady:false,
-  recipePrefs:null,rfHintClosed:false,bkStartOpen:false,bkStartHidden:false,seasonHidden:{},moments:{},momentsInit:false,momentsNotify:true,momentsLastPopup:null,memoriesSeen:false,roomTemp:{},safetyAck:false,
+  recipePrefs:null,rfHintClosed:false,bkStartOpen:false,bkStartHidden:false,seasonHidden:{},moments:{},momentsInit:false,momentsNotify:true,momentsLastPopup:null,memoriesSeen:false,portionAdults:2,roomTemp:{},safetyAck:false,msDate:{},famSteps:{},famHidden:false,famRulesAck:false,bdayCeleb:false,vorsorge:{},kitaStart:null,kitaCheck:{},footCm:null,
 };
 
 // ════════════════ HELPERS ════════════════════════════════
@@ -3791,8 +3898,16 @@ function sanitizeState(raw){
     recipePrefs:(src.recipePrefs&&typeof src.recipePrefs==='object')?{ageOn:src.recipePrefs.ageOn!==false,diet:['vegetarisch','vegan'].includes(src.recipePrefs.diet)?src.recipePrefs.diet:'alles',avoid:asArray(src.recipePrefs.avoid).filter(a=>['ei','milch','gluten','nuesse'].includes(a))}:null,
     rfHintClosed:src.rfHintClosed===true,
     bkStartOpen:src.bkStartOpen===true,bkStartHidden:src.bkStartHidden===true,
-    moments:Object.fromEntries(Object.entries(asObj(src.moments)).filter(([k,v])=>['first-spoon','foods50','first-tooth','beikost6m','birthday1'].includes(k)&&v&&typeof v==='object').map(([k,v])=>[k,{date:/^\d{4}-\d{2}-\d{2}$/.test(v.date)?v.date:null,seen:v.seen===true,...(typeof v.food==='string'?{food:v.food.slice(0,60)}:{}),...(typeof v.tooth==='string'?{tooth:v.tooth.slice(0,80)}:{})}]).filter(([,v])=>v.date)),
+    moments:Object.fromEntries(Object.entries(asObj(src.moments)).filter(([k,v])=>['first-spoon','foods50','first-tooth','first-steps','beikost6m','birthday1'].includes(k)&&v&&typeof v==='object').map(([k,v])=>[k,{date:/^\d{4}-\d{2}-\d{2}$/.test(v.date)?v.date:null,seen:v.seen===true,...(typeof v.food==='string'?{food:v.food.slice(0,60)}:{}),...(typeof v.tooth==='string'?{tooth:v.tooth.slice(0,80)}:{})}]).filter(([,v])=>v.date)),
     safetyAck:src.safetyAck===true,
+    portionAdults:[1,2,3,4].includes(src.portionAdults)?src.portionAdults:2,
+    msDate:Object.fromEntries(Object.entries(asObj(src.msDate)).filter(([k,v])=>/^\d+-\d+$/.test(k)&&/^\d{4}-\d{2}-\d{2}$/.test(v))),
+    famSteps:Object.fromEntries(Object.entries(asObj(src.famSteps)).filter(([k,v])=>['abend','mittag','frueh'].includes(k)&&typeof v==='boolean')),
+    famHidden:src.famHidden===true,famRulesAck:src.famRulesAck===true,bdayCeleb:src.bdayCeleb===true,
+    vorsorge:Object.fromEntries(Object.entries(asObj(src.vorsorge)).filter(([k,v])=>/^(u[1-7]|fu1[abc])$/.test(k)&&v&&typeof v==='object').map(([k,v])=>[k,{...(/^\d{4}-\d{2}-\d{2}$/.test(v.done)?{done:v.done}:{}),...(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(v.termin)?{termin:v.termin}:{}),...(Array.isArray(v.fragen)?{fragen:v.fragen.filter(x=>typeof x==='string').map(x=>x.slice(0,160)).slice(0,20)}:{})}])),
+    kitaStart:/^\d{4}-\d{2}-\d{2}$/.test(src.kitaStart)?src.kitaStart:null,
+    kitaCheck:Object.fromEntries(Object.entries(asObj(src.kitaCheck)).filter(([k,v])=>/^\d+$/.test(k)&&typeof v==='boolean')),
+    footCm:typeof src.footCm==='number'&&src.footCm>=8&&src.footCm<=20?src.footCm:null,
     roomTemp:Object.fromEntries(Object.entries(asObj(src.roomTemp)).filter(([k,v])=>['drinnen','schlafen'].includes(k)&&[16,18,20,22].includes(v))),
     momentsInit:src.momentsInit===true,momentsNotify:src.momentsNotify!==false,momentsLastPopup:typeof src.momentsLastPopup==='string'?src.momentsLastPopup:null,memoriesSeen:src.memoriesSeen===true,
     seasonHidden:Object.fromEntries(Object.entries(asObj(src.seasonHidden)).filter(([k,v])=>Number.isInteger(v))),
@@ -3929,6 +4044,7 @@ function renderToast(){
 
 function render(options={}){
   try{
+    updateNavFoodLabel();
     const cnt=document.getElementById('cnt');
     const prevScroll=cnt?cnt.scrollTop:0;
     document.getElementById('cnt-inner').innerHTML=RENDERS[curTab]();
@@ -3964,7 +4080,58 @@ function getRecipeIngredientPreview(recipe, limit=4){
   const more = labels.length - visible.length;
   return more>0 ? `${visible.join(', ')} und ${more} weitere` : visible.join(', ');
 }
-function renderRecipeIngredientItem(ingredient){
+
+// ════════════════ PORTIONSRECHNER (2.20) ════════════════
+// Rezepte mit portionen {erwachsene, kinder}: Mengen auf die gewählte Zahl Erwachsener plus ein Kind umrechnen.
+// Eine Kinderportion zählt als ein Drittel. Gebäck (ergibt) und Kinderportionen werden nicht umgerechnet.
+const PORTION_CHILD=1/3;
+function portionAdults(){const n=Number(S.portionAdults);return n>=1&&n<=4?n:2}
+function portionFactor(r){
+  const p=r&&r.portionen;if(!p||!(p.erwachsene>=1))return 1;
+  return (portionAdults()+PORTION_CHILD)/(p.erwachsene+(p.kinder||1)*PORTION_CHILD);
+}
+const fmtQty=v=>{const h=Math.round(v*2)/2;if(h===0.5)return'½';return String(h).replace('.',',')};
+function roundQty(v,unit){
+  const u=(unit||'').toLowerCase();
+  if(u==='g'||u==='ml'){if(v<10)return Math.max(1,Math.round(v));return u==='g'?Math.round(v/5)*5:Math.round(v/10)*10}
+  if(u==='kg')return Math.round(v*10)/10;
+  if(v>=3)return Math.round(v); // ab drei Stück ganze Zahlen, keine halben Eier
+  return Math.max(0.5,Math.round(v*2)/2);
+}
+const PLURAL={Scheibe:'Scheiben',Dose:'Dosen',Rolle:'Rollen',Glas:'Gläser'},SINGULAR=Object.fromEntries(Object.entries(PLURAL).map(([a,b])=>[b,a]));
+function parseQty(t){t=t.trim();let m=t.match(/^(\d+)½/);if(m)return[+m[1]+0.5,m[0].length];m=t.match(/^½/);if(m)return[0.5,1];m=t.match(/^\d+(?:,\d+)?/);if(m)return[parseFloat(m[0].replace(',','.')),m[0].length];return null}
+function scaleAmount(a,f){
+  if(!a||Math.abs(f-1)<0.01)return a;
+  const q=parseQty(a);if(!q)return a;
+  const rest=a.slice(q[1]),unit=(rest.trim().split(/[\s(]/)[0]||'');
+  if(/^prise/i.test(unit))return a;
+  const v=roundQty(q[0]*f,unit);
+  let out=(unit==='kg'?String(v).replace('.',','):fmtQty(v))+rest;
+  if((unit==='ml'||unit==='g')&&v>=1000)out=String(Math.round(v/100)/10).replace('.',',')+rest.replace(unit==='ml'?/^\s*ml/:/^\s*g/,unit==='ml'?' l':' kg');
+  if(v>1&&PLURAL[unit])out=out.replace(new RegExp('\\s'+unit+'\\b'),' '+PLURAL[unit]);
+  if(v<=1&&SINGULAR[unit])out=out.replace(new RegExp('\\s'+unit+'\\b'),' '+SINGULAR[unit]);
+  return out.replace(/\(etwa (\d+(?:,\d+)?) (g|ml)\)/,(m0,n,u)=>`(etwa ${fmtQty(roundQty(parseFloat(n.replace(',','.'))*f,u))} ${u})`);
+}
+function setPortionAdults(n){tapFeedback();S.portionAdults=n;dbSave();render({preserveScroll:true})}
+function renderPortionBlock(r){
+  const name=getBabyName(),fam=(r.tags||[]).includes('familienessen');
+  const tip=fam?`<div class="tip-compact" style="margin:var(--space-1) 0 0"><span class="sr-only">Tipp: </span><b>So essen alle mit:</b> ${name}s Portion abnehmen, dann für die Großen mit Salz und Gewürzen abschmecken.</div>`.replace(`${name}s`,babyGen()):'';
+  if(r.ergibt)return`<div class="portion-info">Ergibt ${escHtml(r.ergibt)}</div>`;
+  const p=r.portionen;if(!p)return'';
+  if(!(p.erwachsene>=1))return`<div class="portion-info">Eine Kinderportion für ${name}</div>`;
+  const a=portionAdults(),f=portionFactor(r);
+  return`<div class="portion-box"><div class="portion-q" id="pq-${r.id}">Für wie viele Erwachsene?</div>
+    <div class="portion-btns" role="group" aria-labelledby="pq-${r.id}">${[1,2,3,4].map(n=>`<button type="button" class="rf-chip${n===a?' on':''}" aria-pressed="${n===a}" onclick="event.stopPropagation();setPortionAdults(${n})">${n}</button>`).join('')}</div>
+    <div class="portion-line">Mengen für <b>${fmtCount(a,'Erwachsenen','Erwachsene')} und ${name}</b>. ${name}s Portion ist schon eingerechnet.</div>
+    ${Math.abs(f-1)>=0.01?`<div class="portion-note">Umgerechnet aus dem Rezept für ${fmtCount(p.erwachsene,'Erwachsenen','Erwachsene')} und ${fmtCount(p.kinder,'Kind','Kinder')}. Zahlen in der Zubereitung gelten für die Originalmenge, Garzeiten bleiben gleich.</div>`:''}
+  </div>`.replace(new RegExp(`${name}s Portion`,'g'),`${babyGen()} Portion`);
+}
+function renderFamTip(r){
+  if(!(r.tags||[]).includes('familienessen'))return'';
+  return`<div class="tip-compact" style="margin:var(--space-2) 0 0"><span class="sr-only">Tipp: </span><b>So essen alle mit:</b> ${babyGen()} Portion abnehmen, dann für die Großen mit Salz und Gewürzen abschmecken.</div>`;
+}
+
+function renderRecipeIngredientItem(ingredient,factor=1){
   const status=getRecipeIngredientStatus(ingredient);
   // 'unknown' = Zutat wird nicht in der Lebensmittelliste geführt (Öl, Gewürze,
   // Brühe). Die soll nicht als „neu" markiert werden.
@@ -3973,7 +4140,8 @@ function renderRecipeIngredientItem(ingredient){
   // damit die Information nicht mit der Farbcodierung verloren geht.
   const mark=status.state==='reaction'?'<span class="ing-mark ing-mark--reaction">Reaktion</span>'
             :status.state==='new'?'<span class="ing-mark">neu</span>':'';
-  return `<li><span>${escHtml(ingredient.name)}${ingredient.amount?` · ${escHtml(ingredient.amount)}`:''}${mark}</span></li>`;
+  const amt=factor!==1?scaleAmount(String(ingredient.amount||''),factor):ingredient.amount;
+  return `<li><span>${escHtml(ingredient.name)}${amt?` · ${escHtml(amt)}`:''}${mark}</span></li>`;
 }
 // Zubereitungszeit ausschreiben ("Minuten" → "Minuten"), zentral statt dupliziert –
 // jede Anzeigestelle für r.prepTime läuft hierüber, damit keine Stelle vergessen wird.
@@ -3984,7 +4152,8 @@ function renderRecipeCard(r,opts={}){
   const cooked=!!S.recipesCooked?.[r.id];
   const open=!!S.recipeExpanded?.[r.id];
   const compact=!!opts.compact;
-  const ing=(r.ingredients||[]).map(i=>renderRecipeIngredientItem(i)).join('');
+  const _pf=portionFactor(r);
+  const ing=(r.ingredients||[]).map(i=>renderRecipeIngredientItem(i,_pf)).join('');
   const tips=(r.tips||[]).map(t=>`<div class="recipe-tip">${escHtml(t)}</div>`).join('');
   const previewText = getRecipeIngredientPreview(r, compact ? 3 : 4);
   const prepTimeText = escHtml(formatPrepTime(r.prepTime));
@@ -4000,10 +4169,12 @@ function renderRecipeCard(r,opts={}){
       <span class="rec-chevron">${icon(open?'chevron-down':'chevron-right','icon-sm')}</span>
     </div>
     <div class="rec-body${open?' open':''}">
+      ${compact?'':renderPortionBlock(r)}
       <div class="recipe-section-label">Zutaten</div>
       <ul class="ingredient-list">${ing}</ul>
       <div class="recipe-section-label">Zubereitung</div>
       ${(()=>{const st=recipeSteps(r.instructions);return st?`<ol class="rec-steps">${st.map(x=>`<li>${escHtml(x)}</li>`).join('')}</ol>`:`<div class="rec-list">${escHtml(r.instructions||'')}</div>`})()}
+      ${compact?'':renderFamTip(r)}
       ${tips?`<div class="recipe-section-label">Tipps & Varianten</div>${tips}`:''}
       ${compact?'':recipeTraits(r)}
       ${opts.showCookBtn?`<div class="rec-actions"><div class="rec-actions-l">Zuletzt gekocht<br><b>${S.recipesCooked?.[r.id]?fmt(S.recipesCooked[r.id]):'noch nie'}</b></div><button type="button" class="btn" onclick="event.stopPropagation();openRecipeCookedChoice('${r.id}')">Als gekocht markieren</button></div>`:''}
@@ -4113,7 +4284,8 @@ const HOME_CARDS=[
   {key:'sleep',icon:'moon',label:'Schlaf',sub:'Timer und Richtwerte'},
   {key:'feeding',icon:'milk',label:'Stillen & Fläschchen',sub:'Mahlzeiten eintragen'},
   {key:'tip',icon:'apple',label:'Gut zu wissen',sub:'Täglich wechselnder Tipp zur Ernährung'},
-  {key:'suggestions',icon:'chef-hat',label:'Rezept-Vorschläge',sub:'Passend zum Alter'},
+  {key:'suggestions',icon:'chef-hat',label:'Rezeptvorschläge',sub:'Passend zum Alter'},
+  {key:'vorsorge',icon:'stethoscope',label:'Vorsorge',sub:'Hinweise zu U-Untersuchungen und Terminen'},
 ];
 function homeCardVisible(key){return !(S.homeHidden||[]).includes(key)}
 function toggleHomeCard(key){
@@ -4320,7 +4492,7 @@ function renderBirthdayCard(){
       <p class="bday-p">Ideen ohne Zucker, die auch den Gästen schmecken.</p>
       ${pick.map(r=>`<button type="button" class="bday-item" onclick="openFestCollection()"><span>${escHtml(r.title)}</span>${icon('chevron-right','icon-sm')}</button>`).join('')}
       ${days===0?`<button type="button" class="btn bday-share" onclick="checkMoments();openMomentSheet('birthday1')">${icon('share','icon-sm')} Geburtstagsbild ansehen</button>`:''}
-      <button type="button" class="bday-all" onclick="openFestCollection()">Alle ${fmtCount(fest.length,'Fest-Rezept','Fest-Rezepte')} ansehen</button>
+      <button type="button" class="bday-all" onclick="openFestCollection()">Alle ${fmtCount(fest.length,'Festrezept','Festrezepte')} ansehen</button>
     </div>
   </div>`;
 }
@@ -4332,7 +4504,7 @@ function renderHome(){
   const tip=getRotatingHomeTip();
   const spoonPreview=spoon?getRecipeIngredientPreview(spoon,4):'';
   try{checkMoments()}catch(e){}
-  clearTimeout(window._momentTimer);window._momentTimer=setTimeout(()=>{try{maybeShowMomentPopup()}catch(e){}},900);
+  clearTimeout(window._momentTimer);window._momentTimer=setTimeout(()=>{try{maybeShowBirthdayCelebration();if(!document.getElementById('bday-overlay'))maybeShowMomentPopup()}catch(e){}},900);
   let h=renderStatsConsentCard()+renderBirthdayCard()+renderXmasCard();
 
   // 1. Rezept des Tages (erst wenn Beikost begonnen hat), vorher ab 4 Monaten die Reifezeichen
@@ -4359,6 +4531,8 @@ function renderHome(){
 
   // 3a. Beikost-Teaser (ab Beginn des 5. Monats, bis die Beikost startet)
   if(homeCardVisible('spoon')&&!beikostActive()&&showReadiness())h+=renderBeikostTeaser();
+  h+=renderVorsorgeHint()+renderKitaHint();
+  if(homeCardVisible('spoon'))h+=renderFamTeaser();
 
   // 3b. Schlaf
   if(homeCardVisible('sleep'))h+=renderSleepTimerCard(true);
@@ -4369,8 +4543,8 @@ function renderHome(){
   // 5. Tipp des Tages (Spiel & Ernährung)
   if(homeCardVisible('tip'))h+=renderTipCard(tip.title,tip.text);
 
-  // 6. Rezept-Vorschläge des Tages
-  if(homeCardVisible('suggestions')&&beikostActive())h+=`<div class="card"><div class="ct"><div class="ct-left">${iconInline('chef-hat')} Rezept-Vorschläge des Tages</div></div>
+  // 6. Rezeptvorschläge des Tages
+  if(homeCardVisible('suggestions')&&beikostActive())h+=`<div class="card"><div class="ct"><div class="ct-left">${iconInline('chef-hat')} Rezeptvorschläge des Tages</div></div>
     <div style="font-size:13px;color:var(--color-text-body);margin-bottom:var(--space-2)">Kurz & kompakt, passend für ${getBabyName()}.</div>
     <div class="home-recipe-suggestions">
       ${suggestions.length?suggestions.map(r=>renderRecipeCard(r,{showCookBtn:true,compact:true})).join(''):`<div style="font-size:13px;color:var(--color-text-body)">Keine Vorschläge für dieses Alter.</div>`}
@@ -4593,12 +4767,16 @@ function stopTone(id){
   try{if(audioCtx[id]){audioCtx[id].src.stop();audioCtx[id].ctx.close();delete audioCtx[id]}}catch(e){}
 }
 
-function closeModal(){const m=document.getElementById('modal');m.classList.remove('open');m.style.zIndex='';delete m.dataset.sheet}
+function closeModal(){const m=document.getElementById('modal');const was=m.dataset.sheet;m.classList.remove('open');m.style.zIndex='';delete m.dataset.sheet;if(was==='vorsorge')render({preserveScroll:true})}
 
 
 // ════════════════ SPIELIDEEN ═════════════════════════════
 function refreshEvents(){if((curTab===4&&subPage==='activities')||(curTab===3&&_devTab==='ideas'))render({preserveScroll:true})}
-function rankEv(t,d){S.evRanks[t]=(S.evRanks[t]||0)+d;dbSave();refreshEvents()}
+function rankEv(t,d){tapFeedback();const cur=S.evRanks[t]||0;let msg;
+  if(d>0){S.evRanks[t]=cur>0?0:1;msg=cur>0?'Markierung entfernt.':'Gemerkt. Diese Idee steht jetzt weiter oben.'}
+  else{S.evRanks[t]=-3;msg='Idee ausgeblendet.'}
+  dbSave();refreshEvents();showToast(msg)} // Hinweis nach dem Neuzeichnen, sonst wird er gleich wieder entfernt
+function showHiddenIdeas(){tapFeedback();Object.keys(S.evRanks).forEach(k=>{if(S.evRanks[k]<=-3)delete S.evRanks[k]});dbSave();refreshEvents()}
 
 // ════════════════ ICAL ════════════════════════════════════
 
@@ -4694,7 +4872,7 @@ function ensureBeikostState(){
   if(!S.beikost)S.beikost={tried:{},reactions:{}};
   if(!S.beikost.tried)S.beikost.tried={};
   if(!S.beikost.reactions)S.beikost.reactions={};
-  if(!S.beikostCollapsed)S.beikostCollapsed={gemuese:false,obst:false,getreide:false,proteine:false};
+  if(!S.beikostCollapsed)S.beikostCollapsed={gemuese:false,obst:false,getreide:false,proteine:false,'fette-wuerzen':false};
 }
 function ensureBeikostCustom(){
   if(!Array.isArray(S.beikostCustom))S.beikostCustom=[];
@@ -5093,7 +5271,7 @@ function prepOpenRecipe(recipeId){
   requestAnimationFrame(()=>{
     requestAnimationFrame(()=>{
       const el=document.getElementById(`rec-${recipeId}`);
-      if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+      if(el)scrollCntTo(el);
     });
   });
 }
@@ -5269,7 +5447,8 @@ function initBeikostPress(){
 function recipeMatchesSearch(recipe, query){
   const q=query.trim().toLowerCase();
   if(!q)return true;
-  const hay=(recipe.title||'')+' '+(recipe.instructions||'')+' '+(recipe.ingredients||[]).map(i=>i.name).join(' ')+' '+(recipe.tips||[]).join(' ');
+  // Nur Titel, Zutaten und Merkmale: Wer „Tofu“ sucht, will Rezepte mit Tofu, nicht mit Tofu als Tipp.
+  const hay=(recipe.title||'')+' '+(recipe.ingredients||[]).map(i=>i.name).join(' ')+' '+(recipe.tags||[]).map(t=>(TAG_CATALOG.find(x=>x.id===t)||{}).label||'').join(' ');
   return hay.toLowerCase().includes(q);
 }
 function recipeMatchesFilter(recipe, filter){
@@ -5385,7 +5564,7 @@ function renderSafetyTop(){
     <p class="safe-note">Danach findest du die Hinweise jederzeit ganz unten auf dieser Seite.</p></div>`;
 }
 function renderSafetyBottom(){
-  if(!beikostActive()||!S.safetyAck)return'';
+  if(!beikostActive()||!S.safetyAck||corrMonths()>=12)return'';
   return`<div class="card safe-bottom"><button type="button" class="safe-row" onclick="toggleSafety()" aria-expanded="${_safetyOpen}">
     <span class="safe-row-icon">${icon('shield-check')}</span><span style="flex:1;text-align:left"><span class="safe-row-t">Sicher essen</span><span class="safe-row-d">${SAFETY_POINTS.length} wichtige Hinweise</span></span>${icon(_safetyOpen?'chevron-up':'chevron-down','icon-sm')}</button>
     ${_safetyOpen?`<div style="margin-top:var(--space-1)">${renderSafetyList()}</div>`:''}</div>`;
@@ -5423,6 +5602,7 @@ function renderBeikost(){
     </div>
   </div>`;
   if(!recipeView){
+    h+=renderFamRules()+renderFamCard();
     h+=`<div class="bk-hub-pill-row">
       ${recipeView?'':`<span class="pill p-sage">${triedCount} probiert</span>${reactCount?`<span class="pill p-red">${reactCount} Reaktion${reactCount===1?'':'en'}</span>`:''}`}
     </div>`;
@@ -5496,7 +5676,7 @@ function renderBeikost(){
     </div>
     ${addMsg&&addMsg.type!=='ok'?`<div class="al ${addMsg.type==='err'?'al-red':'al-amb'}" style="margin-top:var(--space-2);margin-bottom:0"><p>${escHtml(addMsg.text)}</p></div>`:''}
   </div>`;
-  h+=renderSafetyBottom();
+  h+=renderFamRulesBottom()+renderSafetyBottom();
   return h;
 }
 
@@ -5515,6 +5695,8 @@ function renderMehr(){
   if(subPage==='datenschutz'){_legalTab='datenschutz';subPage='legal';return renderLegal()}
   if(subPage==='backup')     return renderBackup();
   if(subPage==='memories')   return renderMemories();
+  if(subPage==='vorsorge')   return renderVorsorge();
+  if(subPage==='kita')       return renderKita();
   if(subPage==='legal')      return renderLegal();
 
   const daily=[
@@ -5540,6 +5722,8 @@ function renderMehr(){
   return`<div class="card" style="padding:var(--space-1) var(--space-2)">
     <div class="mehr-section-label">Dein Baby</div>
     ${row({icon:'baby',label:'Profil & Messungen',sub:'Gewicht, Größe, Daten',sp:'profile'})}
+    ${row({icon:'stethoscope',label:'Vorsorge',sub:'U-Untersuchungen und Zahnarzt',sp:'vorsorge'})}
+    ${row({icon:'school',label:'Kitaeingewöhnung',sub:'Checkliste und Tipps',sp:'kita'})}
     ${row({icon:'heart',label:`Erinnerungen${S.memoriesSeen?'':' <span class="mehr-new">neu</span>'}`,sub:'Besondere Momente zum Teilen',sp:'memories'})}
     <div class="mehr-section-label">Täglich</div>
     ${daily.map(row).join('')}
@@ -5951,7 +6135,7 @@ function journeyJump(){
   const ph=phases[_journeySel!=null?_journeySel:cur];
   if(!ph||ph.top==null)return;
   const el=document.getElementById('ms-w'+ph.top);
-  if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+  if(el)scrollCntTo(el);
 }
 
 // Nach jedem Rendern: Klicks anbinden und Ringe auf den echten Stand laufen lassen,
@@ -6010,7 +6194,7 @@ function renderMilestonesInner(){
       ${items.map((item,i)=>{const k=`${w}-${i}`,c=!!S.ms[k];return`<div class="mrow-v2">
         <input type="checkbox" id="m${k}" ${c?'checked':''} onchange="toggleMs('${k}')"/>
         <div class="mrow-content">
-          <div class="mrow-top"><label for="m${k}" class="${c?'done':''}">${resolveBaby(escHtml(item.text))}</label><span class="cat-tag cat-${item.cat}">${DEV_AREAS[item.cat]||''}</span></div>
+          <div class="mrow-top"><label for="m${k}" class="${c?'done':''}">${resolveBaby(escHtml(item.text))}</label><span class="cat-tag cat-${item.cat}">${DEV_AREAS[item.cat]||''}</span></div>${msBigExtra(k,c)}
           <div class="mrow-tip">${iconInline('sprout')}<span>${escHtml(item.tip)}</span></div>
           ${(()=>{const idea=IDEA_BY_MS[normMsText(item.text)];return idea?`<div class="mrow-idea">${iconInline('sparkles')}<span><b>Spielidee:</b> ${escHtml(idea.title)}, ${resolveBaby(escHtml(idea.text))}</span></div>`:''})()}
         </div>
@@ -6022,7 +6206,9 @@ function renderMilestonesInner(){
 function renderMilestones(){return bb()+renderMilestonesInner();}
 
 function toggleMs(k){
-  const was=!!S.ms[k];S.ms[k]=!was;dbSave();
+  const was=!!S.ms[k];S.ms[k]=!was;
+  if(bigMsKeys()[k]){if(!was){if(!S.msDate)S.msDate={};S.msDate[k]=isoDay(new Date());_msCelebrate=k;_msDateEdit=null}else{if(S.msDate)delete S.msDate[k];if(_msCelebrate===k)_msCelebrate=null}}
+  dbSave();
   if(!was)confetti();
   render({preserveScroll:true}); // Scroll-Position halten, die Liste ist lang
 }
@@ -6126,24 +6312,25 @@ function renderIdeasCard(){
   const chips=['alle',...DEV_AREA_ORDER].map(k=>`<button type="button" class="idea-chip${_ideaFilter===k?' on':''}" aria-pressed="${_ideaFilter===k}" onclick="setIdeaFilter('${k}')">${k==='alle'?'Alle':DEV_AREAS[k]}</button>`).join('');
   return`<div class="card"><div class="ct"><div class="ct-left">${iconInline('sparkles')} Spielideen passend zum Alter</div></div>
     <div class="idea-chips" role="group" aria-label="Nach Bereich filtern">${chips}</div>
-    <div style="font-size:12px;color:var(--color-text-body);margin-bottom:var(--space-2)">▲ mehr davon · ▽ ausblenden</div>
+    <div style="font-size:12px;color:var(--color-text-body);margin-bottom:var(--space-2)">${icon('heart','icon-xs')} merken · ${icon('x','icon-xs')} ausblenden</div>
     ${relevant.length?'':`<div style="font-size:13px;color:var(--text-l)">Für diesen Bereich gibt es gerade keine Idee.</div>`}
     ${relevant.map(idea=>{
-      const rank=S.evRanks[idea.title]||0,hidden=rank<=-3;
+      const rank=S.evRanks[idea.title]||0,hidden=rank<=-3;if(hidden)return'';
       const arg=escHtml(JSON.stringify(idea.title));
-      return`<div class="idea-card" style="opacity:${hidden?0.3:1}">
+      return`<div class="idea-card${rank>0?' fav':''}">
         <div class="er-wrap">
           <div style="flex:1">
             <div style="display:flex;gap:var(--space-1);align-items:center;flex-wrap:wrap;margin-bottom:var(--space-1)"><span style="font-weight:600;font-size:14px;color:var(--color-text-heading);font-family:var(--font-ui)">${escHtml(idea.title)}</span>${areaPill(idea.cat)}</div>
             <div style="font-size:13px;color:var(--color-text-body);line-height:1.6">${resolveBaby(escHtml(idea.text))}</div>
           </div>
           <div class="ev-rank">
-            <button type="button" onclick="rankEv(${arg},1)" aria-label="Mehr Ideen wie diese">▲</button>
-            <button type="button" onclick="rankEv(${arg},-1)" aria-label="Diese Idee ausblenden">▽</button>
+            <button type="button" class="${rank>0?'on':''}" onclick="rankEv(${arg},1)" aria-pressed="${rank>0}" aria-label="Idee merken">${icon('heart','icon-sm')}</button>
+            <button type="button" onclick="rankEv(${arg},-1)" aria-label="Diese Idee ausblenden">${icon('x','icon-sm')}</button>
           </div>
         </div>
       </div>`;
     }).join('')}
+    ${(()=>{const n=relevant.filter(i=>(S.evRanks[i.title]||0)<=-3).length;return n?`<button type="button" class="link-btn" style="padding:var(--space-1) 0 0" onclick="showHiddenIdeas()">${fmtCount(n,'ausgeblendete Idee','ausgeblendete Ideen')} wieder zeigen</button>`:''})()}
   </div>`;
 }
 function renderActivities(noBack){
@@ -6258,6 +6445,7 @@ function openProfileEdit(){
       <div class="ob-field"><label for="pe-birth">Geburtsdatum</label><input type="date" id="pe-birth" value="${v(BABY_BIRTH_KEY)}" max="${isoDate(startOfToday())}"/><div class="field-err" id="pe-birth-err" role="alert"></div></div>
       <div class="ob-field"><label for="pe-due">Errechneter Termin</label><input type="date" id="pe-due" value="${v(BABY_DUE_KEY)}"/><div class="field-err" id="pe-due-err" role="alert"></div></div>
       <div class="ob-field"><label for="pe-beikost">Beikost-Start <span style="font-weight:400;color:var(--text-l)">optional</span></label><input type="date" id="pe-beikost" value="${v(BABY_BEIKOST_KEY)}"/><div class="field-err" id="pe-beikost-err" role="alert"></div></div>
+      <div class="ob-field"><label for="pe-kita">Kitastart geplant <span style="font-weight:400;color:var(--text-l)">optional</span></label><input type="date" id="pe-kita" value="${escHtml(S.kitaStart||'')}"/><div class="field-hint">Etwa sechs Wochen vorher zeigt die App eine Checkliste und Tipps für die Eingewöhnung.</div></div>
       <div class="ob-field"><label id="pe-pronoun-label">Junge oder Mädchen?</label><div class="ob-chip-row" id="pe-pronoun" role="group" aria-labelledby="pe-pronoun-label">${chip('er','Junge')}${chip('sie','Mädchen')}${chip('neutral','Lieber nicht sagen')}</div></div>
       <div class="pe-food-sec"><div class="pe-food-h">Essen</div><div id="pe-food">${(()=>{_hpFrom='profile';_hp=JSON.parse(JSON.stringify(recipePrefs()));return hpBody(false)})()}</div></div>
       <div class="pe-info">${icon('info','icon-sm')}<span>Alter, Empfehlungen und Phase werden neu berechnet. Deine Einträge und abgehakten Meilensteine bleiben erhalten.</span></div>
@@ -6296,6 +6484,7 @@ function saveProfileEdit(){
     const sel=document.querySelector('#pe-pronoun .ob-chip.sel');
     if(sel)localStorage.setItem(BABY_PRONOUN_KEY,sel.dataset.val);
     if(_hp){S.recipePrefs={...recipePrefs(),diet:_hp.diet,avoid:_hp.avoid};dbSave()}
+    {const kv=document.getElementById('pe-kita')?.value||'';S.kitaStart=/^\d{4}-\d{2}-\d{2}$/.test(kv)?kv:null;dbSave()}
   }catch(err){warnSaveFailed(err);return}
   applyBabyProfile();updateAgeBadge();
   closeModal();subPage='profile';render();
@@ -6836,6 +7025,11 @@ function getOutfitForScenario(scenario,weather){
     warnings.push('Trage-Regel: Die Trage zählt als eine Kleidungsschicht. Extremitäten (Arme, Beine) extra absichern!');
   }
 
+  if(isWalking()&&scenario==='spielplatz'){
+    const sh=[...outer,...acc].find(x=>x.key==='shoes'||x.key==='socks');
+    if(sh){sh.label=sh.key==='shoes'?'Warme Lauflernschuhe':'Lauflernschuhe';sh.icon=OI.shoes}
+    else acc.push({key:'walkshoes',icon:OI.shoes,label:'Lauflernschuhe',swap:false});
+  }
   return{layers:[
     {label:'Basisschicht',items:base},
     {label:'Hauptschicht',items:mid},
@@ -6949,6 +7143,7 @@ window.setOutfitScenario=function(key){
   if(_tips)_tips.innerHTML=renderOutfitTips();
   const _temp=document.getElementById('outfit-temp-wrap');
   if(_temp)_temp.innerHTML=renderOutfitTempLine();
+
   // Fade + re-render grid
   const grid=document.getElementById('outfit-grid-wrap');
   if(grid){grid.classList.add('fade');setTimeout(()=>{grid.classList.remove('fade');grid.innerHTML=renderOutfitGrid()},160)}
@@ -7059,6 +7254,7 @@ function renderOutfit(){
     </div>
     <div id="outfit-tips-wrap">${renderOutfitTips()}</div>
   </div>
+  ${renderShoeCard()}
 
   <!-- Permanent footer note -->
   <div class="outfit-footer-note">
@@ -7109,7 +7305,7 @@ if(typeof window!=='undefined'){
     openBeikostNitratePop,closeBeikostNitratePop,
     openBeikostTriedPop,closeBeikostTriedPop,confirmBeikostTried,
     markRecipeCooked,toggleRecipeExpand,
-    toggleWN,rankEv,setStatsConsent,ackSafety,toggleSafety,openDevIdeas,setLegalTab,openLegal,setRoomTemp,openMomentSheet,momentToggleName,momentTogglePhoto,momentPhotoChosen,momentShare,momentSave,toggleMomentsNotify,checkMoments,openSeasonCollection,hideSeasonCard,toggleBkStart,hideBkStart,rfResetSheet,rfToggle,rfToggleCompatible,toggleForHanna,rfReset,rfApplyTag,openFestCollection,openFilterSheet,closeHannaHint,openHannaPrefs,saveHannaPrefs,hpSetDiet,hpToggleAvoid,hpToggleAge,startNap,endNap,toggleSleepNoise,openNapEditor,saveNap,deleteNap,setIdeaFilter,toggleStats,setBkStartMode,toggleReadinessSign,startBeikost,openProfileEdit,peSelectPronoun,saveProfileEdit,toggleMeasureAll,askDeleteMeasure,deleteMeasure,startImport,onBackupFile,confirmImport,
+    toggleWN,rankEv,showHiddenIdeas,momentSetFood,setPortionAdults,openFamFromHome,openKitaFromHome,setMsDate,setMsDateValue,editMsDate,toggleFamStep,hideFam,openBirthdayCelebration,closeBirthdayCelebration,openVorsorge,vsSetTermin,vsAddQ,vsDelQ,vsDone,vsUndone,_vsOpenFromHome,setKitaStart,toggleKitaCheck,kitaEdit,kitaSave,kitaRemove,ackFamRules,toggleFamRules,openFootMeasure,footInput,setStatsConsent,ackSafety,toggleSafety,openDevIdeas,setLegalTab,openLegal,setRoomTemp,openMomentSheet,momentToggleName,momentTogglePhoto,momentPhotoChosen,momentShare,momentSave,toggleMomentsNotify,checkMoments,openSeasonCollection,hideSeasonCard,toggleBkStart,hideBkStart,rfResetSheet,rfToggle,rfToggleCompatible,toggleForHanna,rfReset,rfApplyTag,openFestCollection,openFilterSheet,closeHannaHint,openHannaPrefs,saveHannaPrefs,hpSetDiet,hpToggleAvoid,hpToggleAge,startNap,endNap,toggleSleepNoise,openNapEditor,saveNap,deleteNap,setIdeaFilter,toggleStats,setBkStartMode,toggleReadinessSign,startBeikost,openProfileEdit,peSelectPronoun,saveProfileEdit,toggleMeasureAll,askDeleteMeasure,deleteMeasure,startImport,onBackupFile,confirmImport,
     setToothStatus,saveToothDate,openToothMenu,toggleMs,setDevTab,selectPhase,openPhaseMilestones,openPhaseView,resetOutfitLocation,
     addNote,delNote,saveWeight,saveHeight,exportData,
     openSupportLink,dismissSaveWarning,
@@ -7227,7 +7423,7 @@ function rfReset(){tapFeedback();RF.sel={};RF.compatible=false;RF.ageOverride=fa
 // Im Filterfenster: nur die Filter aus dem Fenster zurücksetzen, die Schnellfilter oben bleiben
 function rfResetSheet(){tapFeedback();SHEET_GROUPS.forEach(g=>delete RF.sel[g]);RF.compatible=false;rfRefresh()}
 function rfSheetAny(){return rfSheetCount()>0}
-function rfApplyTag(g,t){tapFeedback();RF.sel={};RF.compatible=false;RF.sel[g]=[t];if(S.recipeExpanded)S.recipeExpanded={};S.beikostHubTab='recipes';closeModal();goTab(2);setTimeout(()=>{const el=document.querySelector('.rf-active-coll')||document.querySelector('.rf-summary');const c=document.getElementById('cnt');if(el&&c){c.scrollTop=Math.max(0,el.getBoundingClientRect().top-c.getBoundingClientRect().top+c.scrollTop-12)}else if(c)c.scrollTop=0},60)}
+function rfApplyTag(g,t){tapFeedback();RF.sel={};RF.compatible=false;S.beikostRecipeQuery='';dbSave();RF.sel[g]=[t];if(S.recipeExpanded)S.recipeExpanded={};S.beikostHubTab='recipes';closeModal();goTab(2);setTimeout(()=>{const el=document.querySelector('.rf-active-coll')||document.querySelector('.rf-summary');const c=document.getElementById('cnt');if(el&&c){c.scrollTop=Math.max(0,el.getBoundingClientRect().top-c.getBoundingClientRect().top+c.scrollTop-12)}else if(c)c.scrollTop=0},60)}
 function openFestCollection(){RF.forHanna=true;RF.ageOverride=true;rfApplyTag('anlass','fest')}
 // ── Mehr Filter ──
 function renderFilterSheetBody(){
@@ -7333,14 +7529,16 @@ function recipeTraits(r){
 // Erreichte Momente werden in S.moments gespeichert ({id:{date,food?,seen}}). Das Bild entsteht mit
 // <canvas> auf dem Gerät, nichts wird hochgeladen. Ein eigenes Foto wird nur für das Bild genutzt
 // und nicht gespeichert. Jeder Moment kommt höchstens einmal als Fenster, höchstens eins pro Woche.
-const MOMENT_ORDER=['first-spoon','foods50','first-tooth','beikost6m','birthday1'];
-const MOMENT_TITLE={'first-spoon':'Erster Löffel','foods50':'50 Lebensmittel probiert','first-tooth':'Erster Zahn','beikost6m':'6 Monate Beikost','birthday1':'Erster Geburtstag'};
+const MOMENT_ORDER=['first-spoon','foods50','first-tooth','first-steps','beikost6m','birthday1'];
+const MOMENT_TITLE={'first-spoon':'Erster Löffel','foods50':'50 Lebensmittel probiert','first-tooth':'Erster Zahn','beikost6m':'6 Monate Beikost','first-steps':'Erste Schritte','birthday1':'Erster Geburtstag'};
 const MP={tooth:"M7 3c-2.2 0-4 1.8-4 4.2 0 2 .8 3.4 1.6 4.8.7 1.3 1 3 1.3 4.8.2 1.7.7 4.2 2.1 4.2 1.6 0 1.6-3.4 2.4-5.2.4-.9 1-1.3 1.6-1.3s1.2.4 1.6 1.3c.8 1.8.8 5.2 2.4 5.2 1.4 0 1.9-2.5 2.1-4.2.3-1.8.6-3.5 1.3-4.8.8-1.4 1.6-2.8 1.6-4.8C21 4.8 19.2 3 17 3c-2 0-2.8 1.2-5 1.2S9 3 7 3z",
+  steps:["M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z","M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z","M16 17h4","M4 13h4"],
   cake:["M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8","M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1","M2 21h20","M7 8v3","M12 8v3","M17 8v3","M7 4h.01","M12 4h.01","M17 4h.01"]};
 let _mPhoto=null,_mShowName=true,_mCurrent=null,_mBlob=null;
 const isoDay=d=>{const x=new Date(d);return`${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`};
 const longDate=d=>new Date(d).toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric'});
-function triedIds(){return Object.keys(S.beikost?.tried||{}).filter(k=>S.beikost.tried[k])}
+// Gleiche Zählung wie die Lebensmittelübersicht: nur Einträge der Lebensmittelliste (inklusive eigener), keine Rezeptzutaten wie Gewürze
+function triedIds(){const t=S.beikost?.tried||{};return Object.values(getFoodCatalog()).flat().filter(f=>!!t[f.id]).map(f=>f.id)}
 function foodLabel(id){return getFoodById(id)?.name||id}
 function momentTeeth(){return Object.entries(S.teething?.teeth||{}).filter(([,v])=>v.status==='present')}
 // Welche Momente sind erreicht? Liefert {id: Datum} (ohne Speichern).
@@ -7353,6 +7551,7 @@ function momentsAchieved(){
   const teeth=momentTeeth().filter(([,v])=>v.date).sort((a,b)=>String(a[1].date).localeCompare(String(b[1].date)));
   if(momentTeeth().length)out['first-tooth']=teeth[0]?.[1].date||isoDay(new Date());
   if(BIRTH){const b1=new Date(BIRTH);b1.setFullYear(b1.getFullYear()+1);if(b1<=new Date())out['birthday1']=isoDay(b1)}
+  {const sk=stepsKey();if(sk&&S.ms?.[sk])out['first-steps']=S.msDate?.[sk]||msApproxDate(sk)}
   return out;
 }
 function checkMoments(){
@@ -7361,11 +7560,15 @@ function checkMoments(){
   MOMENT_ORDER.forEach(id=>{
     if(!(id in ach)||S.moments[id])return;
     const rec={date:ach[id]||isoDay(new Date()),seen:first};
-    if(id==='first-spoon'){const t=triedIds();rec.food=t.length?foodLabel(t[0]):'';const bk=parseDateValue(localStorage.getItem(BABY_BEIKOST_KEY));rec.date=first&&bk&&bk<=startOfToday()?isoDay(bk):isoDay(new Date())}
+    if(id==='first-spoon'){const t=triedIds();rec.food=t.length===1||!first?foodLabel(t[t.length-1]):'';const bk=parseDateValue(localStorage.getItem(BABY_BEIKOST_KEY));rec.date=first&&bk&&bk<=startOfToday()?isoDay(bk):isoDay(new Date())}
     if(id==='first-tooth'){const t=momentTeeth().sort((a,b)=>String(a[1].date||'').localeCompare(String(b[1].date||'')))[0];rec.tooth=t?(TOOTH_MAP.find(x=>x.id===t[0])?.label||''):''}
     if(id==='birthday1')rec.seen=true; // kommt über die Geburtstagskarte, nicht als eigenes Fenster
+    if(id==='first-steps'&&!S.msDate?.[stepsKey()]){rec.approx=true;rec.seen=true} // vor dem Datum abgehakt: nicht als neu feiern
     S.moments[id]=rec;changed=true;
   });
+  // Reparatur: „Erste Schritte“ ohne echtes Datum (vor 2.21 mit dem Tag des Updates gespeichert)
+  {const fs=S.moments['first-steps'],sk=stepsKey();if(fs&&sk&&!S.msDate?.[sk]&&!fs.approx){fs.approx=true;fs.date=msApproxDate(sk);changed=true}
+   if(fs&&sk&&S.msDate?.[sk]&&(fs.approx||fs.date!==S.msDate[sk])){fs.date=S.msDate[sk];delete fs.approx;changed=true}}
   if(first){S.momentsInit=true;changed=true}
   if(changed)dbSave();
 }
@@ -7389,6 +7592,7 @@ function momentContent(id){
     case'first-spoon':return{sym:'spoon',title:'Erster Löffel!',sub:`${nm} · ${longDate(d)}`,tag:rec.food||'',text:`${nm} hat ${when} zum ersten Mal etwas anderes als Milch probiert${rec.food?`: ${rec.food}`:''}! ${app}`};
     case'foods50':return{sym:'50',title:'Lebensmittel probiert!',sub:`${nm} · ${longDate(d)}`,tag:tried.length?`von ${tried[0]} bis ${tried[tried.length-1]}`:'',text:`${nm} hat schon 50 Lebensmittel probiert! ${app}`};
     case'beikost6m':return{sym:'6',title:'Monate Beikost!',sub:`${nm} · ${longDate(d)}`,tag:n?fmtCount(n,'Lebensmittel probiert','Lebensmittel probiert'):'',text:`Ein halbes Jahr Beikost: ${nm} hat schon ${fmtCount(n,'Lebensmittel','Lebensmittel')} probiert! ${app}`};
+    case'first-steps':return{sym:'steps',title:'Erste Schritte!',sub:`${nm} · ${rec.approx?msApproxText(stepsKey()):longDate(d)}`,tag:'',text:`${nm} macht die ersten Schritte! ${app}`};
     case'first-tooth':return{sym:'tooth',title:'Erster Zahn!',sub:`${nm} · ${longDate(d)}`,tag:rec.tooth||'',text:`${nm} hat den ersten Zahn! ${app}`};
     case'birthday1':{const parts=[n?fmtCount(n,'Lebensmittel probiert','Lebensmittel probiert'):'',teeth?fmtCount(teeth,'Zahn','Zähne'):''].filter(Boolean);
       return{sym:'cake',title:`${nm} ist 1!`,sub:longDate(d),tag:parts.join(' · '),text:`${nm} ist 1 Jahr alt! ${app}`}}
@@ -7415,8 +7619,8 @@ async function drawMoment(id){
   }else{
     x.save();x.fillStyle='#9b72cf';x.strokeStyle='#9b72cf';
     if(c.sym==='spoon'){x.translate(cx,y+150);x.rotate(-Math.PI/4.2);x.beginPath();x.ellipse(0,-60,62,82,0,0,Math.PI*2);x.fill();x.beginPath();x.roundRect?x.roundRect(-17,10,34,170,17):x.rect(-17,10,34,170);x.fill()}
-    else if(c.sym==='tooth'||c.sym==='cake'){const sc=11.5;x.translate(cx-12*sc,y+150-12*sc);x.scale(sc,sc);x.lineWidth=1.6;x.lineCap='round';x.lineJoin='round';
-      (c.sym==='tooth'?[MP.tooth]:MP.cake).forEach(p=>x.stroke(new Path2D(p)))}
+    else if(c.sym==='tooth'||c.sym==='cake'||c.sym==='steps'){const sc=11.5;x.translate(cx-12*sc,y+150-12*sc);x.scale(sc,sc);x.lineWidth=1.6;x.lineCap='round';x.lineJoin='round';
+      (c.sym==='tooth'?[MP.tooth]:c.sym==='steps'?MP.steps:MP.cake).forEach(p=>x.stroke(new Path2D(p)))}
     else{x.font='700 250px Outfit, Figtree, sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(c.sym,cx,y+160)}
     x.restore();y+=symH;
   }
@@ -7446,6 +7650,7 @@ function openMomentSheet(id){
   openAppModal(id==='first-spoon'?`${babyGenRaw()} erster Löffel`:id==='birthday1'?`${getBabyNameRaw()} ist 1!`:t,`
     <p class="info-p" style="margin-top:0">Ein besonderer Moment. Halte ihn als Bild fest und teile ihn mit Familie und Freunden, per Messenger, E-Mail oder in sozialen Netzwerken.</p>
     <div class="moment-prev"><img id="moment-img" alt="" width="240" height="240"/></div>
+    ${id==='first-spoon'&&triedIds().length?`<div class="ob-field" style="margin:0 0 var(--space-2)"><label for="moment-food">Erstes Lebensmittel</label><select id="moment-food" onchange="momentSetFood(this.value)"><option value="">ohne Angabe</option>${triedIds().map(foodLabel).sort((a,b)=>a.localeCompare(b,'de')).map(n=>`<option${n===S.moments['first-spoon'].food?' selected':''}>${escHtml(n)}</option>`).join('')}</select></div>`:''}
     <div class="moment-opts">
       <div class="moment-opt"><span>Name zeigen</span><button type="button" class="stats-switch on" role="switch" aria-checked="true" aria-label="Name zeigen" onclick="momentToggleName(this)"><span class="stats-switch-knob"></span></button></div>
       <div class="moment-opt"><span>Foto hinzufügen</span><button type="button" class="stats-switch" role="switch" aria-checked="false" aria-label="Foto hinzufügen" onclick="momentTogglePhoto(this)"><span class="stats-switch-knob"></span></button></div>
@@ -7459,6 +7664,7 @@ function openMomentSheet(id){
   document.getElementById('modal').dataset.sheet='moment';
   refreshMomentPreview();
 }
+function momentSetFood(v){if(!S.moments?.['first-spoon'])return;S.moments['first-spoon'].food=String(v).slice(0,60);dbSave();refreshMomentPreview()}
 function momentToggleName(b){tapFeedback();_mShowName=!_mShowName;b.classList.toggle('on',_mShowName);b.setAttribute('aria-checked',_mShowName);refreshMomentPreview()}
 function momentTogglePhoto(b){
   tapFeedback();
@@ -7492,7 +7698,7 @@ function toggleMomentsNotify(){tapFeedback();S.momentsNotify=S.momentsNotify===f
 function momentMini(id){
   const c=momentContent(id)||{},sym=c.sym==='spoon'?'<svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="22" cy="22" rx="13" ry="17" transform="rotate(-40 22 22)" fill="currentColor"/><rect x="30" y="30" width="7" height="34" rx="3.5" transform="rotate(-40 33.5 47)" fill="currentColor"/></svg>'
     :c.sym==='tooth'?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="${MP.tooth}"/></svg>`
-    :c.sym==='cake'?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">${MP.cake.map(p=>`<path d="${p}"/>`).join('')}</svg>`
+    :c.sym==='cake'||c.sym==='steps'?`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">${(c.sym==='cake'?MP.cake:MP.steps).map(p=>`<path d="${p}"/>`).join('')}</svg>`
     :`<b>${escHtml(c.sym||'')}</b>`;
   return`<span class="mem-thumb">${sym}</span>`;
 }
@@ -7505,12 +7711,13 @@ function renderMemories(){
   if(!S.moments?.['first-spoon'])soon.push(['first-spoon','Erster Löffel',beikostActive()?'beim ersten probierten Lebensmittel':'sobald die Beikost startet',null]);
   if(!S.moments?.['foods50'])soon.push(['foods50','50 Lebensmittel probiert',`${n} von 50`,Math.round(n/50*100)]);
   if(!S.moments?.['first-tooth'])soon.push(['first-tooth','Erster Zahn','sobald er eingetragen ist',null]);
+  if(!S.moments?.['first-steps'])soon.push(['first-steps','Erste Schritte','sobald sie bei den Meilensteinen abgehakt sind',null]);
   if(!S.moments?.['beikost6m']){const six=bk?new Date(bk):null;if(six)six.setMonth(six.getMonth()+6);soon.push(['beikost6m','6 Monate Beikost',six?`am ${longDate(six)}`:'ein halbes Jahr nach dem Start',null])}
   if(!S.moments?.['birthday1']&&BIRTH){const b1=new Date(BIRTH);b1.setFullYear(b1.getFullYear()+1);soon.push(['birthday1','Erster Geburtstag',`am ${longDate(b1)}`,null])}
   return bb()+`<div class="card">
     <h2 class="readiness-title">Erinnerungen</h2>
     <p class="info-p" style="margin-top:0">Besondere Momente aus ${babyGen()} erstem Jahr, als Bild zum Teilen.</p>
-    ${got.map(id=>`<button type="button" class="mem-row" onclick="openMomentSheet('${id}')">${momentMini(id)}<span class="mem-body"><span class="mem-t">${MOMENT_TITLE[id]}</span><span class="mem-d">${longDate(S.moments[id].date)}</span></span><span class="mem-share">${icon('share','icon-sm')}</span></button>`).join('')}
+    ${got.map(id=>`<button type="button" class="mem-row" onclick="${id==='birthday1'?'openBirthdayCelebration()':`openMomentSheet('${id}')`}">${momentMini(id)}<span class="mem-body"><span class="mem-t">${MOMENT_TITLE[id]}</span><span class="mem-d">${momentWhen(id)}</span></span><span class="mem-share">${icon('share','icon-sm')}</span></button>`).join('')}
     ${!got.length?`<p class="mem-empty">Noch keine Momente. Sie erscheinen hier, sobald ${name} sie erreicht.</p>`:''}
     ${soon.length?`<div class="mem-soon-l">Kommt noch</div>${soon.map(([id,t,d,p])=>`<div class="mem-row soon"><span class="mem-thumb soon"></span><span class="mem-body"><span class="mem-t">${t}</span><span class="mem-d">${d}</span>${p!=null?`<span class="mem-bar"><span style="width:${Math.min(100,p)}%"></span></span>`:''}</span></div>`).join('')}`:''}
   </div>
@@ -7518,6 +7725,261 @@ function renderMemories(){
     <button type="button" class="stats-switch${S.momentsNotify!==false?' on':''}" role="switch" aria-checked="${S.momentsNotify!==false}" aria-label="Bei neuen Momenten Bescheid geben" onclick="toggleMomentsNotify()"><span class="stats-switch-knob"></span></button></div>`;
 }
 
+// ════════════════ ERSTES JAHR UND DANACH (2.19) ═══════════════
+// Große erste Male (Datum + Feier), Familienkost, Geburtstags-Feier, Vorsorge, Kita, Lauflernschuhe.
+const BIG_MS={'Erstes soziales Lächeln':'Erstes Lächeln','Rollt Rücken→Bauch':'Dreht sich vom Rücken auf den Bauch','Sitzt kurz alleine':'Sitzt ohne Hilfe','Robbt oder krabbelt':'Krabbelt los','Zieht sich hoch':'Zieht sich hoch und steht','Erste Schritte alleine':'Erste Schritte alleine'};
+let _bigMsKeys=null;
+function bigMsKeys(){
+  if(_bigMsKeys)return _bigMsKeys;
+  const m={};Object.entries(MILESTONES).forEach(([w,wk])=>(wk.items||[]).forEach((it,i)=>{if(BIG_MS[it.text])m[`${w}-${i}`]={label:BIG_MS[it.text],week:Number(w)}}));
+  return _bigMsKeys=m;
+}
+function msApproxDate(k){const m=bigMsKeys()[k];const d=new Date(BIRTH);d.setDate(d.getDate()+(m?m.week:52)*7);return isoDay(d)}
+function msApproxText(k){const m=bigMsKeys()[k];return`mit etwa ${fmtCount(Math.max(1,Math.round((m?m.week:52)/4.345)),'Monat','Monaten')}`}
+function momentWhen(id){const r=S.moments?.[id];if(!r)return'';if(r.approx&&id==='first-steps')return msApproxText(stepsKey());return longDate(r.date)}
+function stepsKey(){return Object.keys(bigMsKeys()).find(k=>bigMsKeys()[k].label==='Erste Schritte alleine')}
+function isWalking(){const k=stepsKey();return !!(k&&S.ms[k])}
+let _msCelebrate=null,_msDateEdit=null;
+function setMsDate(k,which){
+  tapFeedback();if(!S.msDate)S.msDate={};
+  if(which==='gestern'){const d=new Date();d.setDate(d.getDate()-1);S.msDate[k]=isoDay(d)}
+  else if(which==='heute')S.msDate[k]=isoDay(new Date());
+  else{_msDateEdit=k;render({preserveScroll:true});return}
+  if(S.moments?.['first-steps']&&k===stepsKey())S.moments['first-steps'].date=S.msDate[k];
+  dbSave();render({preserveScroll:true});
+}
+function setMsDateValue(k,v){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(v)||new Date(v)>new Date())return;
+  if(!S.msDate)S.msDate={};S.msDate[k]=v;_msDateEdit=null;_msCelebrate=null;
+  if(S.moments?.['first-steps']&&k===stepsKey()){S.moments['first-steps'].date=v;delete S.moments['first-steps'].approx}
+  dbSave();render({preserveScroll:true});
+}
+function editMsDate(k){tapFeedback();_msDateEdit=k;render({preserveScroll:true})}
+function msBigExtra(k,checked){
+  const big=bigMsKeys()[k];if(!big||!checked)return'';
+  const d=S.msDate?.[k],name=getBabyName();
+  if(_msDateEdit===k)return`<div class="ms-date-edit"><label for="msd-${k}">Wann war das?</label><div class="ms-date-row"><input type="date" id="msd-${k}" value="${d||isoDay(new Date())}" max="${isoDay(new Date())}"/><button type="button" class="btn" onclick="setMsDateValue('${k}',document.getElementById('msd-${k}').value)">Fertig</button></div></div>`;
+  if(_msCelebrate===k){
+    const chip=(w,l,on)=>`<button type="button" class="rf-chip${on?' on':''}" aria-pressed="${on}" onclick="setMsDate('${k}','${w}')">${l}</button>`;
+    const today=d===isoDay(new Date()),yd=(()=>{const x=new Date();x.setDate(x.getDate()-1);return d===isoDay(x)})();
+    return`<div class="ms-celebrate"><span class="tip-deco ms-cel-deco" aria-hidden="true"></span><div style="position:relative">
+      <div class="ms-cel-k">${icon('sparkles','icon-xs')} Ein großer Moment</div>
+      <div class="ms-cel-t">${name} ${escHtml(big.label.charAt(0).toLowerCase()+big.label.slice(1))}!</div>
+      <p class="ms-cel-p">Das kommt in ${babyGen()} Erinnerungen und in den Rückblick zum ersten Geburtstag. Wann war es so weit?</p>
+      <div class="rf-chips">${chip('heute','Heute',today)}${chip('gestern','Gestern',yd)}${chip('anders','Anderes Datum',!today&&!yd)}</div></div></div>`;
+  }
+  return d?`<button type="button" class="ms-date" onclick="editMsDate('${k}')">am ${longDate(d)}</button>`:`<button type="button" class="ms-date add" onclick="editMsDate('${k}')">${icon('calendar','icon-xs')} Datum eintragen</button>`;
+}
+// ── Familienkost ──
+const FAM_STEPS=[['abend','Abendbrot statt Abendbrei','Weiches Brot mit mildem Aufstrich, dazu Gemüse- oder Obststücke und Milch aus dem Becher.'],
+  ['mittag','Mittags mitessen','Familienessen weich und mundgerecht. Die Kinderportion abnehmen, bevor ihr für euch würzt.'],
+  ['frueh','Frühstück und Zwischenmahlzeiten','Getreideflocken mit Milch, Brot, Obst. Drei Hauptmahlzeiten und zwei kleine Zwischenmahlzeiten am Tag.']];
+function famDoneCount(){return FAM_STEPS.filter(([k])=>S.famSteps?.[k]).length}
+function famActive(){return beikostActive()&&corrMonths()>=10&&corrMonths()<18&&!S.famHidden}
+function toggleFamStep(k){tapFeedback();S.famSteps={...(S.famSteps||{}),[k]:!S.famSteps?.[k]};dbSave();render({preserveScroll:true})}
+function hideFam(){tapFeedback();S.famHidden=true;dbSave();render({preserveScroll:true})}
+function renderFamCard(){
+  if(!famActive())return'';
+  return`<div class="card fam-card"><div class="fam-head"><div style="flex:1"><div class="fam-k">Ab an den Familientisch</div>
+    <h2 class="readiness-title">Vom Brei zum Familienessen</h2></div><button type="button" class="icon-btn" onclick="hideFam()" aria-label="Ausblenden">${icon('x','icon-sm')}</button></div>
+    <p class="bk-start-p">Meist zwischen 10 und 12 Monaten, in ${babyGen()} Tempo. So geht es Schritt für Schritt:</p>
+    <ol class="fam-steps">${FAM_STEPS.map(([k,t,d])=>`<li><span class="fam-st">${t}</span><span class="fam-sd">${d}</span></li>`).join('')}</ol>
+    <div class="tip-compact" style="margin:var(--space-2) 0 0"><span class="sr-only">Tipp: </span>Es gibt keinen festen Zeitplan. Manche Kinder essen mit 11 Monaten schon fast alles mit, andere brauchen bis weit nach dem 1. Geburtstag.</div>
+  </div>`;
+}
+const FAM_RULES=[['Fünf Mahlzeiten am Tag','Drei Hauptmahlzeiten, zwei kleine Zwischenmahlzeiten. Gemeinsam am Tisch, so oft es geht.'],
+  ['Trinken aus dem Becher','Wasser oder ungesüßter Tee, so oft das Kind Durst hat.'],
+  ['Milch in Maßen','Kuhmilch darf jetzt auch ins Glas. Zusammen mit Joghurt, Quark und Käse etwa 300 ml Milch und Milchprodukte am Tag, nicht mehr.'],
+  ['Neu erlaubt','Kuhmilch als Getränk. Honig ist jetzt unbedenklich, zählt aber wie Zucker.']];
+const FAM_WARN='Wenig Salz. Zugesetzten Zucker bis zum Ende des 2. Lebensjahrs möglichst meiden. Ganze Nüsse, Trauben, Cherrytomaten und harte, runde Stücke bis 4 Jahre nur zerkleinert. Keine rohen tierischen Lebensmittel wie Rohmilch, rohes Fleisch oder roher Fisch.';
+let _famRulesOpen=false;
+function famRulesActive(){return beikostActive()&&corrMonths()>=12}
+function famRulesList(){const li=(t,d)=>`<div class="safe-li"><span class="safe-dot"></span><div><div class="safe-t">${t}</div><div class="safe-d">${d}</div></div></div>`;return FAM_RULES.map(([t,d])=>li(t,d)).join('')}
+function ackFamRules(){tapFeedback();S.famRulesAck=true;dbSave();render({preserveScroll:true})}
+function toggleFamRules(){tapFeedback();_famRulesOpen=!_famRulesOpen;render({preserveScroll:true})}
+function renderFamRules(){
+  if(!famRulesActive()||S.famRulesAck)return'';
+  return`<div class="card fam-rules-top"><div class="safe-kicker">${icon('utensils','icon-sm')} Ab dem 1. Geburtstag</div><h2 class="readiness-title">Was ab jetzt gilt</h2>${famRulesList()}
+    <div class="al al-amb" style="margin:var(--space-2) 0 0"><div class="at">Das bleibt wichtig</div><p>${FAM_WARN}</p></div>
+    <button type="button" class="btn" style="width:100%;margin-top:var(--space-2)" onclick="ackFamRules()">Verstanden</button>
+    <p class="safe-note">Danach findest du die Hinweise jederzeit ganz unten auf dieser Seite.</p></div>`;
+}
+function renderFamRulesBottom(){
+  if(!famRulesActive()||!S.famRulesAck)return'';
+  return`<div class="card safe-bottom"><button type="button" class="safe-row" onclick="toggleFamRules()" aria-expanded="${_famRulesOpen}">
+    <span class="safe-row-icon">${icon('utensils')}</span><span style="flex:1;text-align:left"><span class="safe-row-t">Was ab jetzt gilt</span><span class="safe-row-d">Essen ab dem 1. Geburtstag</span></span>${icon(_famRulesOpen?'chevron-up':'chevron-down','icon-sm')}</button>
+    ${_famRulesOpen?`<div style="margin-top:var(--space-1)">${famRulesList()}<div class="al al-amb" style="margin:var(--space-2) 0 0"><div class="at">Das bleibt wichtig</div><p>${FAM_WARN}</p></div></div>`:''}</div>`;
+}
+function renderFamTeaser(){
+  if(!beikostActive()||S.famHidden||corrMonths()<11||corrMonths()>=18)return'';
+  return`<button type="button" class="bk-teaser" onclick="openFamFromHome()"><span class="bk-teaser-icon">${icon('utensils','icon-sm')}</span><span class="bk-teaser-body"><span class="bk-teaser-t">Bald mit am Familientisch?</span><span class="bk-teaser-d">So gelingt ${getBabyName()} der Übergang zum Familienessen.</span></span><span class="bk-teaser-chev">${icon('chevron-right','icon-sm')}</span></button>`;
+}
+function updateNavFoodLabel(){const el=document.querySelector('#nb2 .nl');if(el)el.textContent=ageW()>=52?'Essen':'Beikost'}
+// ── Geburtstags-Feier ──
+function birthdayDate(){const b=new Date(BIRTH);b.setFullYear(b.getFullYear()+1);b.setHours(0,0,0,0);return b}
+function maybeShowBirthdayCelebration(){
+  if(S.bdayCeleb||curTab!==0||needsOnboarding())return;
+  const b=birthdayDate(),t=startOfToday();
+  if(t<b||t-b>7*864e5)return;
+  S.bdayCeleb=true;dbSave();openBirthdayCelebration();
+}
+function bdayChronicle(){
+  const out=[],name=getBabyName();
+  out.push({sort:+new Date(BIRTH),when:longDate(BIRTH),t:`Hallo, ${name}!`,d:'Der Anfang von allem'});
+  Object.entries(bigMsKeys()).forEach(([k,m])=>{if(!S.ms[k])return;const d=S.msDate?.[k];
+    out.push({sort:d?+new Date(d):+new Date(BIRTH)+m.week*7*864e5,when:d?longDate(d):`mit etwa ${fmtCount(Math.max(1,Math.round(m.week/4.345)),'Monat','Monaten')}`,t:m.label})});
+  const fs=S.moments?.['first-spoon'];if(fs)out.push({sort:+new Date(fs.date),when:longDate(fs.date),t:'Erster Löffel',d:fs.food||''});
+  const ft=S.moments?.['first-tooth'];if(ft)out.push({sort:+new Date(ft.date),when:longDate(ft.date),t:'Erster Zahn',d:ft.tooth||''});
+  return out.sort((a,b)=>a.sort-b.sort);
+}
+function openBirthdayCelebration(){
+  checkMoments();
+  const name=getBabyName(),av=(()=>{try{return localStorage.getItem(AVATAR_KEY)}catch(e){return null}})();
+  const n=triedIds().length,teeth=momentTeeth().length,ms=Object.values(S.ms||{}).filter(Boolean).length;
+  const stat=(v,l)=>`<div class="bc-stat"><b>${v}</b><span>${l}</span></div>`;
+  const cols=['#9b72cf','#c9a0dc','#f2b8cf','#f6d9a8','#ffffff','#e7c3ec'];
+  let conf='';for(let i=0;i<46;i++){const a=(i<30?-160+Math.random()*140:20+Math.random()*140)*Math.PI/180,dist=140+Math.random()*190;
+    conf+=`<span class="bc-p" style="--dx:${Math.round(Math.cos(a)*dist)}px;--dy:${Math.round(Math.sin(a)*dist)}px;--fall:${380+Math.round(Math.random()*240)}px;--r:${360+Math.round(Math.random()*540)}deg;width:${[8,7,10,6][i%4]}px;height:${[12,7,6,10][i%4]}px;border-radius:${i%4===1?'50%':'2px'};background:${cols[i%cols.length]};animation-delay:${(Math.random()*.35+(i<30?0:.55)).toFixed(2)}s"></span>`}
+  const root=document.createElement('div');root.id='bday-overlay';root.setAttribute('role','dialog');root.setAttribute('aria-modal','true');root.setAttribute('aria-label',`${getBabyNameRaw()} ist 1`);
+  root.innerHTML=`<div class="bc-scroll">${conf}
+    <div class="bc-head"><div class="bc-photo bc-pop">${av?`<img src="${escHtml(av)}" alt="">`:'<span class="bc-one-big">1</span>'}${av?'<span class="bc-badge">1</span>':''}</div>
+      <div class="bc-title bc-r1">Alles Liebe, ${name}!</div>
+      <p class="bc-sub bc-r1">Ein Jahr voller erster Male. Schön, dass Alles Baby dabei sein durfte.</p></div>
+    ${(()=>{const st=[n?stat(n,'Lebensmittel probiert'):'',teeth?stat(teeth,teeth===1?'Zahn':'Zähne'):'',ms?stat(ms,ms===1?'Meilenstein':'Meilensteine'):''].join('');return st?`<div class="bc-stats bc-r2">${st}</div>`:'<div style="height:18px"></div>'})()}
+    <div class="bc-card bc-r3"><div class="bc-card-t">Eure ersten Male</div>${bdayChronicle().map(e=>`<div class="bc-row"><span class="bc-when">${escHtml(e.when)}</span><div><div class="bc-t">${escHtml(e.t)}</div>${e.d?`<div class="bc-d">${escHtml(e.d)}</div>`:''}</div></div>`).join('')}</div>
+    <div class="bc-btns bc-r3"><button type="button" class="btn-ghost" onclick="closeBirthdayCelebration()">Weiter</button><button type="button" class="btn" onclick="closeBirthdayCelebration();openMomentSheet('birthday1')">Als Bild teilen</button></div>
+  </div>`;
+  document.body.appendChild(root);
+}
+function closeBirthdayCelebration(){tapFeedback();document.getElementById('bday-overlay')?.remove()}
+// ── Vorsorge ──
+const VORSORGE=[
+  {id:'u1',name:'U1',win:'direkt nach der Geburt',f:{d:0},t:{d:0},desc:'Findet gleich nach der Geburt statt, im Kreißsaal oder bei einer Hausgeburt durch die Hebamme: Atmung, Herzschlag, Muskelspannung und Hautfarbe, dazu Gewicht und Größe.'},
+  {id:'u2',name:'U2',win:'3. bis 10. Lebenstag',f:{d:2},t:{d:9},desc:'Die Praxis untersucht Organe, Haut und Reflexe. Oft wird hier das Neugeborenen-Screening ergänzt.'},
+  {id:'u3',name:'U3',win:'4. bis 5. Lebenswoche',f:{d:21},t:{d:34},desc:'Größe, Gewicht und Reflexe, dazu meist der Ultraschall der Hüfte.'},
+  {id:'u4',name:'U4',win:'3. bis 4. Lebensmonat',f:{m:2},t:{m:4},desc:'Bewegung, Sehen und Hören, Gewicht und Wachstum.'},
+  {id:'u5',name:'U5',win:'6. bis 7. Lebensmonat',f:{m:5},t:{m:7},desc:'Wie sich dein Baby bewegt, greift und auf Geräusche reagiert, dazu Größe, Gewicht und Kopfumfang. Oft ist Zeit für Fragen zur Beikost und zum Schlaf.'},
+  {id:'u6',name:'U6',win:'10. bis 12. Lebensmonat',f:{m:9},t:{m:12},desc:'Bewegung, Sprache und Spiel, Sehen und Hören, Wachstum.'},
+  {id:'u7',name:'U7',win:'21. bis 24. Lebensmonat',f:{m:20},t:{m:24},desc:'Laufen, erste Worte, Verhalten und Wachstum.'},
+  {id:'fu1a',name:'Zahnarzt 1 (FU1a)',win:'6. bis 9. Lebensmonat',f:{m:5},t:{m:9},dent:true,desc:'Die Zahnarztpraxis schaut sich Zähne und Zahnfleisch an und berät zur Zahnpflege und zu Fluorid.'},
+  {id:'fu1b',name:'Zahnarzt 2 (FU1b)',win:'10. bis 20. Lebensmonat',f:{m:9},t:{m:20},dent:true,desc:'Kontrolle der Zähne, Beratung zu Zahnpflege, Ernährung und Fluorid.'},
+  {id:'fu1c',name:'Zahnarzt 3 (FU1c)',win:'21. bis 33. Lebensmonat',f:{m:20},t:{m:33},dent:true,desc:'Kontrolle der Zähne, Beratung zu Zahnpflege, Ernährung und Fluorid.'},
+];
+function vsDate(o){const d=new Date(BIRTH);if(o.m)d.setMonth(d.getMonth()+o.m);if(o.d)d.setDate(d.getDate()+o.d);d.setHours(0,0,0,0);return d}
+function vsState(v){
+  const s=(S.vorsorge||{})[v.id]||{},from=vsDate(v.f),to=vsDate(v.t),t=startOfToday();
+  if(v.id==='u1')return{k:'done',done:isoDay(BIRTH),from,to,s};
+  if(s.done)return{k:'done',done:s.done,from,to,s};
+  if(t>=from&&t<=to)return{k:'now',from,to,s};
+  if(t>to)return{k:'past',from,to,s};
+  return{k:'later',from,to,s};
+}
+const vsRange=(a,b)=>a.getTime()===b.getTime()?longDate(a):`${longDate(a)} bis ${longDate(b)}`;
+function renderVorsorge(){
+  const name=getBabyName();
+  const row=v=>{const st=vsState(v);
+    const dot=st.k==='done'?`<span class="vs-dot done">${icon('check','icon-xs')}</span>`:`<span class="vs-dot ${st.k==='now'?'now':''}"></span>`;
+    const sub=st.k==='done'?`erledigt am ${longDate(st.done)}`:st.k==='now'?`jetzt: ${vsRange(st.from,st.to)}`:st.k==='past'?'Zeitraum vorbei, noch eintragen?':vsRange(st.from,st.to);
+    const term=st.s.termin&&st.k!=='done'?`<div class="vs-term">${icon('calendar','icon-xs')} Termin am ${longDate(st.s.termin)} um ${st.s.termin.slice(11,16)} Uhr</div>`:'';
+    return`<button type="button" class="vs-row ${st.k}" onclick="openVorsorge('${v.id}')">${dot}<span class="vs-body"><span class="vs-top"><span class="vs-name">${v.name}</span><span class="vs-win">${v.win}</span></span><span class="vs-sub">${sub}</span>${term}${v.id==='u1'?`<span class="vs-desc">${v.desc}</span>`:''}</span></button>`};
+  const pre=(+new Date(DUE)-+new Date(BIRTH))>=21*864e5;
+  return bb()+`<div class="card"><h2 class="readiness-title">Vorsorge</h2>
+    <p class="info-p" style="margin-top:0">Die U-Untersuchungen für ${name}, mit dem passenden Zeitraum. Die Termine vereinbarst du mit eurer Kinderarztpraxis.</p>
+    ${pre?`<div class="tip-compact" style="margin:0 0 var(--space-1)"><span class="sr-only">Hinweis: </span>Die Zeiträume richten sich nach dem Geburtsdatum. Bei einer Frühgeburt bespricht die Praxis mit euch, wann welche Untersuchung passt.</div>`:''}
+    ${VORSORGE.filter(v=>!v.dent).map(row).join('')}
+    <div class="vs-sec">Zahnärztliche Vorsorge</div>${VORSORGE.filter(v=>v.dent).map(row).join('')}
+    <div class="vs-sec">Augen</div><p class="vs-note">Eine Untersuchung beim Augenarzt gehört nicht zur U-Reihe, die Praxis prüft das Sehen bei den U-Terminen mit. Fachleute empfehlen sie meist mit etwa 2,5 bis 3,5 Jahren, früher bei Auffälligkeiten wie Schielen oder nach einer Frühgeburt. Sprich das am besten bei der nächsten U an.</p>
+  </div>
+  <div class="tip-compact"><span class="sr-only">Hinweis: </span>Alle Angaben bleiben auf deinem Handy. Die App speichert keine Befunde, nur deine Häkchen, Termine und Fragen.</div>
+  <div class="card mem-notify"><div style="flex:1"><div class="hp-t">Hinweise auf Home</div><div class="hp-d">Zeigt an, wenn eine Untersuchung ansteht, und erinnert am Tag vor dem Termin.</div></div>
+    <button type="button" class="stats-switch${homeCardVisible('vorsorge')?' on':''}" role="switch" aria-checked="${homeCardVisible('vorsorge')}" aria-label="Hinweise auf Home" onclick="toggleHomeCard('vorsorge')"><span class="stats-switch-knob"></span></button></div>`;
+}
+let _vsId=null;
+function vsSave(patch){if(!S.vorsorge)S.vorsorge={};S.vorsorge[_vsId]={...(S.vorsorge[_vsId]||{}),...patch};dbSave()}
+function vsSheetBody(){
+  const v=VORSORGE.find(x=>x.id===_vsId),st=vsState(v),s=st.s,q=s.fragen||[];
+  return`<p class="vs-sheet-win">${v.win} · ${vsRange(st.from,st.to)}</p>
+    <p class="info-p">${v.desc}${v.dent?'':' Zu anstehenden Impfungen berät euch die Praxis bei den U-Terminen.'}</p>
+    ${v.id==='u1'?'':`<div class="ob-field"><label for="vs-term">Termin</label><input type="datetime-local" id="vs-term" value="${escHtml(s.termin||'')}" onchange="vsSetTermin(this.value)"/></div>
+    <div class="hp-t" style="margin-top:var(--space-1)">Meine Fragen an die Praxis</div>
+    <div id="vs-q">${q.map((t,i)=>`<div class="vs-q"><span class="safe-dot"></span><span style="flex:1">${escHtml(t)}</span><button type="button" class="icon-btn" onclick="vsDelQ(${i})" aria-label="Frage löschen">${icon('x','icon-sm')}</button></div>`).join('')}</div>
+    <div class="vs-add"><input type="text" id="vs-new" maxlength="160" placeholder="Frage hinzufügen" onkeydown="if(event.key==='Enter')vsAddQ()"/><button type="button" class="btn-ghost" onclick="vsAddQ()">${icon('plus','icon-sm')}</button></div>`}
+    <div class="modal-btns"><button type="button" class="btn-ghost" onclick="closeModal()">Schließen</button>${v.id==='u1'?'':st.k==='done'?`<button type="button" class="btn-ghost" onclick="vsUndone()">Nicht erledigt</button>`:`<button type="button" class="btn" onclick="vsDone()">${v.name.replace(/ \(.*\)$/,'')} erledigt</button>`}</div>`;
+}
+function openVorsorge(id){tapFeedback();_vsId=id;const v=VORSORGE.find(x=>x.id===id);openAppModal(v.name,vsSheetBody());document.getElementById('modal').dataset.sheet='vorsorge'}
+function vsRefresh(){const b=document.getElementById('modal-body');if(b)b.innerHTML=vsSheetBody();if(curTab===4&&subPage==='vorsorge')render({preserveScroll:true})}
+function vsSetTermin(v){vsSave({termin:/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(v)?v:undefined})} // still speichern: kein Neuzeichnen, sonst schließt iOS die Auswahl
+function vsAddQ(){const i=document.getElementById('vs-new'),t=(i?.value||'').trim();if(!t)return;const s=(S.vorsorge||{})[_vsId]||{};vsSave({fragen:[...(s.fragen||[]),t].slice(0,20)});vsRefresh();setTimeout(()=>document.getElementById('vs-new')?.focus(),30)}
+function vsDelQ(i){tapFeedback();const s=(S.vorsorge||{})[_vsId]||{};vsSave({fragen:(s.fragen||[]).filter((_,j)=>j!==i)});vsRefresh()}
+function vsDone(){tapFeedback();const s=(S.vorsorge||{})[_vsId]||{};const t=s.termin&&new Date(s.termin)<=new Date()?s.termin.slice(0,10):isoDay(new Date());vsSave({done:t});closeModal();render({preserveScroll:true})}
+function vsUndone(){tapFeedback();vsSave({done:undefined});vsRefresh()}
+function renderVorsorgeHint(){
+  if(!homeCardVisible('vorsorge'))return'';
+  const now=new Date(),tm=new Date(now);tm.setDate(tm.getDate()+1);
+  for(const v of VORSORGE){const st=vsState(v);
+    if(st.s.termin&&st.k!=='done'&&st.s.termin.slice(0,10)===isoDay(tm))
+      return`<button type="button" class="bk-teaser" onclick="_vsOpenFromHome('${v.id}')"><span class="bk-teaser-icon vs-ico">${icon('stethoscope','icon-sm')}</span><span class="bk-teaser-body"><span class="bk-teaser-t">Morgen um ${st.s.termin.slice(11,16)} Uhr: ${v.name}</span><span class="bk-teaser-d">${(st.s.fragen||[]).length?'Deine Fragen ansehen':'Termin und Fragen ansehen'}</span></span><span class="bk-teaser-chev">${icon('chevron-right','icon-sm')}</span></button>`;}
+  const cur=VORSORGE.find(v=>{const st=vsState(v);return st.k==='now'&&!st.s.termin});
+  if(!cur)return'';const st=vsState(cur);
+  return`<button type="button" class="bk-teaser" onclick="_vsOpenFromHome('')"><span class="bk-teaser-icon vs-ico">${icon('stethoscope','icon-sm')}</span><span class="bk-teaser-body"><span class="bk-teaser-t">Die ${cur.name} steht an</span><span class="bk-teaser-d">Zwischen ${st.from.toLocaleDateString('de-DE',{day:'numeric',month:'long'})} und ${st.to.toLocaleDateString('de-DE',{day:'numeric',month:'long'})}. Schon einen Termin?</span></span><span class="bk-teaser-chev">${icon('chevron-right','icon-sm')}</span></button>`;
+}
+function openFamFromHome(){S.beikostHubTab='foods';goTab(2);setTimeout(()=>scrollCntTo(document.querySelector('.fam-card,.fam-rules-top'),false),60)}
+function openKitaFromHome(){goTab(4);subPage='kita';render()}
+function _vsOpenFromHome(id){goTab(4);subPage='vorsorge';render();if(id)setTimeout(()=>openVorsorge(id),50)}
+// ── Kita ──
+const KITA_CHECK=[['Masernschutz-Nachweis','Für Kinder ab dem ersten Geburtstag Pflicht, vor dem ersten Kitatag'],['Ärztliche Bescheinigung, falls die Kita sie verlangt',''],['Wechselkleidung und Matschhose',''],['Windeln, Feuchttücher, Creme',''],['Hausschuhe oder Stoppersocken',''],['Alles, was beim Wohlfühlen hilft: Kuscheltier, Lieblingsspielzeug, Schnuller oder Tuch von zu Hause',''],['Familienfoto oder ein Ich-Buch','Ein kleines Buch mit Fotos von Familie, Zuhause und Lieblingsdingen hilft beim Ankommen'],['Namensaufkleber für Kleidung und Sachen','In der Kita sehen viele Matschhosen und Flaschen gleich aus'],['Zeit im Job für vier bis sechs Wochen freihalten','']];
+function kitaDays(){if(!S.kitaStart)return null;return Math.round((new Date(S.kitaStart+'T00:00')-startOfToday())/864e5)}
+function setKitaStart(v){S.kitaStart=/^\d{4}-\d{2}-\d{2}$/.test(v)?v:null;dbSave();render({preserveScroll:true})}
+function toggleKitaCheck(i){tapFeedback();S.kitaCheck={...(S.kitaCheck||{}),[i]:!S.kitaCheck?.[i]};dbSave();render({preserveScroll:true})}
+let _kitaEdit=false;
+function kitaEdit(){tapFeedback();_kitaEdit=true;render({preserveScroll:true})}
+function kitaSave(){const v=document.getElementById('kita-date')?.value||'';if(!/^\d{4}-\d{2}-\d{2}$/.test(v))return;tapFeedback();_kitaEdit=false;setKitaStart(v)}
+function kitaRemove(){tapFeedback();_kitaEdit=false;setKitaStart('')}
+function renderKita(){
+  const d=kitaDays(),name=getBabyName();
+  const field=`<div class="kita-edit"><label for="kita-date">Kitastart geplant</label><div class="ms-date-row"><input type="date" id="kita-date" value="${S.kitaStart||''}"/><button type="button" class="btn" onclick="kitaSave()">${S.kitaStart?'Speichern':'Eintragen'}</button></div>${S.kitaStart?`<button type="button" class="link-btn kita-rm" onclick="kitaRemove()">Datum entfernen</button>`:''}</div>`;
+  const head=d==null?`<div class="kita-k">Kitaeingewöhnung</div><div class="kita-t">Wann startet ${name} in der Kita?</div>${field}`
+    :`<div class="kita-k">Kitastart am ${longDate(S.kitaStart)}${_kitaEdit?'':` · <button type="button" class="kita-chg" onclick="kitaEdit()">ändern</button>`}</div><div class="kita-t">${d>1?`Noch ${d} Tage`:d===1?'Morgen geht es los':d===0?'Heute geht es los':`Seit ${fmtCount(-d,'Tag','Tagen')} in der Kita`}</div>${_kitaEdit?field:''}`;
+  const done=KITA_CHECK.every((_,i)=>S.kitaCheck?.[i]);
+  return bb()+`<div class="kita-head">${head}
+      <p class="kita-p">Plant vier bis sechs Wochen für die Eingewöhnung ein. Jedes Kind braucht dafür unterschiedlich lange, und das ist in Ordnung. Wie die Eingewöhnung genau abläuft, besprecht ihr am besten vorher mit eurer Kita.</p></div>
+    <div class="card"><h2 class="readiness-title">Checkliste</h2>
+      ${done?`<div class="kita-done">${icon('check','icon-sm')} Alles vorbereitet. Ihr seid bereit für die Eingewöhnung.</div>`:''}
+      ${KITA_CHECK.map(([t,s],i)=>{const on=!!S.kitaCheck?.[i];return`<button type="button" class="readiness-item${on?' on':''}" aria-pressed="${on}" onclick="toggleKitaCheck(${i})"><span class="readiness-box">${on?icon('check','icon-sm'):''}</span><span><span class="readiness-t">${t}</span>${s?`<span class="readiness-d">${s}</span>`:''}</span></button>`}).join('')}</div>
+    ${renderTipCard('Abschied','Kurz, klar und immer gleich, nie heimlich gehen. Ein kleines Ritual hilft, etwa ein Winken am Fenster.')}`;
+}
+function renderKitaHint(){
+  const d=kitaDays();if(d==null||d<0||d>42)return'';
+  const txt=d===0?'Heute ist der erste Kitatag':d===1?'Morgen ist der erste Kitatag':d<14?`Kitastart in ${d} Tagen`:`Kitastart in ${Math.round(d/7)} Wochen`;
+  return`<button type="button" class="bk-teaser" onclick="openKitaFromHome()"><span class="bk-teaser-icon vs-ico">${icon('school','icon-sm')}</span><span class="bk-teaser-body"><span class="bk-teaser-t">${txt}</span><span class="bk-teaser-d">Checkliste und Tipps für eine sanfte Eingewöhnung.</span></span><span class="bk-teaser-chev">${icon('chevron-right','icon-sm')}</span></button>`;
+}
+// ── Lauflernschuhe ──
+function renderShoeCard(){
+  if(!isWalking())return'';
+  const name=getBabyName(),cm=S.footCm,size=cm?Math.round((cm+1.2)*1.5):null;
+  return`<div class="card shoe-card"><div class="shoe-head"><span class="shoe-ico">${icon('footprints')}</span><div style="flex:1"><div class="fam-k">Erste Schritte</div><h2 class="readiness-title" style="margin:0">${name} läuft los!</h2></div></div>
+    <div class="safe-li"><span class="safe-dot"></span><div><div class="safe-t">Drinnen am besten barfuß</div><div class="safe-d">So lernt ${name} das Laufen am leichtesten. Auf glatten oder kalten Böden helfen Stoppersocken.</div></div></div>
+    <div class="safe-li"><span class="safe-dot"></span><div><div class="safe-t">Draußen Lauflernschuhe</div><div class="safe-d">Flache, biegsame Sohle und vorne genug Platz für die Zehen. Alle zwei bis drei Monate neu messen.</div></div></div>
+    ${size?`<div class="shoe-last">Zuletzt gemessen: ${fmtDec(cm,1)} cm, etwa Größe ${size}</div>`:''}
+    <button type="button" class="btn" style="width:100%;margin-top:var(--space-2)" onclick="openFootMeasure()">${icon('footprints','icon-sm')} Füße messen</button></div>`;
+}
+function footResult(cm){const v=parseFloat(String(cm).replace(',','.'));if(!(v>=8&&v<=20))return'';const inner=v+1.2;return`<b>Größe ${Math.round(inner*1.5)}</b><br><span>Innenlänge etwa ${fmtDec(inner,1)} cm</span>`}
+function openFootMeasure(){
+  tapFeedback();
+  const step=(n,t,d)=>`<div class="fm-step"><span class="fm-n">${n}</span><div><div class="safe-t">${t}</div><div class="safe-d">${d}</div></div></div>`;
+  const last=S.footCm?String(S.footCm).replace('.',','):'';
+  openAppModal('Füße messen',`<p class="info-p" style="margin-top:0">Am besten am Nachmittag, dann sind die Füße am größten.</p>
+    ${step(1,'Hinstellen lassen','Barfuß auf ein Blatt Papier, die Ferse an der Wand. Im Stehen sind die Füße länger als im Sitzen.')}
+    ${step(2,'Längsten Zeh markieren','Das ist nicht immer der große Zeh. Beide Füße messen und den größeren Wert nehmen.')}
+    ${step(3,'Länge eintragen','Die App rechnet etwa 12 Millimeter Platz zum Wachsen dazu.')}
+    <div class="fm-calc"><div class="ob-field" style="margin:0;flex:1"><label for="fm-cm">Fußlänge in cm</label><input type="text" inputmode="decimal" id="fm-cm" value="${escHtml(last)}" placeholder="zum Beispiel 12,4" oninput="footInput(this.value)"/></div><div class="fm-res" id="fm-res">${footResult(last)}</div></div>
+    <p class="rf-note">Größen fallen je nach Marke unterschiedlich aus, im Zweifel im Laden nachmessen lassen. Alle zwei bis drei Monate neu messen.</p>
+    <div class="tip-compact" style="margin:var(--space-2) 0"><span class="sr-only">Tipp: </span><b>Gute Lauflernschuhe:</b> flache, biegsame Sohle, vorne genug Platz für die Zehen. Drinnen lernt es sich barfuß oder mit Stoppersocken am besten.</div>
+    <div class="modal-btns"><button type="button" class="btn" onclick="closeModal()">Fertig</button></div>`);
+}
+function footInput(v){const el=document.getElementById('fm-res');if(el)el.innerHTML=footResult(v);const n=parseFloat(String(v).replace(',','.'));if(n>=8&&n<=20){S.footCm=n;dbSave()}}
+
+window.__ab={getRecipes,recipeMatchesSearch,stepsKey,triedIds,getTriedFoodCount}; // für automatische Tests
 // ════════════════ DATENSICHERUNG ═══════════════════════
 // Alle Daten liegen nur auf dem Gerät. Sicherung = eine JSON-Datei mit Profil, Zustand, Foto und Ort.
 // Format v2 (ab 1.7). Ältere Exporte (nur der Zustand S) werden beim Import ebenfalls erkannt.

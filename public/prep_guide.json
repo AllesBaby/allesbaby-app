@@ -1,46 +1,5 @@
 {
   "prepGuide": {
-    "mohre": {
-      "ab": 5,
-      "brei": {
-        "v": "Schälen und Enden abschneiden. In dünne Scheiben schneiden.",
-        "g": "In wenig Wasser oder Wasserdampf 10 bis 12 Minuten weich dämpfen.",
-        "t": "Klassisches Einstiegsgemüse. Schmeckt leicht süßlich und wird meist sehr gut vertragen.",
-        "a": "Kühlschrank höchstens 24 Stunden. Portionsweise einfrieren möglich."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "fein püriert"
-        },
-        {
-          "a": "8–10",
-          "t": "fein zerdrückt"
-        },
-        {
-          "a": "10+",
-          "t": "weiche Stückchen"
-        }
-      ],
-      "blw": {
-        "f": "In fingerdicke, lange Sticks schneiden (etwa 5 bis 7 cm).",
-        "g": "Sehr weich gedämpft (muss sich mit zwei Fingern zerdrücken lassen)."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Ein fingerdicker Stick"
-        },
-        {
-          "a": "8–10",
-          "t": "Kleinerer Stick"
-        },
-        {
-          "a": "10+",
-          "t": "Weiche Würfelchen"
-        }
-      ]
-    },
     "pastinake": {
       "ab": 5,
       "brei": {
@@ -79,88 +38,6 @@
         {
           "a": "10+",
           "t": "Weiche Würfelchen"
-        }
-      ]
-    },
-    "kurbis": {
-      "ab": 5,
-      "brei": {
-        "v": "Waschen, schälen (Hokkaido mit Schale), Kerne und Fasern komplett entfernen, würfeln.",
-        "g": "Im Dampfeinsatz oder mit etwas Wasser 10 Minuten garen.",
-        "t": "Hokkaido oder Ölkürbis nutzen. Bringt eine sämige Konsistenz in den Brei.",
-        "a": "Kühlschrank höchstens 24 Stunden. Lässt sich super einfrieren."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "fein püriert"
-        },
-        {
-          "a": "8–10",
-          "t": "fein zerdrückt"
-        },
-        {
-          "a": "10+",
-          "t": "weiche Stückchen"
-        }
-      ],
-      "blw": {
-        "f": "In große, dicke Spalten schneiden.",
-        "g": "Weich gedämpft oder im Ofen gebacken."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Eine große Spalte"
-        },
-        {
-          "a": "8–10",
-          "t": "Kleinere Spalte"
-        },
-        {
-          "a": "10+",
-          "t": "Weiche Kürbisbissen"
-        }
-      ]
-    },
-    "susskartoffel": {
-      "ab": 5,
-      "brei": {
-        "v": "Gründlich schälen und in gleich große Würfel schneiden.",
-        "g": "In kochendem Wasser oder Dampf 12 Minuten weich garen.",
-        "t": "Sehr nährstoffreich und beliebt wegen der intensiven Süße.",
-        "a": "Kühlschrank höchstens 24 Stunden. Einfrieren klappt wunderbar."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "fein püriert"
-        },
-        {
-          "a": "8–10",
-          "t": "fein zerdrückt"
-        },
-        {
-          "a": "10+",
-          "t": "weiche Stückchen"
-        }
-      ],
-      "blw": {
-        "f": "In lange, dicke Pommes-Form schneiden.",
-        "g": "Weich gedämpft oder fettarm im Ofen gebacken."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Ein dicker Stick"
-        },
-        {
-          "a": "8–10",
-          "t": "Kleinerer Stick"
-        },
-        {
-          "a": "10+",
-          "t": "Weiche Stücke"
         }
       ]
     },
@@ -671,52 +548,6 @@
         }
       ]
     },
-    "cashew-mus": {
-      "ab": 6,
-      "brei": {
-        "v": "Niemals ganze oder gehackte Nüsse! Nur 100% reines Mus verwenden.",
-        "g": "Eine kleine Messerspitze direkt unter den warmen Brei rühren.",
-        "t": "Extrem mild und schmeckt leicht süßlich.",
-        "a": "Glas dunkel und trocken bei Zimmertemperatur lagern."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "Eine Messerspitze flüssig verrührt"
-        },
-        {
-          "a": "8–10",
-          "t": "Ein halber Teelöffel verrührt"
-        },
-        {
-          "a": "10+",
-          "t": "Dünn als Brotaufstrich"
-        }
-      ],
-      "blw": {
-        "f": "Dünn auf weiche Bananensticks streichen oder einbacken.",
-        "g": "Roh als dünne Zutat oder durchgebacken."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Als Zutat in Waffelsticks eingebacken"
-        },
-        {
-          "a": "8–10",
-          "t": "Hauchdünn auf Getreidestange gestrichen"
-        },
-        {
-          "a": "10+",
-          "t": "Dünner Aufstrich auf rindenlosem Brot"
-        }
-      ],
-      "safety": {
-        "k": "Erstickung (ganz) / Allergen",
-        "typ": "Allergen",
-        "h": "Ganze oder gehackte Cashewnüsse sind wegen akuter Erstickungsgefahr streng verboten. Mus nicht pur füttern."
-      }
-    },
     "haselnuss": {
       "ab": 6,
       "brei": {
@@ -760,7 +591,7 @@
       "safety": {
         "k": "Erstickung (ganz) / Allergen",
         "typ": "Allergen",
-        "h": "Ganze oder gehackte Haselnüsse sind absolut verboten. Mus niemals pur löffeln lassen."
+        "h": "Ganze oder gehackte Haselnüsse sind bis 4 Jahre absolut verboten. Mus niemals pur löffeln lassen."
       }
     },
     "zucker": {
@@ -809,99 +640,7 @@
         "h": "Industriezucker schadet den Zähnen und überfordert die Geschmacksnerven. Unter 1 Jahr verboten."
       }
     },
-    "sesam-tahin": {
-      "ab": 6,
-      "brei": {
-        "v": "Ausschließlich 100% reines weißes Sesammus verwenden.",
-        "g": "Eine kleine Messerspitze direkt unter den warmen Brei rühren.",
-        "t": "Hervorragende pflanzliche Calcium- und Eisenquelle.",
-        "a": "Tahin-Glas dunkel und trocken bei Zimmertemperatur lagern."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "Eine Messerspitze flüssig verrührt"
-        },
-        {
-          "a": "8–10",
-          "t": "Ein halber Teelöffel verrührt"
-        },
-        {
-          "a": "10+",
-          "t": "Dünn auf Brot gestrichen"
-        }
-      ],
-      "blw": {
-        "f": "Unter gedünstete Karottensticks rühren oder im Hummus verarbeiten.",
-        "g": "Roh als dünne Zutat oder eingebacken."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Dünner Film auf weichem Gemüse-Stick"
-        },
-        {
-          "a": "8–10",
-          "t": "Als Zutat in kleinen Kichererbsen-Talern"
-        },
-        {
-          "a": "10+",
-          "t": "Dünner Aufstrich auf rindenlosem Brot"
-        }
-      ],
-      "safety": {
-        "k": "Erstickung / Allergen",
-        "typ": "Allergen",
-        "h": "Ganze Sesamsamen sind ein Erstickungsrisiko. Mus niemals pur vom Löffel füttern."
-      }
-    },
     "kuhmilch": {
-      "ab": 6,
-      "brei": {
-        "v": "Pasteurisierte Vollmilch (3,5 % oder 3,8 % Fett) verwenden.",
-        "g": "Maximal 200 ml einmal täglich im Abendbrei aufkochen.",
-        "t": "Enthält viel Eiweiß. Daher im ersten Jahr streng begrenzen.",
-        "a": "Milchpackung im Kühlschrank lagern (2 bis 3 Tage)."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "Im feinen Abendbrei aufgekocht"
-        },
-        {
-          "a": "8–10",
-          "t": "Im dicken Getreidebrei aufgekocht"
-        },
-        {
-          "a": "10+",
-          "t": "Im stückigen Porridge aufgekocht"
-        }
-      ],
-      "blw": {
-        "f": "Als Zutat in Pfannkuchen oder Waffeln einbacken.",
-        "g": "Vollständig durchgebacken."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "In weiche Waffelsticks eingebacken"
-        },
-        {
-          "a": "8–10",
-          "t": "In kleinen Stücken von Milch-Muffins"
-        },
-        {
-          "a": "10+",
-          "t": "In kleinen Pfannkuchen-Stückchen"
-        }
-      ],
-      "safety": {
-        "k": "Höchstens 200 ml, nur im Brei",
-        "typ": "Alter",
-        "h": "Darf im ersten Jahr niemals als Getränk gegeben werden. Reine Roh- oder Vorzugsmilch ist streng verboten."
-      }
-    },
-    "milch": {
       "ab": 6,
       "brei": {
         "v": "Pasteurisierte Vollmilch (3,5 % oder 3,8 % Fett) verwenden.",
@@ -1195,7 +934,7 @@
       "safety": {
         "k": "Erstickung (ganze Nüsse) / Allergen",
         "typ": "Allergen",
-        "h": "Ganze oder gehackte Mandeln sind wegen lebensgefährlicher Erstickungsgefahr absolut verboten. Mus nie pur füttern."
+        "h": "Ganze oder gehackte Mandeln sind bis 4 Jahre wegen lebensgefährlicher Erstickungsgefahr absolut verboten. Mus nie pur füttern."
       }
     },
     "erdnussmus": {
@@ -1241,7 +980,7 @@
       "safety": {
         "k": "Erstickung (ganze Nüsse) / Allergen",
         "typ": "Allergen",
-        "h": "Ganze oder gehackte Erdnüsse sind wegen akuter Erstickungsgefahr streng verboten. Mus wegen Verklebungsgefahr nie pur geben."
+        "h": "Ganze oder gehackte Erdnüsse sind bis 4 Jahre wegen akuter Erstickungsgefahr streng verboten. Mus wegen Verklebungsgefahr nie pur geben."
       }
     },
     "olivenoel": {
@@ -1353,93 +1092,6 @@
         }
       ]
     },
-    "quark": {
-      "ab": 12,
-      "brei": {
-        "v": "Speisequark mit 20 % Fett wählen. Magerquark ist für kleine Kinder zu fettarm.",
-        "g": "Keine Garmethode. Wird kalt verwendet.",
-        "t": "Quark liefert extrem viel Eiweiß, was die unreifen Baby-Nieren stark belasten kann. Erst ab dem 1. Geburtstag geben.",
-        "a": "Nach dem Öffnen gut verschlossen höchstens 2 bis 3 Tage im Kühlschrank."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "Erst ab 12 Monaten"
-        },
-        {
-          "a": "8–10",
-          "t": "Erst ab 12 Monaten"
-        },
-        {
-          "a": "10+",
-          "t": "Als Klecks zum Essen oder Aufstrich"
-        }
-      ],
-      "blw": {
-        "f": "Ab dem ersten Jahr als proteinreicher Dip oder Brotaufstrich geeignet.",
-        "g": "Roh verwendet."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Erst ab 12 Monaten"
-        },
-        {
-          "a": "8–10",
-          "t": "Erst ab 12 Monaten"
-        },
-        {
-          "a": "10+",
-          "t": "Dünn auf Brot gestrichen (ab 1 Jahr)"
-        }
-      ],
-      "safety": {
-        "k": "Zu hoher Proteingehalt",
-        "typ": "Stoff",
-        "h": "Wegen des extrem hohen Proteingehalts im gesamten ersten Lebensjahr strengstens vermeiden. Belastet die Nieren!"
-      }
-    },
-    "nudeln": {
-      "ab": 8,
-      "brei": {
-        "v": "Große Nudelsorten (zum Beispiel Fusilli oder Penne) auswählen, die sich gut greifen lassen.",
-        "g": "In ungesalzenem Wasser etwa 2 bis 3 Minuten länger als die Packungsanleitung kochen (sehr weich).",
-        "t": "Vollkorn liefert deutlich mehr Ballaststoffe und Eisen als helle Nudeln, hält länger satt.",
-        "a": "Im Kühlschrank in einer Frischhaltedose höchstens 24 Stunden haltbar."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "Erst ab 8 Monaten"
-        },
-        {
-          "a": "8–10",
-          "t": "Sehr weich gekocht und mit der Gabel zerdrückt"
-        },
-        {
-          "a": "10+",
-          "t": "Kleine, weich gekochte Nudelstückchen"
-        }
-      ],
-      "blw": {
-        "f": "Große, griffige Nudeln (wie Spirelli oder Penne) im Ganzen anbieten.",
-        "g": "Übergar / Sehr weich gekocht."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Erst ab 8 Monaten"
-        },
-        {
-          "a": "8–10",
-          "t": "Kleinere weiche Nudel"
-        },
-        {
-          "a": "10+",
-          "t": "Nudelstückchen im Pinzettengriff"
-        }
-      ]
-    },
     "honig": {
       "ab": 12,
       "brei": {
@@ -1484,98 +1136,6 @@
         "k": "Lebensgefahr! Säuglingsbotulismus",
         "typ": "Keime",
         "h": "Lebensgefahr durch Säuglingsbotulismus! Honig kann Sporen des Bakteriums Clostridium botulinum enthalten. Führt zu Lähmungen und Atemstillstand im ersten Jahr."
-      }
-    },
-    "joghurt": {
-      "ab": 7,
-      "brei": {
-        "v": "Naturjoghurt mit 3,5% oder 10% Fett wählen. Keine fettreduzierten Produkte.",
-        "g": "Keine Garmethode nötig. Wird kalt verwendet.",
-        "t": "Darf im Gegensatz zu Quark ab etwa 7 Monaten in kleinen Mengen (zum Beispiel 1 bis 2 EL im Getreide-Obst-Brei) gegeben werden.",
-        "a": "Geöffneter Becher gut verschlossen höchstens 3 Tage im Kühlschrank."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "Als kleine Zutat untergemischt"
-        },
-        {
-          "a": "8–10",
-          "t": "Als stückiger Getreide-Joghurt-Brei"
-        },
-        {
-          "a": "10+",
-          "t": "Als kleiner Snack vom Löffel"
-        }
-      ],
-      "blw": {
-        "f": "Als cremiger Dip zum Eintunken für Beikost-Sticks (zum Beispiel Banane oder Waffel).",
-        "g": "Roh verwendet."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Zum Dippen für Waffelsticks"
-        },
-        {
-          "a": "8–10",
-          "t": "Als kleiner Klecks auf dem Teller"
-        },
-        {
-          "a": "10+",
-          "t": "Zum selbstständigen Löffeln"
-        }
-      ],
-      "safety": {
-        "k": "Kleine Mengen als Zutat",
-        "typ": "Stoff",
-        "h": "Niemals als Hauptgetränk oder in großen Mengen füttern. Im ersten Jahr nur als kleine Zutat verwenden."
-      }
-    },
-    "kase": {
-      "ab": 10,
-      "brei": {
-        "v": "Milde Sorten wie junger Gouda, Edamer oder Emmentaler wählen.",
-        "g": "Kann gerieben in BLW-Gerichten geschmolzen oder pur gegeben werden.",
-        "t": "Käse liefert viel Calcium, enthält aber herstellungsbedingt oft sehr viel Salz. Daher streng begrenzen.",
-        "a": "Gut verpackt im Kühlschrank gemäß Mindesthaltbarkeitsdatum."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "Erst ab 10 Monaten"
-        },
-        {
-          "a": "8–10",
-          "t": "Erst ab 10 Monaten"
-        },
-        {
-          "a": "10+",
-          "t": "Winzige, weiche Käsewürfelchen"
-        }
-      ],
-      "blw": {
-        "f": "In fingerdicke, lange Streifen (Käsesticks) schneiden.",
-        "g": "Roh oder leicht geschmolzen."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Erst ab 10 Monaten"
-        },
-        {
-          "a": "8–10",
-          "t": "Erst ab 10 Monaten"
-        },
-        {
-          "a": "10+",
-          "t": "Winzige Käsewürfel im Pinzettengriff"
-        }
-      ],
-      "safety": {
-        "k": "Hoher Salzgehalt",
-        "typ": "Stoff",
-        "h": "Sahnige Schmelzkäse-Produkte oder salzige Sorten (Feta, Parmesan) im ersten Jahr wegen Nierenüberlastung komplett meiden."
       }
     },
     "reis": {
@@ -2423,52 +1983,6 @@
         "h": "Rohes oder halbrohes Fleisch birgt schwere Infektionsrisiken. Rindfleisch immer vollständig durchgaren."
       }
     },
-    "hahnchen": {
-      "ab": 6,
-      "brei": {
-        "v": "Hühnerbrustfilet kalt abwaschen und würfeln.",
-        "g": "In wenig Wasser oder Wasserdampf 12 bis 15 Minuten kochen.",
-        "t": "Besonders mager und mild im Geschmack.",
-        "a": "Kühlschrank höchstens 24 Stunden. Perfekt zum Einfrieren."
-      },
-      "ab_brei": [
-        {
-          "a": "6–8",
-          "t": "fein püriert"
-        },
-        {
-          "a": "8–10",
-          "t": "sehr fein gehackt unter Brei"
-        },
-        {
-          "a": "10+",
-          "t": "winzige weiche Fleischstückchen"
-        }
-      ],
-      "blw": {
-        "f": "Fingerdicke lange Streifen quer zur Faser schneiden.",
-        "g": "Vollständig durchgegart."
-      },
-      "ab_blw": [
-        {
-          "a": "6–8",
-          "t": "Ein dicker fingerlanger Hühnchenstreifen"
-        },
-        {
-          "a": "8–10",
-          "t": "Kleinerer Fleischstreifen zum Kauen"
-        },
-        {
-          "a": "10+",
-          "t": "Winzige weiche Fleischzupfen"
-        }
-      ],
-      "safety": {
-        "k": "Ganz durchgaren",
-        "typ": "Keime",
-        "h": "Geflügelfleisch kann mit Salmonellen belastet sein. Das Fleisch immer vollständig durchgaren."
-      }
-    },
     "lamm": {
       "ab": 6,
       "brei": {
@@ -3080,7 +2594,7 @@
       "safety": {
         "k": "Erstickung (ganz) / Allergen",
         "typ": "Allergen",
-        "h": "Ganze oder gehackte Cashewnüsse sind wegen akuter Erstickungsgefahr streng verboten. Mus nicht pur füttern."
+        "h": "Ganze oder gehackte Cashewnüsse sind bis 4 Jahre wegen akuter Erstickungsgefahr streng verboten. Mus nicht pur füttern."
       }
     },
     "sesam": {
@@ -3217,49 +2731,49 @@
       ]
     },
     "magerquark": {
-      "ab": 12,
+      "ab": 10,
       "brei": {
         "v": "Speisequark mit 20 % Fett wählen. Magerquark ist für kleine Kinder zu fettarm.",
         "g": "Keine Garmethode. Wird kalt verwendet.",
-        "t": "Quark liefert extrem viel Eiweiß, was die unreifen Baby-Nieren stark belasten kann. Erst ab dem 1. Geburtstag geben.",
+        "t": "Quark liefert sehr viel Eiweiß. Ab 10 Monaten in kleinen Mengen (1 bis 2 EL, zum Beispiel im Brei oder Dip), größere Portionen erst ab dem ersten Geburtstag.",
         "a": "Nach dem Öffnen gut verschlossen höchstens 2 bis 3 Tage im Kühlschrank."
       },
       "ab_brei": [
         {
           "a": "6–8",
-          "t": "Erst ab 12 Monaten"
+          "t": "Erst ab 10 Monaten"
         },
         {
           "a": "8–10",
-          "t": "Erst ab 12 Monaten"
+          "t": "Erst ab 10 Monaten"
         },
         {
           "a": "10+",
-          "t": "Als Klecks zum Essen oder Aufstrich"
+          "t": "1 bis 2 EL unter Brei oder Obst gerührt"
         }
       ],
       "blw": {
-        "f": "Ab dem ersten Jahr als proteinreicher Dip oder Brotaufstrich geeignet.",
+        "f": "Ab 10 Monaten in kleinen Mengen als Dip oder dünner Brotaufstrich.",
         "g": "Roh verwendet."
       },
       "ab_blw": [
         {
           "a": "6–8",
-          "t": "Erst ab 12 Monaten"
+          "t": "Erst ab 10 Monaten"
         },
         {
           "a": "8–10",
-          "t": "Erst ab 12 Monaten"
+          "t": "Erst ab 10 Monaten"
         },
         {
           "a": "10+",
-          "t": "Dünn auf Brot gestrichen (ab 1 Jahr)"
+          "t": "Dünn auf Brot gestrichen oder als kleiner Dip"
         }
       ],
       "safety": {
-        "k": "Zu hoher Proteingehalt",
+        "k": "Hoher Eiweißgehalt",
         "typ": "Stoff",
-        "h": "Wegen des extrem hohen Proteingehalts im gesamten ersten Lebensjahr strengstens vermeiden. Belastet die Nieren!"
+        "h": "Quark enthält sehr viel Eiweiß, das die Nieren belasten kann. Vor dem ersten Geburtstag nur in kleinen Mengen, nicht als eigene Mahlzeit."
       }
     },
     "vollkornnudeln": {
@@ -4610,7 +4124,7 @@
       "safety": {
         "k": "Erstickung (ganz) / Allergen",
         "typ": "Allergen",
-        "h": "Ganze, gehackte oder gehobelte Nüsse sind bis etwa 5 Jahre absolut verboten, sie rutschen in die Luftröhre. Mus niemals pur vom Löffel geben."
+        "h": "Ganze, gehackte oder gehobelte Nüsse sind bis 4 Jahre verboten, sie können in die Luftröhre rutschen. Mus niemals pur vom Löffel geben."
       }
     }
   },
@@ -4720,14 +4234,14 @@
       "id": "basilikum",
       "name": "Basilikum",
       "emoji": "🌿",
-      "category": "gemuese",
+      "category": "fette-wuerzen",
       "minAgeMonths": 6
     },
     {
       "id": "beikostoel",
       "name": "Beikostöl",
       "emoji": "🫙",
-      "category": "getreide",
+      "category": "fette-wuerzen",
       "minAgeMonths": 6
     },
     {
@@ -4909,7 +4423,7 @@
       "id": "honig",
       "name": "Honig",
       "emoji": "🍯",
-      "category": "proteine",
+      "category": "fette-wuerzen",
       "minAgeMonths": 12
     },
     {
@@ -4937,7 +4451,7 @@
       "id": "kakao",
       "name": "Kakao",
       "emoji": "🍫",
-      "category": "proteine",
+      "category": "fette-wuerzen",
       "minAgeMonths": 12
     },
     {
@@ -5022,7 +4536,7 @@
       "name": "Quark",
       "emoji": "🥛",
       "category": "proteine",
-      "minAgeMonths": 12
+      "minAgeMonths": 10
     },
     {
       "id": "makrele",
@@ -5070,7 +4584,7 @@
       "id": "olivenoel",
       "name": "Olivenöl",
       "emoji": "🫙",
-      "category": "getreide",
+      "category": "fette-wuerzen",
       "minAgeMonths": 6
     },
     {
@@ -5098,7 +4612,7 @@
       "id": "petersilie",
       "name": "Petersilie",
       "emoji": "🌿",
-      "category": "gemuese",
+      "category": "fette-wuerzen",
       "minAgeMonths": 6
     },
     {
@@ -5161,7 +4675,7 @@
       "id": "rapsoel",
       "name": "Rapsöl",
       "emoji": "🫙",
-      "category": "getreide",
+      "category": "fette-wuerzen",
       "minAgeMonths": 6
     },
     {
@@ -5188,7 +4702,7 @@
     {
       "id": "rote-bete",
       "name": "Rote Bete",
-      "emoji": "🫚",
+      "emoji": "🫜",
       "category": "gemuese",
       "minAgeMonths": 6
     },
@@ -5203,7 +4717,7 @@
       "id": "salz",
       "name": "Salz",
       "emoji": "🧂",
-      "category": "gemuese",
+      "category": "fette-wuerzen",
       "minAgeMonths": 12
     },
     {
@@ -5217,7 +4731,7 @@
       "id": "schnittlauch",
       "name": "Schnittlauch",
       "emoji": "🌿",
-      "category": "gemuese",
+      "category": "fette-wuerzen",
       "minAgeMonths": 6
     },
     {
@@ -5308,7 +4822,7 @@
       "id": "zitronensaft",
       "name": "Zitronensaft",
       "emoji": "🍋",
-      "category": "obst",
+      "category": "fette-wuerzen",
       "minAgeMonths": 6
     },
     {
@@ -5322,7 +4836,7 @@
       "id": "zucker",
       "name": "Zucker",
       "emoji": "🍬",
-      "category": "gemuese",
+      "category": "fette-wuerzen",
       "minAgeMonths": 12
     },
     {
@@ -5336,7 +4850,7 @@
       "id": "leinoel",
       "name": "Leinöl",
       "emoji": "🫙",
-      "category": "getreide",
+      "category": "fette-wuerzen",
       "minAgeMonths": 6
     }
   ]
