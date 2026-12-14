@@ -28,16 +28,6 @@ async def main():
         await pg.fill('#bk-recipe-search, input[type=search]','tofu'); await pg.wait_for_timeout(400)
         await pg.click('#nb0'); await pg.wait_for_timeout(300); await pg.evaluate("openFestCollection()"); await pg.wait_for_timeout(500)
         t=await pg.inner_text('#cnt-inner'); q=await pg.evaluate("JSON.parse(localStorage.getItem('h_s')).beikostRecipeQuery"); ok('S1 Festrezepte nach alter Suche: Ergebnisse statt 0', not re.search(r'(^|\n)0 Rezepte',t) and q=='', (q,re.findall(r'\d+ Rezepte[^\n]*',t)[:3]))
-        # Spielideen
-        await pg.click('#nb3'); await pg.click('.bk-hub-tab:has-text("Spielideen")'); await pg.wait_for_timeout(300)
-        n0=await pg.evaluate("document.querySelectorAll('.idea-card').length"); third=await pg.evaluate("document.querySelectorAll('.idea-card')[2].querySelector('span').innerText")
-        await pg.click('.idea-card >> nth=2 >> .ev-rank button >> nth=0'); await pg.wait_for_timeout(300)
-        first=await pg.evaluate("document.querySelectorAll('.idea-card')[0].querySelector('span').innerText")
-        ok('I1 Merken: nach oben, markiert, Hinweis', first==third and await pg.is_visible('.ev-rank button.on') and await pg.is_visible('.toast-success'), (first,third))
-        await pg.click('.idea-card >> nth=1 >> .ev-rank button >> nth=1'); await pg.wait_for_timeout(300)
-        ok('I2 Ausblenden sofort, mit „wieder zeigen“', await pg.evaluate("document.querySelectorAll('.idea-card').length")==n0-1 and 'ausgeblendete Idee wieder zeigen' in await pg.inner_text('#cnt-inner'))
-        await pg.click('.link-btn:has-text("wieder zeigen")'); await pg.wait_for_timeout(300)
-        ok('I3 Wieder zeigen', await pg.evaluate("document.querySelectorAll('.idea-card').length")==n0)
         # Schuhe: Karte ganz unten im Outfit Guide
         sk=await pg.evaluate("__ab.stepsKey()")
         await pg.evaluate(f"(()=>{{const s=JSON.parse(localStorage.getItem('h_s'));s.ms={{'{sk}':true}};s.msDate={{'{sk}':'2026-11-20'}};localStorage.setItem('h_s',JSON.stringify(s))}})()"); await pg.reload(); await pg.wait_for_timeout(1500)

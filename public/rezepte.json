@@ -3570,7 +3570,7 @@
         "amount": "120 g"
       },
       {
-        "name": "Ei (ersatzweise ½ zerdrückte reife Banane oder 2 EL Apfelmus)",
+        "name": "Ei (ersatzweise ½ zerdrückte reife Banane oder 2 EL Apfelmark)",
         "amount": "1 Stück"
       },
       {
@@ -3588,7 +3588,7 @@
     ],
     "instructions": "1. Schäle die Süßkartoffel, schneide sie in kleine Würfel und dämpfe oder koche sie etwa 12 Minuten, bis sie sich mühelos zerdrücken lässt. 2. Drück die Würfel mit der Gabel zu einem feinen Mus und lass es kurz abkühlen. 3. Rühre Ei (oder die Alternative), Öl und Milch unter das Mus. Gib das Mehl löffelweise dazu, bis ein dicker, aber noch streichfähiger Teig entsteht; bei Bedarf einen weiteren Löffel Mehl ergänzen. 4. Heiz das Waffeleisen vor und pinsel es dünn mit Öl ein. Verteile je 1 bis 2 EL Teig darauf und back die Waffeln bei mittlerer Stufe, bis sie hellgolden und vollständig durchgegart sind, außen fest genug zum Greifen, innen weich. 5. Lass sie etwas abkühlen und schneide sie in Sticks von etwa Fingerlänge.",
     "tips": [
-      "Kein Ei zur Hand oder Ei-Allergie? Eine halbe, mit der Gabel gequetschte Banane oder 2 EL ungesüßtes Apfelmus binden den Teig ebenfalls; die Waffeln werden dann etwas weicher.",
+      "Kein Ei zur Hand oder Ei-Allergie? Eine halbe, mit der Gabel gequetschte Banane oder 2 EL Apfelmark ohne Zuckerzusatz binden den Teig ebenfalls; die Waffeln werden dann etwas weicher.",
       "Ei darf ab Beikoststart auf den Speiseplan, muss aber immer komplett durchgegart sein. Prüfe die Mitte einer Waffel, bevor du sie anbietest.",
       "Sticks in Fingerlänge kann dein Baby mit der ganzen Faust umschließen und am oberen Ende abknabbern, ideal für die ersten Fingerfood-Versuche.",
       "Die Waffeln lassen sich einzeln einfrieren und im Toaster oder Ofen kurz aufwärmen."
@@ -3810,7 +3810,7 @@
   },
   {
     "id": "apfelmark-waffeln",
-    "title": "Apfelmus-Grieß-Waffeln",
+    "title": "Apfelmark-Grieß-Waffeln",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 10 Minuten Quellzeit",
     "ergibt": "4 Waffeln",
@@ -4786,7 +4786,7 @@
         "amount": "140 ml"
       },
       {
-        "name": "ungesüßtes Apfelmus",
+        "name": "Apfelmark ohne Zuckerzusatz",
         "amount": "130 g"
       },
       {
@@ -4810,9 +4810,9 @@
         "amount": "1 TL"
       }
     ],
-    "instructions": "1. Verquirle Ei, Milch und Apfelmus in einer Schüssel. 2. Vermische Mehl, gemahlene Nüsse und Backpulver und rühre die trockenen Zutaten zügig unter die feuchten, bis keine Klümpchen mehr zu sehen sind. 3. Hebe die Johannisbeeren vorsichtig unter. 4. Erhitze eine beschichtete Pfanne bei mittlerer Temperatur, verteile einen Hauch Öl und setze esslöffelgroße Teigkleckse hinein. 5. Wende die Küchlein, sobald die Ränder fest werden, und brate sie von der zweiten Seite ebenfalls goldbraun und vollständig durch.",
+    "instructions": "1. Verquirle Ei, Milch und Apfelmark in einer Schüssel. 2. Vermische Mehl, gemahlene Nüsse und Backpulver und rühre die trockenen Zutaten zügig unter die feuchten, bis keine Klümpchen mehr zu sehen sind. 3. Hebe die Johannisbeeren vorsichtig unter. 4. Erhitze eine beschichtete Pfanne bei mittlerer Temperatur, verteile einen Hauch Öl und setze esslöffelgroße Teigkleckse hinein. 5. Wende die Küchlein, sobald die Ränder fest werden, und brate sie von der zweiten Seite ebenfalls goldbraun und vollständig durch.",
     "tips": [
-      "Johannisbeeren sind recht säuerlich; zusammen mit dem Apfelmus schmecken die Küchlein mild-fruchtig. Für den Anfang kannst du die Beeren leicht andrücken, damit sie nicht wegrollen.",
+      "Johannisbeeren sind recht säuerlich; zusammen mit dem Apfelmark schmecken die Küchlein mild-fruchtig. Für den Anfang kannst du die Beeren leicht andrücken, damit sie nicht wegrollen.",
       "Gemahlene Nüsse sind ein häufiges Allergen. Biete sie anfangs in kleiner Menge an, ganze Nüsse sind dagegen bis zum Alter von 4 Jahren wegen Erstickungsgefahr tabu.",
       "Das Vitamin C der Johannisbeeren hilft, das Eisen aus dem Getreide besser aufzunehmen.",
       "Abgekühlt einfrieren und portionsweise im Toaster oder in der Pfanne aufwärmen."
@@ -4843,7 +4843,7 @@
         "amount": "100 g"
       },
       {
-        "name": "ungesüßtes Apfelmus",
+        "name": "Apfelmark ohne Zuckerzusatz",
         "amount": "55 g"
       },
       {
@@ -4875,7 +4875,7 @@
         "amount": "1 TL"
       }
     ],
-    "instructions": "1. Rühre Rote-Bete-Püree, Apfelmus, Ei, Milch, Nussmus und Öl in einer Schüssel glatt. 2. Gib Mehl, Hirseflocken und Backpulver dazu und verrühre alles zu einem dickflüssigen Teig. 3. Lass ihn etwa 5 Minuten stehen, damit die Flocken quellen. 4. Heize das Waffeleisen vor, fette es leicht ein und backe den Teig portionsweise aus, bis die Waffeln außen fest sind und sich gut lösen.",
+    "instructions": "1. Rühre Rote-Bete-Püree, Apfelmark, Ei, Milch, Nussmus und Öl in einer Schüssel glatt. 2. Gib Mehl, Hirseflocken und Backpulver dazu und verrühre alles zu einem dickflüssigen Teig. 3. Lass ihn etwa 5 Minuten stehen, damit die Flocken quellen. 4. Heize das Waffeleisen vor, fette es leicht ein und backe den Teig portionsweise aus, bis die Waffeln außen fest sind und sich gut lösen.",
     "tips": [
       "Rote Bete enthält Nitrat. In dieser Menge und gegart ist sie unbedenklich, sie sollte aber nicht täglich auf dem Speiseplan stehen.",
       "Keine Sorge, wenn sich Windelinhalt oder Urin danach rötlich färben: Das liegt am Farbstoff der Knolle.",
@@ -5346,7 +5346,7 @@
         "amount": "1 Stück"
       },
       {
-        "name": "ungesüßtes Apfelmus",
+        "name": "Apfelmark ohne Zuckerzusatz",
         "amount": "75 g"
       },
       {
@@ -5366,7 +5366,7 @@
         "amount": "1 TL"
       }
     ],
-    "instructions": "1. Verquirle Ei, Apfelmus und Joghurt in einer Schüssel. 2. Rühre das Hafermehl unter und zieh zum Schluss die zerdrückten Heidelbeeren durch den Teig. 3. Erwärme eine Pfanne mit einem Hauch Öl auf mittlerer Stufe. 4. Gib kleine Teighäufchen hinein und backe sie, bis sie unten gebräunt sind; dann wenden und fertig garen, bis kein flüssiger Teig mehr austritt. 5. Kurz auf Küchenpapier abtropfen lassen und abgekühlt servieren.",
+    "instructions": "1. Verquirle Ei, Apfelmark und Joghurt in einer Schüssel. 2. Rühre das Hafermehl unter und zieh zum Schluss die zerdrückten Heidelbeeren durch den Teig. 3. Erwärme eine Pfanne mit einem Hauch Öl auf mittlerer Stufe. 4. Gib kleine Teighäufchen hinein und backe sie, bis sie unten gebräunt sind; dann wenden und fertig garen, bis kein flüssiger Teig mehr austritt. 5. Kurz auf Küchenpapier abtropfen lassen und abgekühlt servieren.",
     "tips": [
       "Zerdrückte Beeren färben den Teig lila und sind für Babys unter einem Jahr sicherer als ganze.",
       "Wenn der Teig zu fest ist, einen weiteren Löffel Joghurt einrühren; ist er zu flüssig, etwas Hafermehl ergänzen.",
@@ -5718,7 +5718,7 @@
     ],
     "ingredients": [
       {
-        "name": "ungesüßtes Apfelmus",
+        "name": "Apfelmark ohne Zuckerzusatz",
         "amount": "110 g"
       },
       {
@@ -5746,11 +5746,11 @@
         "amount": "½ TL"
       }
     ],
-    "instructions": "1. Heize den Ofen auf 180 °C Ober- und Unterhitze vor und lege eine kleine Form mit Backpapier aus. 2. Rühre Apfelmus, Öl und, falls du magst. Nussmus glatt. 3. Gib Mehl, Haferflocken, Backpulver und Zimt dazu und arbeite alles zu einem festen, leicht klebrigen Teig. 4. Drück den Teig mit einem angefeuchteten Löffel etwa 1,5 cm hoch in die Form. 5. Backe ihn 15 bis 18 Minuten, bis die Oberfläche trocken ist. 6. Lass die Platte vollständig abkühlen und schneide sie erst dann in Riegel, warm zerbröseln sie leicht.",
+    "instructions": "1. Heize den Ofen auf 180 °C Ober- und Unterhitze vor und lege eine kleine Form mit Backpapier aus. 2. Rühre Apfelmark, Öl und, falls du magst. Nussmus glatt. 3. Gib Mehl, Haferflocken, Backpulver und Zimt dazu und arbeite alles zu einem festen, leicht klebrigen Teig. 4. Drück den Teig mit einem angefeuchteten Löffel etwa 1,5 cm hoch in die Form. 5. Backe ihn 15 bis 18 Minuten, bis die Oberfläche trocken ist. 6. Lass die Platte vollständig abkühlen und schneide sie erst dann in Riegel, warm zerbröseln sie leicht.",
     "tips": [
       "Ceylon-Zimt enthält deutlich weniger Cumarin als Cassia-Zimt und ist deshalb die bessere Wahl für Babys.",
       "Die Riegel bleiben innen weich und lassen sich mit dem Gaumen zerdrücken, ideal für die ersten Fingerfood-Wochen.",
-      "Statt Apfelmus kannst du auch Birnenmus oder zerdrückte Banane verwenden.",
+      "Statt Apfelmark kannst du auch Birnenmus oder zerdrückte Banane verwenden.",
       "Einzeln verpackt halten sie 3 Tage im Kühlschrank oder bis zu 2 Monate im Tiefkühler."
     ],
     "tags": [
@@ -5767,7 +5767,7 @@
   },
   {
     "id": "apfel-buchweizen-baellchen",
-    "title": "Buchweizen-Apfelmus-Kugeln",
+    "title": "Buchweizen-Apfelmark-Kugeln",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten + 15 Minuten Backzeit",
     "ergibt": "12 Kugeln",
@@ -5777,7 +5777,7 @@
     ],
     "ingredients": [
       {
-        "name": "ungesüßtes Apfelmus",
+        "name": "Apfelmark ohne Zuckerzusatz",
         "amount": "85 g"
       },
       {
@@ -5801,7 +5801,7 @@
         "amount": "1 Prise"
       }
     ],
-    "instructions": "1. Heize den Ofen auf 180 °C Ober- und Unterhitze vor und lege ein Backblech mit Backpapier aus. 2. Vermenge Apfelmus, Öl, gemahlene Buchweizenflocken, Haferflocken, Leinsamen und Zimt gründlich. 3. Lass den Teig rund 5 Minuten ziehen, damit der Buchweizen quellen kann. Ist er danach noch zu feucht, einen Teelöffel gemahlene Buchweizenflocken nachgeben. 4. Forme mit nassen Händen kleine Kugeln oder flache Taler und leg sie aufs Blech. 5. Backe sie 12 bis 15 Minuten, bis die Außenseite fest ist, das Innere aber weich bleibt.",
+    "instructions": "1. Heize den Ofen auf 180 °C Ober- und Unterhitze vor und lege ein Backblech mit Backpapier aus. 2. Vermenge Apfelmark, Öl, gemahlene Buchweizenflocken, Haferflocken, Leinsamen und Zimt gründlich. 3. Lass den Teig rund 5 Minuten ziehen, damit der Buchweizen quellen kann. Ist er danach noch zu feucht, einen Teelöffel gemahlene Buchweizenflocken nachgeben. 4. Forme mit nassen Händen kleine Kugeln oder flache Taler und leg sie aufs Blech. 5. Backe sie 12 bis 15 Minuten, bis die Außenseite fest ist, das Innere aber weich bleibt.",
     "tips": [
       "Damit die Kugeln wirklich glutenfrei sind, brauchst du ausdrücklich als glutenfrei gekennzeichnete Haferflocken; normale Ware enthält meist Spuren von Weizen.",
       "Buchweizen liefert Eisen und Magnesium. Etwas Obst mit Vitamin C dazu, etwa Erdbeeren oder Kiwi, unterstützt die Eisenaufnahme.",
@@ -5930,7 +5930,7 @@
   },
   {
     "id": "french-toast",
-    "title": "Zimt-Armer-Ritter mit Apfelmus",
+    "title": "Zimt-Armer-Ritter mit Apfelmark",
     "ageRecommendation": 6,
     "prepTime": "10 Minuten",
     "portionen": {
@@ -5959,7 +5959,7 @@
         "amount": "1 Prise"
       },
       {
-        "name": "ungesüßtes Apfelmus zum Bestreichen",
+        "name": "Apfelmark ohne Zuckerzusatz, zum Bestreichen",
         "amount": "1 EL"
       },
       {
@@ -5967,11 +5967,11 @@
         "amount": "1 TL"
       }
     ],
-    "instructions": "1. Verschlag das Ei in einem tiefen Teller, bis es leicht schaumig ist, und rühr Milch und Zimt ein. 2. Leg die Brotscheibe hinein und wende sie, sodass sie sich von beiden Seiten vollsaugt. 3. Erhitze eine Pfanne mit wenig Fett auf mittlerer Stufe. 4. Brate die Scheibe pro Seite 2 bis 3 Minuten, bis sie goldbraun ist und kein flüssiges Ei mehr austritt. 5. Lass das Brot auf Esstemperatur abkühlen, bestreiche es dünn mit Apfelmus und schneide es in fingerbreite Streifen.",
+    "instructions": "1. Verschlag das Ei in einem tiefen Teller, bis es leicht schaumig ist, und rühr Milch und Zimt ein. 2. Leg die Brotscheibe hinein und wende sie, sodass sie sich von beiden Seiten vollsaugt. 3. Erhitze eine Pfanne mit wenig Fett auf mittlerer Stufe. 4. Brate die Scheibe pro Seite 2 bis 3 Minuten, bis sie goldbraun ist und kein flüssiges Ei mehr austritt. 5. Lass das Brot auf Esstemperatur abkühlen, bestreiche es dünn mit Apfelmark und schneide es in fingerbreite Streifen.",
     "tips": [
       "Das Ei muss vollständig gestockt sein; drück zur Kontrolle mit dem Pfannenwender auf die Scheibe, es darf keine Flüssigkeit mehr austreten.",
       "Brot enthält Salz. Wähle für Babys ein möglichst salzarmes Vollkornbrot und biete die Armen Ritter nicht täglich an.",
-      "Statt Apfelmus passen auch zerdrückte Banane oder pürierte Beeren als Belag."
+      "Statt Apfelmark passen auch zerdrückte Banane oder pürierte Beeren als Belag."
     ],
     "tags": [
       "fruehstueck",
@@ -6828,7 +6828,7 @@
   },
   {
     "id": "apfelmus-cranberry-muffins-kokos",
-    "title": "Apfelmus-Bananen-Muffins mit Cranberrys und Kokos",
+    "title": "Apfelmark-Bananen-Muffins mit Cranberrys und Kokos",
     "ageRecommendation": 10,
     "prepTime": "20 Minuten + 25 Minuten Backzeit",
     "ergibt": "12 Muffins",
@@ -8370,7 +8370,7 @@
     ],
     "instructions": "1. Löffle das Avocadofleisch aus der Schale und gib es mit der geschälten Banane auf einen Teller. 2. Zerdrück beides mit einer Gabel zu einem cremigen, aber nicht ganz glatten Mus. Ein Pürierstab macht den Teig zu kompakt. 3. Schlag das Ei darunter und rühr Mehl und nach Wunsch Zimt ein. 4. Heiz das Waffeleisen vor, pinsle es dünn mit Öl ein und back zwei kleine Waffeln nacheinander jeweils 3 bis 4 Minuten, bis sie fest und hellgrün-golden sind. 5. Kurz abkühlen lassen und in Streifen schneiden.",
     "tips": [
-      "Die Waffeln schmecken mild und passen sowohl süß mit Apfelmus als auch herzhaft mit Frischkäse.",
+      "Die Waffeln schmecken mild und passen sowohl süß mit Apfelmark als auch herzhaft mit Frischkäse.",
       "Avocado liefert gesunde Fette, die Banane natürliche Süße. Zucker ist nicht nötig.",
       "Für die ganze Familie einfach die Menge verdoppeln oder verdreifachen.",
       "Die Waffeln müssen innen durchgebacken sein, weil das Ei vollständig gegart sein muss."

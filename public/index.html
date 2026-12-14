@@ -49,6 +49,8 @@
   --warm:oklch(0.92 0.05 70);
   --warm-foreground:oklch(0.38 0.06 30);
   --warning:oklch(0.72 0.11 70);        /* nur Status/Warnung, nie Aktionsfarbe */
+  --sky:oklch(0.94 0.035 230);         /* Bereich Entdecken (2.24) */
+  --sky-foreground:oklch(0.38 0.06 240);
   --border:oklch(0.9 0.02 60);
   --destructive:oklch(0.577 0.245 27.325);
   --destructive-soft:oklch(0.965 0.018 20);
@@ -483,7 +485,7 @@ html,body{background:oklch(0.985 0.008 60)}
 .cat-tag.cat-motorik{background:var(--secondary);color:var(--color-primary)}
 .cat-tag.cat-sprache{background:var(--blossom);color:var(--blossom-foreground)}
 .cat-tag.cat-sozial{background:var(--warm);color:var(--warm-foreground)}
-.cat-tag.cat-kognitiv{background:var(--accent);color:var(--secondary-foreground)}
+.cat-tag.cat-kognitiv{background:var(--sky);color:var(--sky-foreground)}
 
 /* ── LEAPS ── */
 .lcard{border-radius:var(--r);padding:var(--space-2);margin-bottom:var(--space-2);border:1.5px solid var(--rose-l)}
@@ -1229,7 +1231,7 @@ input[type="date"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date
 .area-motorik{background:var(--secondary);color:var(--primary-deep)}
 .area-sprache{background:var(--blossom);color:#7a3d55}
 .area-sozial{background:var(--warm);color:var(--warm-foreground)}
-.area-kognitiv{background:var(--accent);color:var(--warm-foreground)}
+.area-kognitiv{background:var(--sky);color:var(--sky-foreground)}
 .phase-hero{background:var(--secondary);border-radius:var(--r);padding:var(--space-3) var(--space-2);margin-bottom:var(--space-2)}
 .phase-hero.future{background:var(--card);border:2px dashed var(--primary-glow)}
 .phase-range{font-size:12px;font-weight:600;color:var(--primary-deep);margin-bottom:4px;font-family:var(--font-ui)}
@@ -1259,9 +1261,6 @@ input[type="date"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date
 .phase-mini p{margin:0;font-size:13px;line-height:1.55;color:var(--color-text-body)}
 .idea-today-label{font-size:11px;font-weight:600;color:var(--text-l);margin-bottom:2px}
 .mrow-idea{display:flex;gap:6px;align-items:flex-start;font-size:12px;line-height:1.5;color:var(--color-text-body);background:var(--background);border-radius:10px;padding:8px 10px;margin-top:6px}
-.idea-chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:var(--space-2)}
-.idea-chip{font-family:var(--font-ui);font-size:12px;font-weight:600;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--rose-l);background:var(--card);color:var(--color-text-heading);cursor:pointer}
-.idea-chip.on{background:var(--color-primary);border-color:var(--color-primary);color:#fff}
 .link-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 6px;border:none;background:none;color:var(--primary-deep);font-family:var(--font-ui);font-weight:600;font-size:13px;cursor:pointer}
 .icon-btn{width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;border:none;background:none;color:var(--text-l);border-radius:10px;cursor:pointer}
 .profile-facts{display:grid;grid-template-columns:auto 1fr;gap:10px var(--space-2);margin:var(--space-2) 0 0;font-size:14px}
@@ -1716,6 +1715,45 @@ input[type="date"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date
 .ev-rank button{width:44px!important;height:40px!important;display:flex;align-items:center;justify-content:center;background:var(--secondary)!important;color:var(--primary-deep)!important}
 .ev-rank button.on{background:var(--color-primary)!important;color:#fff!important}
 .idea-card.fav{box-shadow:inset 3px 0 0 transparent}
+/* Spielideen 2.23 */
+/* Spielideen 2.24: Zeilen wie Meilensteine, Raster 8/16/24 */
+
+.idea-row{display:flex;align-items:flex-start;gap:var(--space-2);padding:var(--space-2) 0;border-bottom:1px solid var(--secondary)}
+.idea-list>.idea-row:last-child{border-bottom:none}
+.idea-chk{width:44px;height:44px;margin:-12px -12px -12px -12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:transparent;border:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.idea-box{width:20px;height:20px;box-sizing:border-box;border-radius:6px;border:1.5px solid var(--rose-l);background:var(--card);display:flex;align-items:center;justify-content:center;color:#fff;transition:background var(--transition-soft),border-color var(--transition-soft),transform var(--transition-soft)}
+.idea-chk:active .idea-box{transform:scale(.9)}
+.idea-chk.on .idea-box{background:var(--color-primary);border-color:var(--color-primary)}
+.idea-box .icon{width:14px;height:14px;stroke-width:2.6}
+.idea-main{flex:1;min-width:0}
+.idea-head{display:flex;align-items:center;flex-wrap:wrap;gap:var(--space-1);margin-bottom:4px}
+.idea-t{font-weight:600;font-size:14px;line-height:1.4;color:var(--color-text-heading);font-family:var(--font-ui)}
+.idea-row.done .idea-t{color:var(--muted-foreground)}
+.idea-d{font-size:13px;line-height:1.5;color:var(--color-text-body)}
+.idea-chev{width:18px;height:18px;color:var(--primary);flex-shrink:0;transition:transform var(--transition-soft)}
+[aria-expanded="true"]>.idea-chev{transform:rotate(90deg)}
+.idea-intro{font-size:12.5px;line-height:1.5;color:var(--color-text-body);margin:calc(-1 * var(--space-1)) 0 0}
+.play-card{padding:var(--space-2)}
+.play-head{display:flex;align-items:center;gap:var(--space-2);width:100%;background:transparent;border:none;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.play-head:active .play-icon{transform:scale(.98)}
+.play-icon{width:40px;height:40px;flex-shrink:0;border-radius:var(--radius-md);background:var(--secondary);color:var(--primary);display:flex;align-items:center;justify-content:center;transition:transform var(--transition-soft)}
+.play-icon .icon{width:20px;height:20px}
+.play-icon-song{background:var(--blossom);color:var(--blossom-foreground)}
+.play-txt{flex:1;min-width:0;display:flex;flex-direction:column}
+.play-title{font-family:var(--font-display);font-weight:600;font-size:15px;color:var(--color-text-heading)}
+.play-sub{font-size:12.5px;line-height:1.5;color:var(--color-text-body)}
+.play-body{margin-top:var(--space-1)}
+.song-item{padding:var(--space-2) 0;border-top:1px solid var(--secondary)}
+.song-item:first-child{margin-top:var(--space-1)}
+.song-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:var(--space-1);margin-bottom:var(--space-1)}
+.song-name{font-size:14px;font-weight:600;color:var(--color-text-heading);font-family:var(--font-ui)}
+.song-kind{font-size:11px;font-weight:700;padding:2px var(--space-1);border-radius:999px;background:var(--secondary);color:var(--primary-deep);font-family:var(--font-ui)}
+.song-lines{white-space:pre-line;font-size:13px;line-height:1.7;color:var(--color-text-heading)}
+.song-tip{font-size:12.5px;line-height:1.5;color:var(--color-text-body);margin-top:var(--space-1)}
+.idea-note{font-size:12.5px;line-height:1.5;color:var(--color-text-body);margin:var(--space-1) 0 0}
+.toy-line{padding:var(--space-1) 0;border-top:1px solid var(--secondary);font-size:13px;line-height:1.5;color:var(--color-text-body)}
+.toy-line b{font-size:14px;font-weight:600;color:var(--color-text-heading)}
+.play-more-h{font-size:13px;font-weight:700;color:var(--primary-deep);margin:var(--space-2) 0 var(--space-1);font-family:var(--font-ui)}
 </style>
 </head>
 <body>
@@ -1951,6 +1989,7 @@ const ICON_PATHS={
   'audio-waveform':"<path d='M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2' />",
   'baby':"<path d='M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5' /> <path d='M15 12h.01' /> <path d='M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1' /> <path d='M9 12h.01' />",
   'bean':"<path d='M10.165 6.598C9.954 7.478 9.64 8.36 9 9c-.64.64-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402Z' /> <path d='M5.341 10.62a4 4 0 1 0 5.279-5.28' />",
+  'blocks':"<rect width='7' height='7' x='14' y='3' rx='1' /> <path d='M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3' />",
   'book-heart':"<path d='M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20' /> <path d='M8.62 9.8A2.25 2.25 0 1 1 12 6.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z' />",
   'broccoli':"<path d='M10 13a3 3 0 0 1-2.121-5.121' /> <path d='M15.606 14.204c-3.5 1.5-5.899 4.503-8.899 7.503A1 1 0 0 1 6 22c-2 0-4-2-4-4a1 1 0 0 1 .293-.707c1.911-1.911 3.823-3.578 5.347-5.441' /> <path d='M16.573 14.737A4 4 0 0 1 14 11' /> <path d='M7.14 10.907a4 4 0 1 1 2.756-7.43A4 4 0 0 1 16.7 4.48a2 2 0 0 1 2.82 2.82 4 4 0 0 1 1.002 6.805A4 4 0 1 1 13 16' />",
   'carrot':"<path d='M15 16a1 1 0 0 0-7-7q-4 4-5.987 12.385a.5.5 0 0 0 .602.602Q11 20 15 16l-3-3' /> <path d='M15 9q4 4 7 0-3-4-7 0 4-4 0-7-4 3 0 7' /> <path d='m8 15-2.58-2.58' />",
@@ -2504,7 +2543,7 @@ window.obDatesChanged=obDatesChanged;
 
 const MILESTONES={
   4:{context:"Die ersten Wochen drehen sich ums Ankommen: Dein Baby lernt, Reize zu verarbeiten, und sendet erste Bindungssignale.",items:[
-    {text:"Fixiert Gesichter",cat:"kognitiv",tip:"Blickkontakt auf etwa 20–30 cm Abstand, so weit sieht dein Baby anfangs am besten. Dabei langsam sprechen und Mimik zeigen."},
+    {text:"Fixiert Gesichter",cat:"kognitiv",tip:"Blickkontakt auf etwa 20 bis 30 Zentimeter Abstand, so weit sieht dein Baby anfangs am besten. Dabei langsam sprechen und Mimik zeigen."},
     {text:"Zuckt bei lauten Geräuschen",cat:"motorik",tip:"Angeborener Schreckreflex (Moro-Reflex), kein Training nötig. Er verschwindet meist zwischen dem 3. und 6. Monat."},
     {text:"Trinkt mindestens 8× täglich",cat:"sozial",tip:"Nach Bedarf stillen oder füttern, ein fester Rhythmus ist in diesem Alter noch nicht nötig."},
     {text:"Beruhigt sich durch vertraute Stimme oder Körperkontakt",cat:"sozial",tip:"Viel Körperkontakt, Tragen und ruhiges Sprechen. Du kannst dein Baby in diesem Alter nicht verwöhnen."}
@@ -2596,14 +2635,14 @@ const MILESTONES={
   48:{context:"Der erste Geburtstag rückt näher: Viele Kinder machen jetzt große Sprünge bei Mobilität und Sprache, aber auch hier gilt: Jedes Tempo ist in Ordnung.",items:[
     {text:"Erste Schritte alleine",cat:"motorik",tip:"Drinnen barfuß laufen lassen, das fördert Balance und Fußmuskulatur."},
     {text:"Versteht einfache Aufgaben",cat:"kognitiv",tip:"Im Alltag kleine Mitmach-Aufgaben geben („Gibst du Papa den Ball?“)."},
-    {text:"5–10 Wörter aktiv",cat:"sprache",tip:"Eher ein Ziel für die nächsten Monate, mit etwa einem Jahr sind es oft erst 1–3 Wörter. Vorlesen und Benennen hilft."},
+    {text:"Sagt 5 bis 10 Wörter",cat:"sprache",tip:"Eher ein Ziel für die nächsten Monate, mit etwa einem Jahr sind es oft erst 1 bis 3 Wörter. Vorlesen und Benennen hilft."},
     {text:"Benutzt Alltagsgegenstände richtig (Löffel, Becher, Telefon-Spiel)",cat:"kognitiv",tip:"Alltagsgegenstände zum Nachahmen anbieten (Löffel, Haarbürste, Spielzeugtelefon)."}
   ]},
   52:{context:"Der erste Geburtstag ist da, ein guter Moment, um auf ein ereignisreiches erstes Jahr zurückzublicken.",items:[
-    {text:"Läuft sicher",cat:"motorik",tip:"Jedes Tempo ist normal, manche Kinder laufen erst mit 15–18 Monaten sicher."},
+    {text:"Läuft sicher",cat:"motorik",tip:"Jedes Tempo ist normal, manche Kinder laufen erst mit 15 bis 18 Monaten sicher."},
     {text:"Trinkt aus Becher selbst",cat:"motorik",tip:"Weiter geduldig üben lassen; Kleckern gehört dazu."},
     {text:"Zeigt auf Bilder",cat:"sprache",tip:"Bilderbücher gemeinsam anschauen und benennen, was zu sehen ist."},
-    {text:"Stapelt 2–3 Würfel",cat:"kognitiv",tip:"Oft klappt das erst im Laufe des zweiten Lebensjahres, einfach spielerisch anbieten, ohne Druck."}
+    {text:"Stapelt 2 bis 3 Würfel",cat:"kognitiv",tip:"Oft klappt das erst im Laufe des zweiten Lebensjahres, einfach spielerisch anbieten, ohne Druck."}
   ]},
   56:{context:"Mit dem ersten Geburtstag beginnt die Kleinkindzeit: Viele Kinder üben jetzt das Gehen, probieren erste Wörter aus und wollen vieles selbst machen.",items:[
     {text:"Geht an einer Hand oder macht freie Schritte",cat:"motorik",tip:"Auf sicherem Boden üben lassen, barfuß oder mit rutschfesten Socken. Das Tempo bestimmt dein Kind, das Laufen beginnt bei gesunden Kindern in einem weiten Zeitfenster, oft zwischen etwa 9 und 17 Monaten."},
@@ -2706,46 +2745,46 @@ const JOURNEY_PHASES=[
    areas:{motorik:'Greift gezielt und beginnt sich zu drehen.',sprache:'Lacht laut, quietscht und spielt mit Lauten.',sozial:'Lacht zurück und erkennt vertraute Menschen.',kognitiv:'Steckt alles in den Mund, so wird die Welt erforscht.'},
    calm:'Viele Babys trinken jetzt abgelenkt und schlafen unruhiger. Eine ruhige Umgebung beim Trinken und feste Abläufe am Abend helfen.',
    ideas:[
-    {title:'Greifring-Tausch',cat:'motorik',text:'Biete einen Greifring abwechselnd links und rechts an.',ms:'Greift gezielt'},
-    {title:'Laute-Echo',cat:'sprache',text:'Mach die Laute von __BABY__ nach und warte auf die Antwort.',ms:'Quietscht und probiert die eigene Stimme aus'},
-    {title:'Spiegel-Hallo',cat:'sozial',text:'Gemeinsam vor den Spiegel setzen, winken und Grimassen ziehen.',ms:'Zeigt Interesse an Spiegelbildern'},
+    {title:'Greifringtausch',cat:'motorik',text:'Biete einen Greifring abwechselnd links und rechts an.',ms:'Greift gezielt'},
+    {title:'Lautecho',cat:'sprache',text:'Mach die Laute von __BABY__ nach und warte auf die Antwort. So entsteht ein erstes Gespräch.',ms:'Quietscht und probiert die eigene Stimme aus'},
+    {title:'Hallo im Spiegel',cat:'sozial',text:'Gemeinsam vor den Spiegel setzen, winken und Grimassen ziehen.',ms:'Zeigt Interesse an Spiegelbildern'},
     {title:'Fühlkorb',cat:'kognitiv',text:'Ein Korb mit sicheren Alltagsdingen: Holzlöffel, Waschlappen, Becher.',ms:'Untersucht Dinge mit Mund und Händen'}]},
   {n:['Ich und','die anderen'],name:'Ich und die anderen',m:'6–9 Monate',range:'6 bis 9 Monate',startM:6,from:28,to:36,wFrom:26,wTo:39,
    intro:'__BABY__ entdeckt, dass es vertraute Menschen gibt, und fremde. Gleichzeitig wird die Welt in Reichweite immer größer.',
    areas:{motorik:'Sitzt immer sicherer und robbt oder krabbelt los, oft erst rückwärts.',sprache:'Plappert Silbenketten wie „ba-ba-ba“ und lauscht genau, wenn du sprichst.',sozial:'Unterscheidet Vertraute und Fremde. Fremdeln ist jetzt ganz normal.',kognitiv:'Sucht Dinge, die verschwunden sind, und probiert aus: Was passiert, wenn …?'},
    calm:'Viele Babys schlafen jetzt unruhiger, wollen mehr Nähe und weinen, wenn du den Raum verlässt. Das ist kein Rückschritt, sondern zeigt, wie viel gerade im Kopf passiert. Sag kurz „Ich bin gleich wieder da“, und halte es ein.',
    ideas:[
-    {title:'Kissen-Landschaft',cat:'motorik',text:'Ein paar Kissen am Boden zum Drüberrobben. Das Lieblingsspielzeug ans Ziel legen.',ms:'Robbt oder krabbelt'},
-    {title:'Silben-Ping-Pong',cat:'sprache',text:'Plappert __BABY__ „da-da“, antworte „da-da!“ und warte. So entsteht das erste Gespräch.',ms:'Plappert lange Silbenketten („ba-ba-ba“, „da-da-da“)'},
-    {title:'Winke-winke',cat:'sozial',text:'Beim Abschied immer winken und „tschüss“ sagen. Das Nachahmen kommt nach ein paar Wochen.',ms:'Winkt "tschüss"'},
+    {title:'Kissenlandschaft',cat:'motorik',text:'Ein paar Kissen am Boden zum Drüberrobben. Das Lieblingsspielzeug ans Ziel legen.',ms:'Robbt oder krabbelt'},
+    {title:'Silben-Ping-Pong',cat:'sprache',text:'Plappert __BABY__ „da-da“, antworte „da-da!“ und warte.',ms:'Plappert lange Silbenketten („ba-ba-ba“, „da-da-da“)'},
+    {title:'Winke, winke',cat:'sozial',text:'Beim Abschied immer winken und „tschüss“ sagen. Das Nachahmen kommt nach ein paar Wochen.',ms:'Winkt "tschüss"'},
     {title:'Kuckuck mit dem Tuch',cat:'kognitiv',text:'Tuch über dein Gesicht: „Wo bin ich?“, und wieder weg. Zeigt: Was weg ist, kommt zurück.',ms:'Spielt „Kuckuck“ aktiv mit'}]},
   {n:['Erste Wege,','erste Worte'],name:'Erste Wege, erste Worte',m:'9–12 Monate',range:'9 bis 12 Monate',startM:9,from:40,to:52,wFrom:39,wTo:52,
    intro:'Aufstehen, zeigen, verstehen: Dein Kind wird zum Gesprächspartner.',
    areas:{motorik:'Zieht sich hoch und läuft an Möbeln entlang.',sprache:'Versteht einfache Wörter und sagt vielleicht gezielt „Mama“ oder „Papa“.',sozial:'Zeigt dir Dinge und ahmt Winken und Klatschen nach.',kognitiv:'Greift mit Daumen und Zeigefinger, räumt aus und ein.'},
    calm:'Manche Kinder wachen jetzt nachts häufiger auf oder üben im Bett das Hochziehen. Tagsüber viel Bewegung ermöglichen, nachts ruhig hinlegen und wenig sprechen.',
    ideas:[
-    {title:'Sofa-Wanderung',cat:'motorik',text:'Spielzeug am Sofa verteilen, damit __BABY__ daran entlanglaufen kann.',ms:'Läuft an Möbeln entlang'},
-    {title:'Benenn-Spaziergang',cat:'sprache',text:'Zeig und benenne beim Spaziergang, was ihr seht: Hund, Auto, Baum.',ms:'Versteht bekannte Wörter wie „Ball“ oder „Flasche“'},
-    {title:'Nachmach-Spiel',cat:'sozial',text:'Klatschen, Kopf schütteln, winken: Du machst vor, dein Kind macht nach.',ms:'Ahmt Gesten nach'},
-    {title:'Ausräum-Dose',cat:'kognitiv',text:'Eine Dose mit großen Holzklötzen zum Ausräumen und Wieder-Einräumen.',ms:'Legt Gegenstände in einen Behälter und nimmt sie wieder heraus'}]},
+    {title:'Sofawanderung',cat:'motorik',text:'Spielzeug am Sofa verteilen, damit __BABY__ daran entlanglaufen kann.',ms:'Läuft an Möbeln entlang'},
+    {title:'Benennspaziergang',cat:'sprache',text:'Zeig und benenne beim Spaziergang, was ihr seht: Hund, Auto, Baum.',ms:'Versteht bekannte Wörter wie „Ball“ oder „Flasche“'},
+    {title:'Nachmachspiel',cat:'sozial',text:'Klatschen, Kopf schütteln, winken: Du machst vor, dein Kind macht nach.',ms:'Ahmt Gesten nach'},
+    {title:'Ausräumdose',cat:'kognitiv',text:'Eine Dose mit großen Holzklötzen zum Ausräumen und Wiedereinräumen.',ms:'Legt Gegenstände in einen Behälter und nimmt sie wieder heraus'}]},
   {n:['Großes','Entdecken'],name:'Großes Entdecken',m:'12–18 Monate',range:'12 bis 18 Monate',startM:12,from:56,to:78,wFrom:52,wTo:78,
    intro:'Auf eigenen Füßen wird alles erreichbar, und alles will ausprobiert werden.',
    areas:{motorik:'Macht erste freie Schritte (manche mit 9, manche erst mit 18 Monaten) und klettert.',sprache:'Sagt einige Wörter und versteht viel mehr, als es sagen kann.',sozial:'Will helfen und ahmt Alltagsdinge nach.',kognitiv:'Stapelt, räumt ein, macht Deckel auf und zu.'},
    calm:'Der Wille wächst schneller als die Worte, Frust und Wutanfälle sind jetzt normal. Gefühle benennen („Du bist wütend, weil …“) und kleine Wahlmöglichkeiten helfen.',
    ideas:[
     {title:'Schiebewagen',cat:'motorik',text:'Einen stabilen Karton mit Büchern beschweren und schieben lassen.',ms:'Schiebt oder zieht Spielzeug beim Gehen'},
-    {title:'Tierstimmen-Buch',cat:'sprache',text:'Tiere im Buch zeigen und die Geräusche gemeinsam machen.',ms:'Ahmt Tiergeräusche nach („wau“, „muh“)'},
+    {title:'Tierstimmenbuch',cat:'sprache',text:'Tiere im Buch zeigen und die Geräusche gemeinsam machen.',ms:'Ahmt Tiergeräusche nach („wau“, „muh“)'},
     {title:'Kleine Helfer',cat:'sozial',text:'Socken in den Wäschekorb, Löffel auf den Tisch: kleine Aufgaben machen stolz.',ms:'Ahmt Hausarbeit nach (Fegen, Wischen, Kochen)'},
-    {title:'Turmbau',cat:'kognitiv',text:'Becher oder weiche Bausteine stapeln, und mit Begeisterung umwerfen.',ms:'Stapelt 2–3 Würfel'}]},
+    {title:'Turmbau',cat:'kognitiv',text:'Becher oder weiche Bausteine stapeln, und mit Begeisterung umwerfen lassen.',ms:'Stapelt 2 bis 3 Würfel'}]},
   {n:['Selbst','machen'],name:'Selbst machen',m:'18–24 Monate',range:'18 bis 24 Monate',startM:18,from:87,to:104,wFrom:78,wTo:105,
    intro:'„Selber!“ wird zum Lieblingswort.',
    areas:{motorik:'Rennt, kickt einen Ball und steigt mit Festhalten Treppen.',sprache:'Bildet Zwei-Wort-Sätze, der Wortschatz wächst rasant.',sozial:'Sagt „ich“ und „meins“ und spielt neben anderen Kindern.',kognitiv:'Spielt „als ob“: füttert den Teddy oder telefoniert.'},
    calm:'Wutanfälle können heftig werden. Feste Rituale, Zeit fürs Selbermachen und ruhiges Dabeibleiben helfen. Wenn dein Kind mit 2 Jahren kaum Wörter nutzt, sprich das bei der U7 an.',
    ideas:[
-    {title:'Ball-Kick',cat:'motorik',text:'Einen großen, weichen Ball hin und her kicken.',ms:'Rennt und kickt einen Ball'},
+    {title:'Ball kicken',cat:'motorik',text:'Einen großen, weichen Ball hin und her kicken.',ms:'Rennt und kickt einen Ball'},
     {title:'Was machen wir gerade?',cat:'sprache',text:'Begleite den Alltag mit kurzen Sätzen: „Jetzt waschen wir die Hände.“',ms:'Lernt fast täglich neue Wörter dazu'},
-    {title:'Selber-Ecke',cat:'sozial',text:'Lass __BABY__ Kleinigkeiten selbst machen: Schuhe holen, Becher halten.',ms:'Möchte vieles selbst machen („selber!“)'},
-    {title:'Teddy-Picknick',cat:'kognitiv',text:'Teddy füttern, Tee einschenken, zudecken. Fantasie in Aktion.',ms:'Spielt mit mehreren Spielsachen zusammen (zum Beispiel Essen auf dem Teller)'}]},
+    {title:'Ecke zum Selbermachen',cat:'sozial',text:'Lass __BABY__ Kleinigkeiten selbst machen: Schuhe holen, Becher halten.',ms:'Möchte vieles selbst machen („selber!“)'},
+    {title:'Teddy Picknick',cat:'kognitiv',text:'Teddy füttern, Tee einschenken, zudecken. Fantasie in Aktion.',ms:'Spielt mit mehreren Spielsachen zusammen (zum Beispiel Essen auf dem Teller)'}]},
 ];
 function normMsText(t){return String(t||'').toLowerCase().replace(/[^a-zäöüß0-9]+/g,'')}
 // Spielidee je Meilenstein (für die Meilenstein-Liste)
@@ -2761,26 +2800,23 @@ const SLEEP_G=[
 ];
 
 const SONGS={
-  early:[{title:'Schlaf, Kindlein, schlaf',type:'Schlaflied',text:'Schlaf, Kindlein, schlaf\nDer Vater hüt\'t die Schaf\nDie Mutter schüttelt\'s Bäumelein\nDa fällt herab ein Träumelein\nSchlaf, Kindlein, schlaf\n\nGleiche Melodie & gleiches Tempo, __BABY__ lernt das als Schlaf-Signal!'},{title:'Guten Abend, gute Nacht',type:'Schlaflied',text:'Guten Abend, gute Nacht\nMit Rosen bedacht\nMit Näglein besteckt\nSchlupf unter die Deck\nMorgen früh, wenn Gott will\nWirst du wieder geweckt\n\nLetzte Worte jeder Zeile leiser werden lassen!'}],
-  mid:[{title:'Hoppe, hoppe, Reiter',type:'Knie-Reiter',text:'Hoppe, hoppe, Reiter\nWenn er fällt, dann schreit er\nFällt er in den Graben\nFressen ihn die Raben\nFällt er in den Sumpf\nMacht der Reiter. PLUMPS!\n\nBeim Plumps die Beine sanft senken!'},{title:'Backe, backe Kuchen',type:'Klatschlied',text:'Backe, backe Kuchen\nDer Bäcker hat gerufen\nWer will guten Kuchen backen\nDer muss haben sieben Sachen:\nEier und Schmalz, Zucker und Salz\nMilch und Mehl\nSafran macht den Kuchen gel!\n\n__BABY__s Hände sanft zusammenklatschen!'}],
-  late:[{title:'Kuckuck, kuckuck',type:'Versteckspiel-Lied',text:'Kuckuck, kuckuck\nRuft\'s aus dem Wald\nLasset uns singen\nTanzen und springen\nFrühling, Frühling wird es bald!\n\nGesicht beim "Kuckuck" hinter Händen verstecken!'},{title:'Alle meine Entchen',type:'Fingerspiel',text:'Alle meine Entchen\nSchwimmen auf dem See\nKöpfchen in das Wasser\nSchwänzchen in die Höh!\n\nFinger als Entchen schwimmen lassen!'}],
+  early:[{title:'Schlaf, Kindlein, schlaf',type:'Schlaflied',text:'Schlaf, Kindlein, schlaf\nDer Vater hüt\'t die Schaf\nDie Mutter schüttelt\'s Bäumelein\nDa fällt herab ein Träumelein\nSchlaf, Kindlein, schlaf\n\nImmer gleiche Melodie und gleiches Tempo: So wird das Lied zum Zeichen fürs Schlafen.'},{title:'Guten Abend, gute Nacht',type:'Schlaflied',text:'Guten Abend, gute Nacht\nMit Rosen bedacht\nMit Näglein besteckt\nSchlupf unter die Deck\nMorgen früh, wenn Gott will\nWirst du wieder geweckt\n\nLetzte Worte jeder Zeile leiser werden lassen!'}],
+  mid:[{title:'Hoppe, hoppe, Reiter',type:'Kniereiter',text:'Hoppe, hoppe, Reiter\nWenn er fällt, dann schreit er\nFällt er in den Graben\nFressen ihn die Raben\nFällt er in den Sumpf\nMacht der Reiter. PLUMPS!\n\nBeim Plumps die Beine sanft senken!'},{title:'Backe, backe Kuchen',type:'Klatschlied',text:'Backe, backe Kuchen\nDer Bäcker hat gerufen\nWer will guten Kuchen backen\nDer muss haben sieben Sachen:\nEier und Schmalz, Zucker und Salz\nMilch und Mehl\nSafran macht den Kuchen gel!\n\n__BABY__s Hände sanft zusammenklatschen!'}],
+  late:[{title:'Kuckuck, kuckuck',type:'Versteckspiel',text:'Kuckuck, kuckuck\nRuft\'s aus dem Wald\nLasset uns singen\nTanzen und springen\nFrühling, Frühling wird es bald!\n\nGesicht beim „Kuckuck“ hinter den Händen verstecken!'},{title:'Alle meine Entchen',type:'Fingerspiel',text:'Alle meine Entchen\nSchwimmen auf dem See\nKöpfchen in das Wasser\nSchwänzchen in die Höh!\n\nFinger als Entchen schwimmen lassen!'}],
 };
 
 
-const IDEAS=[
-  {title:'Bücherei-Besuch',text:'Viele Büchereien haben eine Kinderecke mit Bilderbüchern, meist kostenlos.',age:[0,52]},
-  {title:'Spaziergang im Park',text:'Vögel, Bäume, Licht, beste Sinneserfahrung.',age:[0,52]},
-  {title:'Wasserspaß zuhause',text:'Schüssel + Becher = riesige Freude!',age:[12,52]},
-  {title:'Fingerfarben-Kunstwerk',text:'Joghurt auf Papier. Erstes Bild!',age:[20,52]},
-  {title:'Küchen-Konzert',text:'Töpfe + Holzlöffel = bestes Schlagzeug.',age:[10,52]},
-  {title:'Spiegel-Entdeckung',text:'Sich selbst entdecken, pure Magie.',age:[8,40]},
-  {title:'Tuch-Kuckuck',text:'"Wo ist __BABY__? Da ist __BABY__!"',age:[12,36]},
-  {title:'Natur-Texturen erkunden',text:'Blätter, Steine, Moos ertasten.',age:[16,52]},
-  {title:'Seifenblasen',text:'__BABY__ ist fasziniert. Kostenlos!',age:[8,52]},
-  {title:'Socken-Handpuppe',text:'Eine Socke, viele Stimmen.',age:[10,40]},
-  {title:'Herbst-Basteln',text:'Blätter sammeln, aufkleben. Kunstwerk!',age:[20,52]},
-  {title:'Baby-Café-Besuch',text:'Andere Eltern treffen, __BABY__ beobachtet.',age:[6,52]},
+// Spielideen 2.24: weitere Ideen je Phase (Index wie JOURNEY_PHASES). Zusammen mit den 4 Kernideen 12 bis 14 pro Phase.
+// Der Titel ist die Identität (ausprobiert, Lieblinge). Titel nur mit Eintrag in der Umbenennungsliste in sanitizeState ändern.
+const PLAY_IDEAS=[
+  [{title:"Strampeln ohne Windel",cat:"motorik",text:"Auf einer warmen Unterlage ein paar Minuten ohne Windel strampeln lassen. Die Beine genießen die Freiheit."},{title:"Sanftes Radfahren",cat:"motorik",text:"Die Beine im Liegen langsam wie beim Radfahren bewegen. Das tut besonders bei Bauchweh gut."},{title:"Wickelgespräche",cat:"sprache",text:"Beim Wickeln erzählen, was du gerade tust. Deine Stimme ist das Spannendste im Raum."},{title:"Summen auf dem Arm",cat:"sprache",text:"Ein Lied summen, während __BABY__ an deiner Brust liegt. Das Brummen ist zu spüren und beruhigt."},{title:"Hautkontakt",cat:"sozial",text:"Mit nacktem Oberkörper kuscheln, eine Decke darüber. Nähe gibt Sicherheit."},{title:"Zunge zeigen",cat:"sozial",text:"Langsam die Zunge herausstrecken und abwarten. Manche Babys machen es schon nach."},{title:"Rassel im Blick",cat:"kognitiv",text:"Eine Rassel langsam von einer Seite zur anderen bewegen. __BABY__ folgt mit den Augen."},{title:"Licht und Schatten",cat:"kognitiv",text:"Am Fenster gemeinsam Blätter oder einen Vorhang im Wind beobachten."}],
+  [{title:"Drehen mit Hilfe",cat:"motorik",text:"Ein Spielzeug seitlich hinlegen, sodass __BABY__ sich zum Greifen dreht. Mit der Hand an der Hüfte sanft helfen."},{title:"Fliegergriff",cat:"motorik",text:"Bäuchlings auf deinem Unterarm langsam durch die Wohnung fliegen, den Kopf gut gestützt. Tolle neue Perspektive!"},{title:"Sockenhandpuppe",cat:"sprache",text:"Eine Socke wird zur Figur, die mit verstellter Stimme erzählt und kitzelt."},{title:"Rundgang durch die Wohnung",cat:"sprache",text:"Auf dem Arm durch die Wohnung gehen und benennen, was ihr seht: Lampe, Fenster, Blume."},{title:"Kommt ein Mäuschen",cat:"sozial",text:"Mit den Fingern den Arm hinaufkrabbeln und vor dem Kitzeln kurz warten. Die Vorfreude ist das Beste."},{title:"Babytreff",cat:"sozial",text:"Ein Babycafé oder eine Krabbelgruppe besuchen. Babys schauen einander mit großem Interesse an."},{title:"Seifenblasen",cat:"kognitiv",text:"Langsam Seifenblasen pusten. __BABY__ folgt ihnen mit den Augen und greift danach."},{title:"Knistertuch",cat:"kognitiv",text:"Ein Knistertuch zum Greifen und Hören. Jede Bewegung macht ein neues Geräusch."}],
+  [{title:"Ball rollen",cat:"motorik",text:"Einen weichen Ball langsam zurollen und zurückrollen lassen."},{title:"Deckentunnel",cat:"motorik",text:"Eine Decke über zwei Stühle legen. Durch den Tunnel zu robben macht mutig."},{title:"Fühlbuch",cat:"sprache",text:"Ein Fühlbuch gemeinsam anschauen und benennen, was ihr spürt: weich, rau, glatt."},{title:"Besuch in der Bücherei",cat:"sprache",text:"Viele Büchereien haben eine Kinderecke mit Bilderbüchern und Vorlesestunden, oft kostenlos."},{title:"Hin und her geben",cat:"sozial",text:"Ein Spielzeug geben, zurückbekommen und „danke“ sagen. So beginnt das Teilen."},{title:"Mit am Tisch",cat:"sozial",text:"Beim Essen mit am Tisch sitzen, mit Löffel und Becher zum Spielen. Dabeisein macht stolz."},{title:"Becher in der Badewanne",cat:"kognitiv",text:"Becher füllen und ausgießen. Immer mit einer Hand dabei bleiben."},{title:"Zusammen malen",cat:"kognitiv",text:"Papier und Fingerfarben in eine Klarsichtfolie geben, gut verschließen und __BABY__ das erste Bild malen lassen. Ganz ohne Kleckern."},{title:"Küchenkonzert",cat:"kognitiv",text:"Töpfe und Holzlöffel werden zum Schlagzeug. Laut und leise ausprobieren."}],
+  [{title:"Kissenberg",cat:"motorik",text:"Kissen und Decken zu einem kleinen Berg stapeln und hinaufklettern, mit dir direkt daneben."},{title:"Hand in Hand laufen",cat:"motorik",text:"__BABY__ an beiden Händen halten und ein paar Schritte gemeinsam gehen. Barfuß ist der Boden am besten zu spüren."},{title:"Wo ist die Nase?",cat:"sprache",text:"Nase, Ohren und Bauch zeigen und benennen, erst bei dir, dann bei __BABY__."},{title:"Lieblingsbuch",cat:"sprache",text:"Dasselbe Buch immer wieder anschauen. Wiederholung hilft beim Verstehen."},{title:"Fangen auf allen vieren",cat:"sozial",text:"Hinterherkrabbeln und sich fangen lassen. Gemeinsames Lachen verbindet."},{title:"Teddy liebhaben",cat:"sozial",text:"Den Teddy umarmen, streicheln und ins Bett legen. __BABY__ schaut zu und macht bald mit."},{title:"Naturschätze",cat:"kognitiv",text:"Draußen Blätter, Rinde und Moos ertasten. Kleine Dinge danach wieder weglegen."},{title:"Malen mit Joghurt",cat:"kognitiv",text:"Naturjoghurt auf einem Tablett verteilen und mit den Fingern malen. Probieren ist erlaubt."}],
+  [{title:"Tanzen",cat:"motorik",text:"Musik an und gemeinsam wippen, drehen und stampfen."},{title:"Hindernisparcours",cat:"motorik",text:"Kissen, Decke und Karton: drüber, drunter, durch."},{title:"Das ist der Daumen",cat:"sprache",text:"Das Fingerspiel mit den Fingern zählen. Reime mit Bewegung bleiben gut im Kopf."},{title:"Was ist da?",cat:"sprache",text:"Sagt __BABY__ „Da!“ und zeigt auf etwas, benenne es: „Da ist ein Bagger.“ So wird aus dem Zeigen bald ein Wort."},{title:"Telefonieren",cat:"sprache",text:"Mit einem Bauklotz telefonieren: „Hallo, wer ist da?“ Dann den Hörer weitergeben."},{title:"Puppe baden",cat:"sozial",text:"Eine Puppe in einer Schüssel baden, abtrocknen und anziehen."},{title:"Mit im Lernturm",cat:"sozial",text:"Im Lernturm steht __BABY__ sicher auf Höhe der Arbeitsplatte, ist beim Kochen dabei und hat alles im Blick. Gemüse waschen macht stolz."},{title:"Auf dem Spielplatz",cat:"sozial",text:"Andere Kinder beobachten. Zusammen spielen kommt später, das Zuschauen ist schon wichtig."},{title:"Farben sortieren",cat:"kognitiv",text:"Socken oder große Bauklötze nach Farben in Schüsseln sortieren."},{title:"Sandkasten",cat:"kognitiv",text:"Eimer mit Sand füllen, ausleeren und wieder von vorne beginnen."}],
+  [{title:"Froschhüpfen",cat:"motorik",text:"Gemeinsam in die Hocke gehen und wie Frösche hüpfen."},{title:"Balancieren",cat:"motorik",text:"An der Hand über ein Seil am Boden oder einen Bordstein balancieren."},{title:"Was macht der Hund?",cat:"sprache",text:"Im Bilderbuch fragen, was passiert, und Zeit für die Antwort lassen."},{title:"Lied mit Lücke",cat:"sprache",text:"Ein bekanntes Lied singen und das letzte Wort weglassen. __BABY__ ergänzt es."},{title:"Kochen spielen",cat:"sozial",text:"Mit Töpfen und Löffeln Essen kochen und es dir servieren."},{title:"Aufräumlied",cat:"sozial",text:"Mit einem Lied gemeinsam das Spielzeug in die Kiste räumen."},{title:"Steckspiel aus Karton",cat:"kognitiv",text:"Schlitze in einen Kartondeckel schneiden und große Bierdeckel hineinstecken."},{title:"Malen mit Wachsmalern",cat:"kognitiv",text:"Dicke Wachsmalstifte und ein großes Blatt Papier, am besten auf dem Boden."}]
 ];
+
 
 
 const RECIPES_LS='hanna_recipes';
@@ -3561,7 +3597,7 @@ function getRotatingHomeTip(){
   const nutrition=NUTRITION_TIPS.filter(t=>age>=t.minMonths&&(t.maxMonths==null||age<=t.maxMonths));
   if(nutrition.length&&beikostActive()){const t=nutrition[day%nutrition.length];return{kind:'nutrition',title:t.title,text:t.text}}
   // Vor dem Beikost-Alter: eine Spielidee der Phase (nicht dieselbe wie in der Karte „Eure Phase“)
-  const ph=JOURNEY_PHASES[curPhaseIndex()],idea=ph.ideas[(day+1)%ph.ideas.length];
+  const ideas=phaseIdeas(curPhaseIndex()),idea=ideas[(day+1)%ideas.length];
   return{kind:'play',title:idea.title,text:idea.text};
 }
 
@@ -3571,7 +3607,7 @@ let wn1On=false, wn2On=false;
 let deletedEvents=[];
 
 let S={
-  notes:[],ms:{},naps:[],activeNap:null,evRanks:{},
+  notes:[],ms:{},naps:[],activeNap:null,evRanks:{},ideaTried:{},ideaFav:{},
   avatar:null,avatarUrl:'',icalUrl:'',icalEvents:[],
   icalImport:{status:'idle',detail:'',count:0,fetchedAt:null},
   teething:{teeth:{}},
@@ -3608,13 +3644,17 @@ const vib   = ms=>{try{if(navigator.vibrate)navigator.vibrate(ms)}catch(e){}};
 const toLocalDT = d=>{const dd=new Date(d);dd.setMinutes(dd.getMinutes()-dd.getTimezoneOffset());return dd.toISOString().slice(0,16)};
 
 function sg(){const w=corrW();return SLEEP_G.find(s=>w>=s.min&&w<s.max)||SLEEP_G[SLEEP_G.length-1]}
-function getSongs(){const w=corrW();if(w<8)return SONGS.early;if(w<16)return SONGS.mid;return SONGS.late}
-function getActs(){
-  const w=corrW();
-  if(w<8) return{play:['Mobile beobachten','Gesichter imitieren','Hautkontakt'],toys:['Schwarzweiß-Mobile','Tragetuch'],ev:['Dein Gesicht nah','Taschenlampe','Rascheln']};
-  if(w<16)return{play:['Rasseln','Kitzeln','Tummy Time','Spiegel'],toys:['Rassel','Beißring','Buntes Tuch'],ev:['Holzlöffel als Rassel','Wasserflasche','Texturen']};
-  return{play:['Peek-a-Boo','Spielzeug verstecken','Lieder mit Gesten','Bücher'],toys:['Aktivity-Würfel','Stapelbecher','Soft-Bücher'],ev:['Topf & Holzlöffel','Becher stapeln','Knistertuch']};
-}
+function getSongs(){const w=corrW();if(w<8)return SONGS.early;if(w<16)return[...SONGS.mid,...SONGS.early];return[...SONGS.late,...SONGS.mid,...SONGS.early]}
+// Spielzeug und Alltagsdinge je Phase (Index wie JOURNEY_PHASES): [Name, ein Satz], dazu ein Sicherheitstipp
+const PHASE_TOYS=[
+  {toys:[["Kontrastkarten", "Kräftige Muster in etwa 30 Zentimetern Abstand. So weit sieht __BABY__ in den ersten Wochen am besten."], ["Spieluhr", "Eine ruhige Melodie vor dem Schlafen. Immer dieselbe wird zum vertrauten Zeichen."], ["Spielbogen", "Ab etwa 6 Wochen: etwas zum Anschauen über der Krabbeldecke, später zum Anstupsen."], ["Tragetuch oder Trage", "Nähe, Bewegung und dein Herzschlag. Für viele Babys das schönste Spielzeug überhaupt."], ["Weiche Rassel", "Leicht und leise. Erst schaut __BABY__ nur, bald wird danach gegriffen."]],ev:[["Dein Gesicht", "Nichts ist spannender: lächeln, Grimassen ziehen, Zunge zeigen."], ["Bunter Waschlappen", "Langsam vor den Augen hin und her bewegen."], ["Backpapier", "Raschelt herrlich, wenn du es neben __BABY__ knisterst."], ["Spiegel", "Ein bruchsicherer Spiegel neben der Krabbeldecke."]],safe:"Im Bett liegt nichts außer __BABY__. Bänder und Schnüre gehören nicht in Reichweite."},
+  {toys:[["Greifring", "Leicht und mit einer Hand zu fassen. Gut zum Wechseln von einer Hand in die andere."], ["Beißring", "Kühlt beim Zahnen, wenn er im Kühlschrank lag. Nie ins Gefrierfach legen."], ["Rassel", "Schütteln und hören, was passiert. So wird Ursache und Wirkung greifbar."], ["Spielbogen", "Jetzt wird gegriffen und gezogen. Gut befestigen."], ["Fühlbuch", "Weiche Seiten mit verschiedenen Stoffen zum Tasten, Knistern und Kauen."], ["Krabbeldecke", "Viel Zeit auf Bauch und Rücken. Freie Bewegung ist besser als lange in der Wippe."]],ev:[["Holzlöffel", "Fühlt sich anders an als Plastik und liegt gut in der Hand."], ["Waschlappen", "Weich, nass, kühl: Jeder fühlt sich anders an."], ["Kleiner Spiegel", "„Wer ist das?“ Lachen mit dem eigenen Spiegelbild."], ["Leere Küchenrolle", "Zum Durchschauen und Hineinsprechen."]],safe:"Jetzt wandert alles in den Mund. Was durch eine leere Klopapierrolle passt, ist zu klein zum Spielen."},
+  {toys:[["Stapelbecher", "Stapeln, ineinanderstecken, in der Badewanne mit Wasser füllen und ausgießen."], ["Weicher Ball", "Rollt langsam weg und lockt zum Robben und Krabbeln."], ["Knistertuch", "Raschelt, ist leicht und perfekt für Kuckuck."], ["Klappenbuch", "Hinter jeder Klappe versteckt sich etwas. Passt perfekt zum Kuckuckspielen."], ["Etwas zum Klopfen", "Zwei Holzklötze oder eine kleine Trommel. Krach machen ist jetzt das Größte."], ["Badespielzeug", "Becher, Gießkanne und Schwimmtiere für die Wanne."]],ev:[["Topf und Holzlöffel", "Das erste Schlagzeug."], ["Schüssel und Becher", "Füllen, ausleeren, wieder füllen."], ["Tücher", "Zum Verstecken und Wiederfinden."], ["Leere Schachtel", "Ausräumen, hineinschauen, einräumen."]],safe:"__BABY__ wird mobil. Kleinteile vom Boden räumen und Steckdosen sichern."},
+  {toys:[["Holzklötze", "Aufeinanderlegen, umwerfen und in eine Dose räumen."], ["Pappbilderbuch", "Feste Seiten, die __BABY__ selbst umblättern kann."], ["Steckbox", "Formen einwerfen und staunen, dass sie verschwinden."], ["Ball", "Rollen, werfen, hinterherkrabbeln."], ["Musikinstrumente", "Rassel, Glöckchen, kleine Trommel. Laut und leise ausprobieren."], ["Schiebewagen", "Stabil und schwer genug, dass er nicht wegrollt. Keine Lauflernhilfe zum Hineinsetzen, die gilt als Unfallrisiko."]],ev:[["Dose mit Deckel", "Auf, zu, rein, raus."], ["Kochlöffel und Schneebesen", "Zum Rühren und Klopfen."], ["Kissen", "Zum Hinaufklettern und Draufplumpsen."], ["Kiste mit Socken", "Ausräumen macht Spaß, und Einräumen bald auch."]],safe:"Jetzt geht es nach oben: schwere Möbel an der Wand befestigen und Treppen mit einem Gitter sichern."},
+  {toys:[["Stapelbecher", "Jetzt werden die Becher gezielt gegriffen und selbst aufeinandergestapelt. Umwerfen gehört dazu."], ["Bauklötze", "Größere Klötze aus Holz oder Stoff zum Bauen und Umwerfen."], ["Puppe oder Teddy", "Füttern, zudecken, baden: das erste Rollenspiel."], ["Perlenlabyrinth", "Holzperlen über die Drähte schieben. Das übt Hände und Augen gemeinsam."], ["Eimer und Schaufel", "Im Sandkasten oder in der Badewanne füllen und ausleeren."], ["Tierbilderbuch", "Zeigen, benennen, Tierstimmen machen."]],ev:[["Holzlöffel und Topf", "Kochen wie die Großen."], ["Wäschekorb", "Rein, raus, drinsitzen."], ["Schüsseln", "Zum Sortieren nach Farben."], ["Großer Karton", "Wird zum Haus, zum Auto oder zum Tunnel."]],safe:"Alles wird erreichbar: Putzmittel und Medikamente hoch oben und verschlossen aufbewahren."},
+  {toys:[["Rutschauto", "Mit den Füßen anschieben und lenken lernen."], ["Dicke Wachsmaler", "Liegen gut in der Faust. Ein großes Blatt auf dem Boden festkleben."], ["Spielküche und Geschirr", "Kochen, servieren, abwaschen: Rollenspiel wie bei den Großen."], ["Große Klemmbausteine", "Zusammenstecken, auseinanderziehen, Türme bauen. Die großen Steine passen nicht in den Mund."], ["Holzpuzzle mit Knöpfen", "Drei bis fünf große Teile mit Griffen."], ["Ball zum Kicken", "Groß und weich, für drinnen und draußen."]],ev:[["Kochtöpfe mit Deckeln", "Den passenden Deckel finden."], ["Kartons", "Zum Stapeln und Hineinsetzen."], ["Kehrschaufel und Besen", "Helfen macht stolz."], ["Kleiner Rucksack", "Selbst etwas tragen, wie die Großen."]],safe:"Knopfbatterien und Magnete sicher wegräumen. Verschluckt sind sie besonders gefährlich, dann sofort ärztliche Hilfe holen."}
+];
+function getActs(){return PHASE_TOYS[curPhaseIndex()]||PHASE_TOYS[0]}
 
 // ════════════════ HEADER GRADIENT ════════════════════════
 function updateHdrGrad(){
@@ -3863,7 +3903,15 @@ function sanitizeState(raw){
     ms:asObj(src.ms),
     naps:sanitizeNaps(src.naps),
     activeNap:(src.activeNap&&validIso(src.activeNap.start))?{start:new Date(src.activeNap.start).toISOString(),type:src.activeNap.type==='night'?'night':'nap'}:null,
-    evRanks:asObj(src.evRanks),
+    evRanks:{},
+    ...(()=>{ // Spielideen 2.23/2.24: ausprobiert und Lieblinge; alte Markierungen (evRanks) werden zu Lieblingen, alte Titel umbenannt
+      const R={"Kissen-Landschaft": "Kissenlandschaft", "Winke-winke": "Winke, winke", "Küchen-Konzert": "Küchenkonzert", "Socken-Handpuppe": "Sockenhandpuppe", "Sofa-Wanderung": "Sofawanderung", "Nachmach-Spiel": "Nachmachspiel", "Ausräum-Dose": "Ausräumdose", "Ball-Kick": "Ball kicken", "Benenn-Spaziergang": "Benennspaziergang", "Bücherei-Besuch": "Besuch in der Bücherei", "Baby-Café-Besuch": "Babytreff", "Fingerfarben-Kunstwerk": "Malen mit Joghurt", "Greifring-Tausch": "Greifringtausch", "Herbst-Basteln": "Herbstbasteln", "Laute-Echo": "Lautecho", "Natur-Texturen erkunden": "Naturschätze", "Selber-Ecke": "Ecke zum Selbermachen", "Spiegel-Hallo": "Hallo im Spiegel", "Teddy-Picknick": "Teddy Picknick", "Teddypicknick": "Teddy Picknick", "Silbenpingpong": "Silben-Ping-Pong", "Schwarzweißkarten": "Schwarz-Weiß-Karten", "Wasserspaß zuhause": "Becher in der Badewanne", "Fingerfarbenkunstwerk": "Malen mit Joghurt", "Naturtexturen erkunden": "Naturschätze", "Besuch im Babycafé": "Babytreff", "Tierstimmen-Buch": "Tierstimmenbuch", "Tuch-Kuckuck": "Kuckuck mit dem Tuch", "Spiegel-Entdeckung": "Hallo im Spiegel"},nm=t=>R[t]||t,day=/^\d{4}-\d{2}-\d{2}$/;
+      const tried=Object.fromEntries(Object.entries(asObj(src.ideaTried)).filter(([,v])=>day.test(v)).map(([k,v])=>[nm(k),v]));
+      const fav=Object.fromEntries(Object.entries(asObj(src.ideaFav)).filter(([,v])=>v===true).map(([k])=>[nm(k),true]));
+      // Lieblinge werden seit 2.25 nicht mehr angezeigt, bleiben aber gespeichert. Alte Markierungen gelten nicht als ausprobiert.
+      Object.entries(asObj(src.evRanks)).forEach(([k,v])=>{if(typeof v==='number'&&v>0)fav[nm(k)]=true});
+      return{ideaTried:tried,ideaFav:fav};
+    })(),
     avatarUrl:'',
     avatar:(typeof src.avatar==='string'&&src.avatar.startsWith('data:image/'))?src.avatar:(typeof src.avatarUrl==='string'&&src.avatarUrl.startsWith('data:image/')?src.avatarUrl:''),
     icalUrl:typeof src.icalUrl==='string'?src.icalUrl:'',
@@ -4480,6 +4528,7 @@ function renderBirthdayCard(){
   const pick=prefer.map(id=>fest.find(r=>r.id===id)).filter(Boolean).concat(fest.filter(r=>!prefer.includes(r.id))).slice(0,3);
   const bday=new Date(BIRTH);bday.setFullYear(bday.getFullYear()+1);bday.setHours(0,0,0,0);
   const days=Math.round((bday-startOfToday())/864e5);
+  if(days<-7)return''; // nach dem Geburtstag nur noch eine Woche
   const dateTxt=bday.toLocaleDateString('de-DE',{day:'numeric',month:'long'});
   const name=getBabyName();
   const kicker=days>1?`Am ${dateTxt}, in ${days} Tagen`:days===1?`Morgen, am ${dateTxt}`:days===0?'Heute':`Am ${dateTxt}`;
@@ -4772,11 +4821,10 @@ function closeModal(){const m=document.getElementById('modal');const was=m.datas
 
 // ════════════════ SPIELIDEEN ═════════════════════════════
 function refreshEvents(){if((curTab===4&&subPage==='activities')||(curTab===3&&_devTab==='ideas'))render({preserveScroll:true})}
-function rankEv(t,d){tapFeedback();const cur=S.evRanks[t]||0;let msg;
-  if(d>0){S.evRanks[t]=cur>0?0:1;msg=cur>0?'Markierung entfernt.':'Gemerkt. Diese Idee steht jetzt weiter oben.'}
-  else{S.evRanks[t]=-3;msg='Idee ausgeblendet.'}
-  dbSave();refreshEvents();showToast(msg)} // Hinweis nach dem Neuzeichnen, sonst wird er gleich wieder entfernt
-function showHiddenIdeas(){tapFeedback();Object.keys(S.evRanks).forEach(k=>{if(S.evRanks[k]<=-3)delete S.evRanks[k]});dbSave();refreshEvents()}
+function ideaTried(t){return !!S.ideaTried?.[t]}
+function toggleIdeaTried(t){tapFeedback();if(!S.ideaTried)S.ideaTried={};
+  if(S.ideaTried[t])delete S.ideaTried[t];else S.ideaTried[t]=new Date().toISOString().slice(0,10);
+  dbSave();refreshEvents()}
 
 // ════════════════ ICAL ════════════════════════════════════
 
@@ -6258,6 +6306,7 @@ function renderPhaseView(){
       <button type="button" class="btn btn-wrap phase-btn" onclick="selectPhase(${cur})">Zurück zu eurer Phase</button>`;
   }else{
     h+=`<div class="card"><h3 class="phase-h">Spielideen für diese Phase</h3>${ph.ideas.map(renderPhaseIdea).join('')}
+      ${sel===cur?`<button type="button" class="btn btn-wrap phase-btn" onclick="openDevIdeas()">Alle ${phaseIdeas(sel).length} Spielideen ansehen</button>`:''}
       <button type="button" class="btn-ghost btn-wrap phase-btn" onclick="openPhaseMilestones(${sel})">Zu den Meilensteinen dieser Phase</button>
       ${past?`<button type="button" class="btn btn-wrap phase-btn" onclick="selectPhase(${cur})">Zurück zu eurer Phase</button>`:''}
     </div>`;
@@ -6271,8 +6320,9 @@ function openPhaseMilestones(i){
 }
 function openPhaseView(){_devTab='phase';_phaseSel=null;go(3)}
 function renderPhaseHomeCard(){
-  const ph=JOURNEY_PHASES[curPhaseIndex()];
-  const idea=ph.ideas[Math.floor(Date.now()/864e5)%ph.ideas.length];
+  const ph=JOURNEY_PHASES[curPhaseIndex()],all=phaseIdeas(curPhaseIndex());
+  const pool=all.filter(i=>!ideaTried(i.title)),src=pool.length?pool:all;
+  const idea=src[Math.floor(Date.now()/864e5)%src.length];
   return`<div class="card">
     <div class="ct"><div class="ct-left">${iconInline('sprout')} Eure Phase</div></div>
     <div class="phase-mini"><div class="phase-range">${ph.range}</div><div class="phase-mini-title">${escHtml(ph.name)}</div><p>${resolveBaby(escHtml(ph.intro))}</p></div>
@@ -6283,7 +6333,7 @@ function renderPhaseHomeCard(){
 
 let _devTab='phase';
 function setDevTab(t){_devTab=['milestones','ideas'].includes(t)?t:'phase';tapFeedback();render();}
-function openDevIdeas(){_devTab='ideas';subPage=null;goTab(3)}
+function openDevIdeas(){tapFeedback();_devTab='ideas';subPage=null;if(curTab===3)render();else goTab(3);try{scrollCntTo(0)}catch(e){}}
 function renderEntwicklung(){
   return `
   <div class="card dev-toggle-card">
@@ -6296,58 +6346,50 @@ function renderEntwicklung(){
   ${_devTab==='milestones'?renderMilestonesInner():_devTab==='ideas'?renderActivities(true):renderPhaseView()}`;
 }
 
-const IDEA_CATS={'Bücherei-Besuch':'sprache','Spaziergang im Park':'kognitiv','Wasserspaß zuhause':'kognitiv','Fingerfarben-Kunstwerk':'kognitiv','Küchen-Konzert':'kognitiv','Spiegel-Entdeckung':'sozial','Tuch-Kuckuck':'kognitiv','Natur-Texturen erkunden':'kognitiv','Seifenblasen':'kognitiv','Socken-Handpuppe':'sprache','Herbst-Basteln':'motorik','Baby-Café-Besuch':'sozial'};
-// Gemeinsamer Ideen-Katalog: Spielideen der Phasen + allgemeine Alltagsideen (Alter in korrigierten Wochen)
-function ideaCatalog(){
-  const list=[];
-  JOURNEY_PHASES.forEach(p=>p.ideas.forEach(i=>list.push({...i,age:[p.wFrom,p.wTo]})));
-  IDEAS.forEach(i=>list.push({...i,cat:IDEA_CATS[i.title]||'kognitiv'}));
-  return list;
+// Alle Ideen einer Phase: Kernideen und weitere Ideen, nach Bereichen gemischt
+function phaseIdeas(pi){
+  const ph=JOURNEY_PHASES[pi];if(!ph)return[];
+  const all=[...ph.ideas,...(PLAY_IDEAS[pi]||[])],out=[];
+  const by=DEV_AREA_ORDER.map(c=>all.filter(i=>i.cat===c));
+  for(let r=0;by.some(l=>l[r]);r++)by.forEach(l=>{if(l[r])out.push(l[r])});
+  return out;
 }
-let _ideaFilter='alle';
-function setIdeaFilter(f){tapFeedback();_ideaFilter=f;render({preserveScroll:true})}
-function renderIdeasCard(){
-  const aw=Math.max(0,corrW());
-  const relevant=ideaCatalog().filter(i=>aw>=i.age[0]&&aw<=i.age[1]&&(_ideaFilter==='alle'||i.cat===_ideaFilter)).sort((a,b)=>(S.evRanks[b.title]||0)-(S.evRanks[a.title]||0));
-  const chips=['alle',...DEV_AREA_ORDER].map(k=>`<button type="button" class="idea-chip${_ideaFilter===k?' on':''}" aria-pressed="${_ideaFilter===k}" onclick="setIdeaFilter('${k}')">${k==='alle'?'Alle':DEV_AREAS[k]}</button>`).join('');
-  return`<div class="card"><div class="ct"><div class="ct-left">${iconInline('sparkles')} Spielideen passend zum Alter</div></div>
-    <div class="idea-chips" role="group" aria-label="Nach Bereich filtern">${chips}</div>
-    <div style="font-size:12px;color:var(--color-text-body);margin-bottom:var(--space-2)">${icon('heart','icon-xs')} merken · ${icon('x','icon-xs')} ausblenden</div>
-    ${relevant.length?'':`<div style="font-size:13px;color:var(--text-l)">Für diesen Bereich gibt es gerade keine Idee.</div>`}
-    ${relevant.map(idea=>{
-      const rank=S.evRanks[idea.title]||0,hidden=rank<=-3;if(hidden)return'';
-      const arg=escHtml(JSON.stringify(idea.title));
-      return`<div class="idea-card${rank>0?' fav':''}">
-        <div class="er-wrap">
-          <div style="flex:1">
-            <div style="display:flex;gap:var(--space-1);align-items:center;flex-wrap:wrap;margin-bottom:var(--space-1)"><span style="font-weight:600;font-size:14px;color:var(--color-text-heading);font-family:var(--font-ui)">${escHtml(idea.title)}</span>${areaPill(idea.cat)}</div>
-            <div style="font-size:13px;color:var(--color-text-body);line-height:1.6">${resolveBaby(escHtml(idea.text))}</div>
-          </div>
-          <div class="ev-rank">
-            <button type="button" class="${rank>0?'on':''}" onclick="rankEv(${arg},1)" aria-pressed="${rank>0}" aria-label="Idee merken">${icon('heart','icon-sm')}</button>
-            <button type="button" onclick="rankEv(${arg},-1)" aria-label="Diese Idee ausblenden">${icon('x','icon-sm')}</button>
-          </div>
-        </div>
-      </div>`;
-    }).join('')}
-    ${(()=>{const n=relevant.filter(i=>(S.evRanks[i.title]||0)<=-3).length;return n?`<button type="button" class="link-btn" style="padding:var(--space-1) 0 0" onclick="showHiddenIdeas()">${fmtCount(n,'ausgeblendete Idee','ausgeblendete Ideen')} wieder zeigen</button>`:''})()}
+function ideaCatalog(){const list=[];JOURNEY_PHASES.forEach((p,pi)=>phaseIdeas(pi).forEach(i=>list.push({...i,phase:pi})));return list}
+let _songsOpen=false,_toysOpen=false;
+function toggleSongs(){tapFeedback();_songsOpen=!_songsOpen;render({preserveScroll:true})}
+function toggleToys(){tapFeedback();_toysOpen=!_toysOpen;render({preserveScroll:true})}
+function renderIdeaRow(idea){
+  const tried=ideaTried(idea.title),arg=escHtml(JSON.stringify(idea.title)),t=escHtml(idea.title);
+  return`<div class="idea-row${tried?' done':''}">
+    <button type="button" class="idea-chk${tried?' on':''}" aria-pressed="${tried}" aria-label="${tried?'Nicht mehr als ausprobiert markieren':'Als ausprobiert markieren'}: ${t}" onclick="toggleIdeaTried(${arg})"><span class="idea-box">${tried?icon('check'):''}</span></button>
+    <div class="idea-main"><div class="idea-head"><span class="idea-t">${t}</span>${DEV_AREAS[idea.cat]?`<span class="cat-tag cat-${idea.cat}">${DEV_AREAS[idea.cat]}</span>`:''}</div>
+      <div class="idea-d">${resolveBaby(escHtml(idea.text))}</div></div>
   </div>`;
 }
+function renderIdeasCard(){
+  const pi=curPhaseIndex(),ph=JOURNEY_PHASES[pi],ideas=phaseIdeas(pi),nTried=ideas.filter(i=>ideaTried(i.title)).length;
+  return`<div class="card idea-card-v2"><div class="ct"><div class="ct-left">${iconInline('sparkles')} Spielideen für ${escHtml(ph.range)}</div><span class="pill p-sage" aria-label="${nTried} von ${ideas.length} ausprobiert">${nTried}/${ideas.length}</span></div>
+    <p class="idea-intro">Hake ab, was ihr schon ausprobiert habt.</p>
+    <div class="idea-list">${ideas.map(renderIdeaRow).join('')}</div>
+  </div>`;
+}
+function toyLine([n,d]){return`<div class="toy-line"><b>${escHtml(n)}:</b> ${resolveBaby(escHtml(d))}</div>`}
+function listDe(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' und '+a[a.length-1]}
+function playCardHead(ic,cls,title,sub,open,fn){
+  return`<button type="button" class="play-head" aria-expanded="${open}" onclick="${fn}()"><span class="play-icon ${cls}">${icon(ic)}</span><span class="play-txt"><span class="play-title">${title}</span><span class="play-sub">${sub}</span></span>${icon('chevron-right','idea-chev')}</button>`;
+}
+function songItem(x){
+  const parts=resolveBaby(x.text).split('\n\n'),tip=parts.length>1?parts.pop():'';
+  return`<div class="song-item"><div class="song-head"><span class="song-name">${x.title}</span><span class="song-kind">${x.type}</span></div><div class="song-lines">${parts.join('\n\n')}</div>${tip?`<div class="song-tip">${tip}</div>`:''}</div>`;
+}
 function renderActivities(noBack){
-  const a=getActs(),sl=getSongs();
-  return (noBack?'':bb())+`
-  <div class="card-grad" style="background:linear-gradient(135deg,var(--rose-ll),#faedf8)">
-    <div class="ct"><div class="ct-left">${iconInline('music')} Lieder für ${getBabyName()}</div></div>
-    ${sl.map(s=>`<div class="song-block"><div class="song-title">${s.title}</div><div class="song-type">${s.type}</div><div class="song-text">${resolveBaby(s.text)}</div></div>`).join('')}
-  </div>
-  <div class="card"><div class="ct">Spielzeug & Anregungen</div>
-    ${a.toys.map(t=>`<span class="tag">${t}</span>`).join('')}
-    <hr class="div"/>
-    <div style="font-size:13px;font-weight:600;color:var(--color-text-heading);margin-bottom:var(--space-1);font-family:var(--font-ui)">Alltagsgegenstände:</div>
-    ${a.ev.map(e=>`<div style="font-size:13px;padding:var(--space-1) 0">${e}</div>`).join('')}
-    <hr class="div"/>
-    ${a.play.map(p=>`<div style="display:flex;align-items:center;gap:var(--space-1);padding:var(--space-1) 0;border-bottom:1px solid var(--rose-ll);font-size:14px"><span>•</span>${p}</div>`).join('')}
-  </div>`+renderIdeasCard();
+  const a=getActs(),sl=getSongs(),ph=JOURNEY_PHASES[curPhaseIndex()];
+  const toySub=escHtml([a.toys[0][0],a.toys[1][0],a.ev[0][0]].join(', '))+' und mehr';
+  return (noBack?'':bb())+renderIdeasCard()+`
+  <div class="card play-card">${playCardHead('music','play-icon-song','Lieder und Reime',`${fmtCount(sl.length,'Lied','Lieder')} zum Mitsingen`,_songsOpen,'toggleSongs')}
+    ${_songsOpen?`<div class="play-body">${sl.map(songItem).join('')}</div>`:''}</div>
+  <div class="card play-card">${playCardHead('blocks','','Spielzeug für '+escHtml(ph.range),toySub,_toysOpen,'toggleToys')}
+    ${_toysOpen?`<div class="play-body"><div class="play-more-h">Spielzeug, das jetzt passt</div>${a.toys.map(toyLine).join('')}<div class="play-more-h">Aus dem Alltag</div>${a.ev.map(toyLine).join('')}<div class="tip-compact" style="margin:var(--space-2) 0 0"><span class="sr-only">Tipp: </span><b>Gut zu wissen:</b> ${resolveBaby(escHtml(a.safe))}</div></div>`:''}</div>`;
 }
 
 function renderNotes(){
@@ -7305,7 +7347,7 @@ if(typeof window!=='undefined'){
     openBeikostNitratePop,closeBeikostNitratePop,
     openBeikostTriedPop,closeBeikostTriedPop,confirmBeikostTried,
     markRecipeCooked,toggleRecipeExpand,
-    toggleWN,rankEv,showHiddenIdeas,momentSetFood,setPortionAdults,openFamFromHome,openKitaFromHome,setMsDate,setMsDateValue,editMsDate,toggleFamStep,hideFam,openBirthdayCelebration,closeBirthdayCelebration,openVorsorge,vsSetTermin,vsAddQ,vsDelQ,vsDone,vsUndone,_vsOpenFromHome,setKitaStart,toggleKitaCheck,kitaEdit,kitaSave,kitaRemove,ackFamRules,toggleFamRules,openFootMeasure,footInput,setStatsConsent,ackSafety,toggleSafety,openDevIdeas,setLegalTab,openLegal,setRoomTemp,openMomentSheet,momentToggleName,momentTogglePhoto,momentPhotoChosen,momentShare,momentSave,toggleMomentsNotify,checkMoments,openSeasonCollection,hideSeasonCard,toggleBkStart,hideBkStart,rfResetSheet,rfToggle,rfToggleCompatible,toggleForHanna,rfReset,rfApplyTag,openFestCollection,openFilterSheet,closeHannaHint,openHannaPrefs,saveHannaPrefs,hpSetDiet,hpToggleAvoid,hpToggleAge,startNap,endNap,toggleSleepNoise,openNapEditor,saveNap,deleteNap,setIdeaFilter,toggleStats,setBkStartMode,toggleReadinessSign,startBeikost,openProfileEdit,peSelectPronoun,saveProfileEdit,toggleMeasureAll,askDeleteMeasure,deleteMeasure,startImport,onBackupFile,confirmImport,
+    toggleWN,toggleIdeaTried,toggleSongs,toggleToys,momentSetFood,setPortionAdults,openFamFromHome,openKitaFromHome,setMsDate,setMsDateValue,editMsDate,toggleFamStep,hideFam,openBirthdayCelebration,closeBirthdayCelebration,openVorsorge,vsSetTermin,vsAddQ,vsDelQ,vsDone,vsUndone,_vsOpenFromHome,setKitaStart,toggleKitaCheck,kitaEdit,kitaSave,kitaRemove,ackFamRules,toggleFamRules,openFootMeasure,footInput,setStatsConsent,ackSafety,toggleSafety,openDevIdeas,setLegalTab,openLegal,setRoomTemp,openMomentSheet,momentToggleName,momentTogglePhoto,momentPhotoChosen,momentShare,momentSave,toggleMomentsNotify,checkMoments,openSeasonCollection,hideSeasonCard,toggleBkStart,hideBkStart,rfResetSheet,rfToggle,rfToggleCompatible,toggleForHanna,rfReset,rfApplyTag,openFestCollection,openFilterSheet,closeHannaHint,openHannaPrefs,saveHannaPrefs,hpSetDiet,hpToggleAvoid,hpToggleAge,startNap,endNap,toggleSleepNoise,openNapEditor,saveNap,deleteNap,toggleStats,setBkStartMode,toggleReadinessSign,startBeikost,openProfileEdit,peSelectPronoun,saveProfileEdit,toggleMeasureAll,askDeleteMeasure,deleteMeasure,startImport,onBackupFile,confirmImport,
     setToothStatus,saveToothDate,openToothMenu,toggleMs,setDevTab,selectPhase,openPhaseMilestones,openPhaseView,resetOutfitLocation,
     addNote,delNote,saveWeight,saveHeight,exportData,
     openSupportLink,dismissSaveWarning,
