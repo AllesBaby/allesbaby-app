@@ -46,6 +46,8 @@
   --accent:oklch(0.93 0.04 60);
   --blossom:oklch(0.95 0.035 350);
   --blossom-foreground:oklch(0.36 0.06 350);
+  --blossom-icon:oklch(0.6 0.1 350);      /* Symbole auf Blossom, so hell wie --primary (2.27) */
+  --blossom-text:oklch(0.5 0.08 350);     /* weiche Schrift auf Blossom, Kontrast 5,4 zu 1 (2.27) */
   --warm:oklch(0.92 0.05 70);
   --warm-foreground:oklch(0.38 0.06 30);
   --warning:oklch(0.72 0.11 70);        /* nur Status/Warnung, nie Aktionsfarbe */
@@ -598,6 +600,9 @@ html,body{background:oklch(0.985 0.008 60)}
 .bk-search-field{position:relative;display:flex;align-items:center}
 .bk-search-input{width:100%;border:1.5px solid oklch(0.6 0.12 300 / .24);border-radius:var(--radius-md);padding:var(--space-2) var(--space-2);font-size:14px;font-family:var(--font-ui);background:rgba(255,255,255,.95);outline:none;color:var(--color-text-heading);box-shadow:inset 0 1px 2px oklch(0.6 0.12 300 / .04)}
 .bk-search-field .bk-search-input{padding-right:44px}
+/* 2.30: ruhigeres Suchfeld, 44px, feiner Rand, Lupe */
+#bk-recipe-search{min-height:44px;box-sizing:border-box;padding:11px 44px 11px 40px;border:1px solid oklch(0.6 0.12 300 / .16);box-shadow:none}
+.bk-search-ic{position:absolute;left:14px;display:flex;color:var(--muted-foreground);pointer-events:none}.bk-search-ic .icon{width:17px;height:17px}
 .bk-search-input:focus{border-color:var(--color-accent);box-shadow:0 0 0 3px oklch(0.6 0.12 300 / .14)}
 .bk-search-clear{position:absolute;right:7px;width:30px;height:30px;border:none;border-radius:50%;background:oklch(0.6 0.12 300 / .16);color:var(--color-text-heading);font-size:13px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .var(--transition-soft),background .var(--transition-soft)}
 .bk-search-clear:active{transform:scale(.98);background:oklch(0.6 0.12 300 / .28)}
@@ -1406,10 +1411,19 @@ input[type="date"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date
 .rf-more{display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 13px;border:none;border-radius:999px;background:var(--secondary);font-family:var(--font-ui);font-size:13px;font-weight:600;color:var(--color-text-heading);cursor:pointer}
 .rf-badge{min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--color-primary);color:#fff;font-size:11px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}
 .rf-colls-l{font-size:12px;font-weight:600;color:var(--text-l);margin-top:4px}
-.rf-colls{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.rf-colls{display:flex;gap:10px;overflow-x:auto;padding:4px;margin:-4px;scrollbar-width:none}
+.rf-coll{position:relative}
+/* Kurze Listen (zum Beispiel Kochbuch) sollen die Sammlungsreihe beim Wählen nicht nach unten ziehen */
+#bk-recipe-list{min-height:calc(var(--app-h,100vh) - 220px)}
+.rf-coll.on{box-shadow:0 0 0 2px var(--background),0 0 0 4px var(--primary)}
+.rf-coll-xi{position:absolute;right:8px;top:8px;width:28px;height:28px;border-radius:50%;background:#fff;color:var(--primary);display:flex;align-items:center;justify-content:center}.rf-coll-xi .icon{width:15px;height:15px}
+.rf-coll-xmas .rf-coll-xi{background:rgba(255,255,255,.18);color:#fff}
+.rf-coll.on .rf-coll-t{padding-right:28px}
 .rf-colls::-webkit-scrollbar{display:none}
 .rf-coll{flex-shrink:0;width:150px;text-align:left;padding:14px;border:none;border-radius:18px;font-family:var(--font-ui);cursor:pointer;color:var(--color-text-heading);display:flex;flex-direction:column;gap:4px}
 .rf-coll-0{background:linear-gradient(135deg,#f6e3cf,#fbeee3)}.rf-coll-1{background:linear-gradient(135deg,#efe6f8,#f9e9ef)}.rf-coll-2{background:linear-gradient(135deg,#e6f0e8,#f1f6ef)}.rf-coll-3{background:linear-gradient(135deg,#f9e2ea,#fbeef2)}
+.rf-coll-book{background:linear-gradient(135deg,oklch(0.965 0.02 350),oklch(0.975 0.014 320))}
+.rf-coll-bookc{display:flex;align-items:center;gap:4px}.rf-coll-bookc .icon{width:14px;height:14px;stroke-width:2;color:var(--blossom-icon)}
 .rf-coll-t{font-weight:700;font-size:14px;line-height:1.3}.rf-coll-c{font-size:12px;color:var(--color-text-body)}
 .rf-summary{font-size:13px;line-height:1.5;color:var(--color-text-body)}.rf-summary b{color:var(--color-text-heading)}
 .rf-sec{padding:14px 0;border-top:1px solid var(--rose-ll)}.rf-sec.first{border-top:none}
@@ -1446,6 +1460,59 @@ input[type="date"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date
 .rec-actions{position:sticky;bottom:0;display:flex;align-items:center;gap:12px;margin:var(--space-2) calc(-1*var(--space-2)) calc(-1*var(--space-2));padding:12px var(--space-2);background:rgba(255,255,255,.97);border-top:1px solid var(--rose-ll)}
 .rec-actions-l{flex:1;font-size:12px;line-height:1.4;color:var(--text-l)}.rec-actions-l b{color:var(--color-text-heading);font-size:13px}
 .rec-actions .btn{flex:2;min-height:48px}
+.rec-cook-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:var(--space-1)}
+.rec-cook-btn .icon{width:18px;height:18px;color:var(--primary)}
+.rec-badge-wrap{position:relative;flex-shrink:0;display:flex}
+.book-plaque{position:absolute;right:-4px;bottom:-4px;width:26px;height:26px;box-sizing:border-box;border-radius:50%;background:var(--blossom);border:2px solid var(--card);color:var(--blossom-icon);display:flex;align-items:center;justify-content:center}
+.book-plaque .icon{width:15px;height:15px;stroke-width:2}
+.cooked-pot{display:inline-flex;flex-shrink:0;margin-left:var(--space-1);color:var(--primary)}.cooked-pot .icon{width:16px;height:16px}
+.rec-cooked .icon{width:14px;height:14px;flex-shrink:0}
+.book-chip{margin:0}
+/* Geöffnetes Rezept 2.29 */
+.rec-sec{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.rec-sec-r{font-size:13px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted-foreground);text-align:right}
+.ing-table{display:grid;grid-template-columns:minmax(56px,max-content) 1fr;column-gap:14px;font-size:14px;line-height:1.45;color:var(--color-text-body)}
+.ing-row{display:contents}
+.ing-row>span{padding:7px 0;border-bottom:1px solid var(--secondary)}
+.ing-row:last-child>span{border-bottom:none}
+.ing-amt{font-weight:600;color:var(--color-text-heading);white-space:nowrap}
+.ing-name{min-width:0}
+.ing-extra{color:var(--muted-foreground)}.ing-extra::before{content:', '}
+.rec-list2{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.6;color:var(--color-text-body)}
+.rec-list2 li{position:relative;padding-left:15px}
+.rec-list2 li::before{content:'';position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--muted-foreground)}
+.rec-list2 b{color:var(--color-text-heading)}
+.rec-total{font-size:13px;line-height:1.5;color:var(--muted-foreground);margin:0 0 12px}
+.rec-end{margin-top:var(--space-3);padding-top:20px;border-top:1px solid var(--secondary)}
+.rec-end .rec-cook-btn{width:100%;min-height:50px}
+.rec-last{font-size:12.5px;color:var(--muted-foreground);text-align:center;margin-top:8px}
+/* 2.30: Abschluss mittig, ohne Fläche und ohne Linie. Die Kochbuchzeile hat 44px Tippfläche, der Ausgleich unten hält den sichtbaren Abstand oben und unten gleich */
+.rec-endbox{margin-top:25px;text-align:center}
+.rec-endbox .rec-end{border-top:none;padding-top:0;margin-top:0}
+.rec-endbox .rec-cook-btn{min-height:48px}
+.rec-endbox .rec-last{margin-top:10px}
+.rec-endbox .rec-book{justify-content:center;margin:2px 0 -10px;row-gap:0}
+.rec-endbox .rec-end+.rec-book{margin-top:-2px}
+@media (max-width:374px){.rec-endbox .rec-book{column-gap:6px}}
+.rec-book{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-height:44px;margin-top:8px;font-size:14px;color:var(--color-text-body)}
+.rec-book>.icon{width:18px;height:18px;color:var(--blossom-icon);flex-shrink:0}
+.rec-book-add{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 2px;border:none;background:none;font:inherit;font-weight:600;color:var(--blossom-text);cursor:pointer}
+.rec-book-add .icon{width:18px;height:18px;color:var(--blossom-icon)}
+.rec-book-rm{min-height:44px;padding:0 4px;border:none;background:none;font-family:var(--font-ui);font-size:13px;font-weight:600;color:var(--muted-foreground);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.toast-undo{pointer-events:auto;padding:8px 8px 8px 20px;animation:toastIn var(--transition-soft),toastOut 240ms ease 4.7s forwards}
+.toast-undo{width:calc(100vw - 32px);gap:8px}
+.toast-undo .toast-t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
+.toast-undo-btn{flex-shrink:0;min-height:40px;padding:0 10px;border:none;background:none;font-family:var(--font-ui);font-size:13px;font-weight:600;color:var(--primary-deep);cursor:pointer}
+.rec-top{display:flex;margin:0 0 var(--space-2)}
+.rec-meta{display:flex;flex-direction:column;gap:4px;margin:0 0 var(--space-2)}
+.rec-meta>div{display:flex;align-items:flex-start;gap:var(--space-1);font-size:13px;line-height:1.5;color:var(--color-text-body)}.rec-meta .icon{width:16px;height:16px;flex-shrink:0;margin-top:2px;color:var(--primary)}
+.recipe-status{white-space:nowrap}
+/* 2.28: Zeit und Kochtopf als erste Zeile über dem Titel, der Topf steht in jeder Karte an derselben Stelle */
+.rec-sub.rec-topline{margin:0 0 6px;line-height:1.2}.rec-topline .recipe-status{font-size:12.5px}
+.rec-hdr .rec-title{line-height:1.25}
+.rec-hdr .rc-tags{margin-top:10px}
+.book-chip .icon{width:16px;height:16px;color:var(--blossom-icon)}
+.book-chip.on{background:var(--blossom);border-color:var(--blossom);color:var(--blossom-text)}
 .profile-sec{font-size:12px;font-weight:700;color:var(--primary-deep);margin:var(--space-2) 0 0}
 .pe-food-sec{padding-top:var(--space-2);border-top:1px solid var(--rose-ll);margin-bottom:var(--space-2)}
 .pe-food-h{font-family:var(--font-display);font-weight:600;font-size:16px;color:var(--color-text-heading);margin-bottom:var(--space-1)}
@@ -1691,7 +1758,7 @@ input[type="date"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date
 .portion-btns{display:flex;gap:6px;margin:8px 0}.portion-btns .rf-chip{min-width:44px;justify-content:center}
 .portion-line{font-size:13px;line-height:1.5;color:var(--color-text-body)}
 .portion-note{font-size:12px;line-height:1.5;color:var(--text-l);margin-top:6px}
-.portion-info{display:inline-block;font-size:13px;font-weight:600;color:var(--primary-deep);background:var(--secondary);border-radius:999px;padding:6px 12px;margin:var(--space-1) 0 var(--space-2)}
+.portion-info{display:table;font-size:13px;line-height:1.4;font-weight:600;color:var(--primary-deep);background:var(--secondary);border-radius:999px;padding:6px 12px;margin:0 0 var(--space-2)}
 /* Abnahme 2.21 */
 #app{position:fixed!important;top:0;left:0;right:0;bottom:0;height:auto!important}
 .fam-head{display:flex;gap:8px;align-items:flex-start}
@@ -1990,6 +2057,8 @@ const ICON_PATHS={
   'baby':"<path d='M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5' /> <path d='M15 12h.01' /> <path d='M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1' /> <path d='M9 12h.01' />",
   'bean':"<path d='M10.165 6.598C9.954 7.478 9.64 8.36 9 9c-.64.64-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402Z' /> <path d='M5.341 10.62a4 4 0 1 0 5.279-5.28' />",
   'blocks':"<rect width='7' height='7' x='14' y='3' rx='1' /> <path d='M10 21V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H3' />",
+  'clock':"<circle cx='12' cy='12' r='10' /> <path d='M12 6v6l4 2' />",
+  'notebook-pen':"<path d='M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4' /> <path d='M2 6h4' /> <path d='M2 10h4' /> <path d='M2 14h4' /> <path d='M2 18h4' /> <path d='M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z' />",
   'book-heart':"<path d='M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20' /> <path d='M8.62 9.8A2.25 2.25 0 1 1 12 6.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z' />",
   'broccoli':"<path d='M10 13a3 3 0 0 1-2.121-5.121' /> <path d='M15.606 14.204c-3.5 1.5-5.899 4.503-8.899 7.503A1 1 0 0 1 6 22c-2 0-4-2-4-4a1 1 0 0 1 .293-.707c1.911-1.911 3.823-3.578 5.347-5.441' /> <path d='M16.573 14.737A4 4 0 0 1 14 11' /> <path d='M7.14 10.907a4 4 0 1 1 2.756-7.43A4 4 0 0 1 16.7 4.48a2 2 0 0 1 2.82 2.82 4 4 0 0 1 1.002 6.805A4 4 0 1 1 13 16' />",
   'carrot':"<path d='M15 16a1 1 0 0 0-7-7q-4 4-5.987 12.385a.5.5 0 0 0 .602.602Q11 20 15 16l-3-3' /> <path d='M15 9q4 4 7 0-3-4-7 0 4-4 0-7-4 3 0 7' /> <path d='m8 15-2.58-2.58' />",
@@ -3500,7 +3569,7 @@ function openRecipeCookedChoice(id){
   }else{
     note='Wirkt nur auf Zutaten, die schon in der Beikostliste auftauchen.';
   }
-  document.getElementById('modal-title-text').textContent='Rezept markieren';
+  document.getElementById('modal-title-text').textContent='Heute gekocht';
   document.getElementById('modal-body').innerHTML=`
     <div style="font-size:13px;color:var(--color-text-body);line-height:1.6;margin-bottom:var(--space-2)">Wie möchtest du „${escHtml(recipe.title||'dieses Rezept')}“ vermerken?</div>
     <div class="modal-actions">${actions.join('')}</div>
@@ -3583,13 +3652,52 @@ function markRecipeCooked(id, options={}){
   closeModal();
   render({preserveScroll:true});
 }
+// ── Unser Kochbuch (2.27) ──
+let _cookFlash=null,_cookFlashT=null;
+function cookedLabel(d){
+  if(d===todayKey())return'Heute gekocht';
+  const [y,m,day]=String(d).slice(0,10).split('-').map(Number);if(!y||!m||!day)return'Gekocht';
+  const dt=new Date(y,m-1,day);
+  return'Gekocht am '+dt.toLocaleDateString('de-DE',dt.getFullYear()===new Date().getFullYear()?{day:'numeric',month:'long'}:{day:'numeric',month:'long',year:'numeric'});
+}
+function toggleRecipeBook(id){
+  tapFeedback();
+  if(!S.recipeBook)S.recipeBook={};
+  if(S.recipeBook[id])delete S.recipeBook[id];else S.recipeBook[id]=new Date().toISOString();
+  dbSave();
+  // Leistung: nur die eine Karte und den Kopfbereich neu zeichnen, nicht die ganze Liste
+  rerenderRecipeCard(id);
+}
+// „Heute gekocht“: Fenster nur, wenn neue Zutaten dabei sind, sonst sofort eintragen
+function cookRecipe(id){
+  const recipe=getRecipes().find(r=>r.id===id);if(!recipe)return;
+  const tried=S.beikost?.tried||{};
+  const fresh=getRecipeIngredientFoods(recipe).filter(f=>!isFoodNitrateLocked(f)&&!tried[f.id]);
+  if(fresh.length){openRecipeCookedChoice(id);return}
+  _cookFlash=id;clearTimeout(_cookFlashT);
+  markRecipeCooked(id,{mode:'recipe-only'});
+  _cookFlashT=setTimeout(()=>{_cookFlash=null;if(curTab===2)render({preserveScroll:true})},2000);
+}
 function toggleRecipeExpand(id){
   tapFeedback();
   if(!S.recipeExpanded)S.recipeExpanded={};
   const willOpen=!S.recipeExpanded[id];
+  const prev=Object.keys(S.recipeExpanded).filter(k=>S.recipeExpanded[k]&&k!==id);
+  const cntEl=document.getElementById('cnt'),tapEl=document.getElementById('rec-'+id);
+  const y0=tapEl&&cntEl?tapEl.getBoundingClientRect().top:null;
+  const keep=()=>{const el=document.getElementById('rec-'+id);if(y0==null||!el||!cntEl)return;const d=el.getBoundingClientRect().top-y0;if(Math.abs(d)>0.5)cntEl.scrollTop+=d};
   S.recipeExpanded={};if(willOpen)S.recipeExpanded[id]=true;
   dbSave();
-  render({preserveScroll:true});
+  // Leistung (2.28): in der Rezeptliste nur die betroffenen Karten neu zeichnen
+  const list=curTab===2&&document.getElementById('bk-recipe-list');
+  if(list){
+    const all=getRecipes(),todo=[id,...prev].map(k=>[document.getElementById('rec-'+k),all.find(x=>x.id===k)]);
+    if(todo.every(([el,r],i)=>r&&(el?el.closest('#bk-recipe-list'):i>0))){
+      todo.forEach(([el,r])=>{if(!el)return;const t=document.createElement('div');t.innerHTML=renderRecipeCard(r,{showCookBtn:true});el.replaceWith(t.firstElementChild)});
+      keep();return;
+    }
+  }
+  render({preserveScroll:true});keep();
 }
 function getRotatingHomeTip(){
   const age=corrMonths();
@@ -3624,6 +3732,7 @@ let S={
   beikostRecipeQuery:'',
   beikostRecipeFilter:'all',
   recipesCooked:{},
+  recipeBook:{},
   recipeExpanded:{},
   homeHidden:[],
   feedings:[],
@@ -3938,6 +4047,7 @@ function sanitizeState(raw){
     beikostRecipeQuery:typeof src.beikostRecipeQuery==='string'?src.beikostRecipeQuery:'',
     beikostRecipeFilter:(['all','brei','fingerfood','quick','compatible'].includes(src.beikostRecipeFilter)?src.beikostRecipeFilter:'all'),
     recipesCooked:asObj(src.recipesCooked),
+    recipeBook:Object.fromEntries(Object.entries(asObj(src.recipeBook)).filter(([,v])=>typeof v==='string')),
     recipeExpanded:asObj(src.recipeExpanded),
     homeHidden:asArray(src.homeHidden).filter(k=>typeof k==='string'),
     feedings:sanitizeFeedings(src.feedings),
@@ -4079,6 +4189,14 @@ function showToast(text){
   root.innerHTML=`<div class="toast-success" role="status"><span class="toast-icon">${icon('check')}</span><span>${escHtml(text)}</span></div>`;
   clearTimeout(_toastTimer);_toastTimer=setTimeout(()=>{root.innerHTML=''},3800);
 }
+let _undoFn=null;
+function showUndoToast(text,fn){
+  const root=document.getElementById('toast-root');if(!root)return;
+  _undoFn=fn;
+  root.innerHTML=`<div class="toast-success toast-undo" role="status"><span class="toast-icon">${icon('check')}</span><span class="toast-t">${escHtml(text)}</span><button type="button" class="toast-undo-btn" onclick="undoToast()">Rückgängig</button></div>`;
+  clearTimeout(_toastTimer);_toastTimer=setTimeout(()=>{root.innerHTML='';_undoFn=null},5000);
+}
+function undoToast(){const f=_undoFn;_undoFn=null;clearTimeout(_toastTimer);const root=document.getElementById('toast-root');if(root)root.innerHTML='';tapFeedback();if(f)f()}
 function renderToast(){
   const root=document.getElementById('toast-root');
   if(!root)return;
@@ -4174,58 +4292,104 @@ function renderPortionBlock(r){
     ${Math.abs(f-1)>=0.01?`<div class="portion-note">Umgerechnet aus dem Rezept für ${fmtCount(p.erwachsene,'Erwachsenen','Erwachsene')} und ${fmtCount(p.kinder,'Kind','Kinder')}. Zahlen in der Zubereitung gelten für die Originalmenge, Garzeiten bleiben gleich.</div>`:''}
   </div>`.replace(new RegExp(`${name}s Portion`,'g'),`${babyGen()} Portion`);
 }
-function renderFamTip(r){
-  if(!(r.tags||[]).includes('familienessen'))return'';
-  return`<div class="tip-compact" style="margin:var(--space-2) 0 0"><span class="sr-only">Tipp: </span><b>So essen alle mit:</b> ${babyGen()} Portion abnehmen, dann für die Großen mit Salz und Gewürzen abschmecken.</div>`;
-}
 
-function renderRecipeIngredientItem(ingredient,factor=1){
-  const status=getRecipeIngredientStatus(ingredient);
-  // 'unknown' = Zutat wird nicht in der Lebensmittelliste geführt (Öl, Gewürze,
-  // Brühe). Die soll nicht als „neu" markiert werden.
-  // Styleguide §6: alle Aufzählungspunkte tragen denselben neutralen Ton.
-  // Der sicherheitsrelevante Status steht als dezenter Textmarker daneben,
-  // damit die Information nicht mit der Farbcodierung verloren geht.
-  const mark=status.state==='reaction'?'<span class="ing-mark ing-mark--reaction">Reaktion</span>'
-            :status.state==='new'?'<span class="ing-mark">neu</span>':'';
-  const amt=factor!==1?scaleAmount(String(ingredient.amount||''),factor):ingredient.amount;
-  return `<li><span>${escHtml(ingredient.name)}${amt?` · ${escHtml(amt)}`:''}${mark}</span></li>`;
-}
 // Zubereitungszeit ausschreiben ("Minuten" → "Minuten"), zentral statt dupliziert –
 // jede Anzeigestelle für r.prepTime läuft hierüber, damit keine Stelle vergessen wird.
 function formatPrepTime(t){
   return String(t||'').replace(/\bMin\.?(?![a-zäöü])/g,'Minuten').replace(/\.\s*$/,'').trim();
 }
+// Liste: nur die aktive Zeit. Back-, Quell- und Wartezeiten stehen im geöffneten Rezept (2.28)
+function prepShort(t){return formatPrepTime(t).split(' + ')[0].replace(/\s*\(.*\)\s*$/,'').trim()}
+// ── Geöffnetes Rezept (2.29): Zutaten als Tabelle, Hinweise fürs Kind, Abschluss mit Kochbuch ──
+function prepTotal(t){
+  const f=formatPrepTime(t);if(!f)return'';
+  const inc=f.match(/^(.*?)\s*\(inklusive ([^)]*)\)$/);
+  if(inc)return`Insgesamt ${inc[1]}, davon ${inc[2]}`;
+  const parts=f.split(' + ');if(parts.length<2)return'';
+  const rest=parts.slice(1),and=a=>a.length>1?a.slice(0,-1).join(', ')+' und '+a[a.length-1]:a[0];
+  let mins=0,ok=true;
+  parts.forEach(x=>{const m=x.match(/^(\d+) (Minuten|Stunden?)(\s|$)/);if(!m){ok=false;return}mins+=Number(m[1])*(m[2].startsWith('Stunde')?60:1)});
+  if(!ok)return`${parts[0]} Zubereitung, dazu ${and(rest)}`;
+  const h=Math.floor(mins/60),m=mins%60;
+  const tot=h?(fmtCount(h,'Stunde','Stunden')+(m?' und '+fmtCount(m,'Minute','Minuten'):'')):fmtCount(m,'Minute','Minuten');
+  return`Insgesamt ${tot}, davon ${and(rest)}`;
+}
+function renderIngRow(ingredient,factor=1){
+  const status=getRecipeIngredientStatus(ingredient);
+  const mark=status.state==='reaction'?'<span class="ing-mark ing-mark--reaction">Reaktion</span>':status.state==='new'?'<span class="ing-mark">neu</span>':'';
+  const amt=factor!==1?scaleAmount(String(ingredient.amount||''),factor):(ingredient.amount||'');
+  // Klammerzusatz der Menge („2 Stück (etwa 300 g)“) wandert leise zur Zutat, damit die Mengenspalte einzeilig bleibt
+  const m=String(amt).match(/^(.*?)\s*\((.*)\)\s*$/);
+  const main=m?m[1]:amt,extra=m?`<span class="ing-extra">${escHtml(m[2])}</span>`:'';
+  return`<div class="ing-row" role="row"><span class="ing-amt" role="cell">${escHtml(main)}</span><span class="ing-name" role="cell">${escHtml(ingredient.name)}${extra}${mark}</span></div>`;
+}
+function recipeSimilarTags(r){
+  const head=new Set(['fingerfood','brei','schnell','einfrierbar','unterwegs','vorkochen'].filter(t=>hasTag(r,t)).slice(0,1));
+  const gs=['ernaehrung','frei-von','praktisch','zubereitung','mahlzeit','essform','gerichtsart','anlass'];
+  return(r.tags||[]).filter(t=>gs.includes(TAG_GROUP[t])&&!head.has(t)).sort((a,b)=>gs.indexOf(TAG_GROUP[a])-gs.indexOf(TAG_GROUP[b])).slice(0,6);
+}
+function lastCookedText(d){const l=cookedLabel(d);return l.startsWith('Gekocht')?'Zuletzt '+l.charAt(0).toLowerCase()+l.slice(1):l}
+function renderRecipeBody(r,o){
+  const name=getBabyName(),pf=portionFactor(r),p=r.portionen;
+  const kidOnly=!r.ergibt&&p&&!(p.erwachsene>=1);
+  const right=r.ergibt?`für ${escHtml(r.ergibt)}`:kidOnly?`eine Kinderportion für ${name}`:'';
+  const portion=!r.ergibt&&p&&p.erwachsene>=1&&!o.compact?renderPortionBlock(r):'';
+  const care=Array.isArray(r.sicherheit)?r.sicherheit.filter(x=>typeof x==='string'&&x.trim()):[];
+  const tips=[...(typeof r.familienTipp==='string'&&r.familienTipp.trim()&&!o.compact?[`<b>So essen alle mit:</b> ${escHtml(r.familienTipp)}`]:[]),...(r.tips||[]).map(escHtml)];
+  const total=prepTotal(r.prepTime);
+  const st=recipeSteps(r.instructions);
+  const list=a=>`<ul class="rec-list2">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  const sim=o.compact?[]:recipeSimilarTags(r);
+  const flash=_cookFlash===r.id;
+  const book=o.compact?'':o.inBook
+    ?`<div class="rec-book">${icon('book-heart')}<span>Steht in eurem Kochbuch.</span><button type="button" class="rec-book-rm" onclick="event.stopPropagation();removeFromBook('${r.id}')">Entfernen</button></div>`
+    :`<div class="rec-book"><span>${o.cooked?'Hat es geschmeckt?':'Für später merken?'}</span><button type="button" class="rec-book-add" onclick="event.stopPropagation();toggleRecipeBook('${r.id}')">${icon('book-heart')}<span>Ab ins Kochbuch</span></button></div>`;
+  return`<div class="recipe-section-label rec-sec">Zutaten${right?`<span class="rec-sec-r">${right}</span>`:''}</div>
+      ${portion}
+      <div class="ing-table" role="table" aria-label="Zutaten">${(r.ingredients||[]).map(i=>renderIngRow(i,pf)).join('')}</div>
+      ${care.length?`<div class="recipe-section-label">Für ${name} beachten</div>${list(care.map(escHtml))}`:''}
+      <div class="recipe-section-label">Zubereitung</div>
+      ${total?`<div class="rec-total">${escHtml(total)}</div>`:''}
+      ${st?`<ol class="rec-steps">${st.map(x=>`<li>${escHtml(x)}</li>`).join('')}</ol>`:`<div class="rec-list">${escHtml(r.instructions||'')}</div>`}
+      ${tips.length?`<div class="recipe-section-label">Tipps und Varianten</div>${list(tips)}`:''}
+      ${o.compact?'':'<div class="rec-endbox">'}${o.showCookBtn?`<div class="rec-end"><button type="button" class="btn-ghost rec-cook-btn${flash?' done':''}" onclick="event.stopPropagation();cookRecipe('${r.id}')">${flash?`${icon('check')}<span>Eingetragen</span>`:`${icon('cooking-pot')}<span>Heute gekocht</span>`}</button>${o.cooked?`<div class="rec-last">${lastCookedText(S.recipesCooked[r.id])}</div>`:''}</div>`:''}
+      ${book}${o.compact?'':'</div>'}
+      ${sim.length?`<div class="recipe-section-label">Ähnliche Rezepte finden</div><div class="rt-chips">${sim.map(t=>`<button type="button" class="rt-chip" onclick="event.stopPropagation();rfApplyTag('${TAG_GROUP[t]}','${t}')">${escHtml(TAG_SHORT[t]||TAG_LABEL[t])}</button>`).join('')}</div>`:''}`;
+}
+function removeFromBook(id){
+  if(!S.recipeBook?.[id])return;
+  const at=S.recipeBook[id];
+  toggleRecipeBook(id);
+  showUndoToast('Aus dem Kochbuch entfernt',()=>{if(!S.recipeBook)S.recipeBook={};S.recipeBook[id]=at;dbSave();rerenderRecipeCard(id)});
+}
+function rerenderRecipeCard(id){
+  const card=document.getElementById('rec-'+id),bar=document.querySelector('.rf-bar'),r=getRecipes().find(x=>x.id===id);
+  if(curTab===2&&card&&bar&&r&&!rfBookActive()&&card.closest('#bk-recipe-list')){
+    const t=document.createElement('div');t.innerHTML=renderRecipeCard(r,{showCookBtn:true});card.replaceWith(t.firstElementChild);
+    const t2=document.createElement('div');t2.innerHTML=renderRecipeFilterBar();bar.replaceWith(t2.firstElementChild);return;
+  }
+  render({preserveScroll:true});
+}
 function renderRecipeCard(r,opts={}){
   const cooked=!!S.recipesCooked?.[r.id];
+  const inBook=!!S.recipeBook?.[r.id];
   const open=!!S.recipeExpanded?.[r.id];
   const compact=!!opts.compact;
-  const _pf=portionFactor(r);
-  const ing=(r.ingredients||[]).map(i=>renderRecipeIngredientItem(i,_pf)).join('');
-  const tips=(r.tips||[]).map(t=>`<div class="recipe-tip">${escHtml(t)}</div>`).join('');
   const previewText = getRecipeIngredientPreview(r, compact ? 3 : 4);
-  const prepTimeText = escHtml(formatPrepTime(r.prepTime));
+  const prepTimeText = escHtml(prepShort(r.prepTime));
   // Styleguide §6: neutrale Card für alle Zustände — „probiert" nur als Badge.
   return`<div class="rec-card${compact?' rec-card-compact':''}" id="rec-${r.id}">
     <div class="rec-hdr" onclick="toggleRecipeExpand('${r.id}')">
-      ${iconBadge(recipeIcon(r))}
+      <div class="rec-badge-wrap">${iconBadge(recipeIcon(r))}${inBook?`<span class="book-plaque" role="img" aria-label="Im Kochbuch">${icon('book-heart')}</span>`:''}</div>
       <div class="rec-hdr-text">
+        <div class="rec-sub rec-topline"><span class="recipe-status">${prepTimeText}${cooked?`<span class="cooked-pot" role="img" aria-label="Schon gekocht">${icon('cooking-pot')}</span>`:''}</span></div>
         <div class="rec-title">${escHtml(r.title)}</div>
-        <div class="rec-sub"><span class="recipe-status${cooked?' tried':''}">${prepTimeText}${cooked?` ${icon('check','icon-xs')} probiert`:''}</span></div>
         ${compact?`<div class="rec-sub" style="margin-top:4px">${escHtml(previewText)}</div>`:recipeCardTags(r)}
       </div>
       <span class="rec-chevron">${icon(open?'chevron-down':'chevron-right','icon-sm')}</span>
     </div>
     <div class="rec-body${open?' open':''}">
-      ${compact?'':renderPortionBlock(r)}
-      <div class="recipe-section-label">Zutaten</div>
-      <ul class="ingredient-list">${ing}</ul>
-      <div class="recipe-section-label">Zubereitung</div>
-      ${(()=>{const st=recipeSteps(r.instructions);return st?`<ol class="rec-steps">${st.map(x=>`<li>${escHtml(x)}</li>`).join('')}</ol>`:`<div class="rec-list">${escHtml(r.instructions||'')}</div>`})()}
-      ${compact?'':renderFamTip(r)}
-      ${tips?`<div class="recipe-section-label">Tipps & Varianten</div>${tips}`:''}
-      ${compact?'':recipeTraits(r)}
-      ${opts.showCookBtn?`<div class="rec-actions"><div class="rec-actions-l">Zuletzt gekocht<br><b>${S.recipesCooked?.[r.id]?fmt(S.recipesCooked[r.id]):'noch nie'}</b></div><button type="button" class="btn" onclick="event.stopPropagation();openRecipeCookedChoice('${r.id}')">Als gekocht markieren</button></div>`:''}
+      ${renderRecipeBody(r,{compact,cooked,inBook,showCookBtn:!!opts.showCookBtn})}
     </div>
   </div>`;
 }
@@ -5548,6 +5712,7 @@ function beikostRecipeSummaryText(count){
   return `${count} Rezept${count===1?'':'e'}${(S.beikostRecipeQuery||'').trim()?' gefunden':' passend'}`;
 }
 function renderBeikostRecipeListInner(recipes){
+  if(!recipes.length&&rfBookActive())return `<div class="bk-recipe-empty">Noch keine Rezepte im Kochbuch. Tippe im Rezept auf „Ins Kochbuch“.</div>`;
   if(!recipes.length)return `<div class="bk-recipe-empty">Keine Rezepte passen zu deiner Suche oder Auswahl. Probiere einen anderen Filter oder einen anderen Suchbegriff.${rfAnySession()?` <button type="button" class="link-btn" style="padding:0" onclick="rfReset()">Filter zurücksetzen</button>`:''}</div>`;
   return recipes.map(r=>renderRecipeCard(r,{showCookBtn:true})).join('');
 }
@@ -5750,7 +5915,7 @@ function renderMehr(){
   const daily=[
     {icon:'shirt',label:'Outfit Guide',sub:'Wetter & Kleidungsempfehlung',sp:'outfit'},
     {icon:'tooth',label:'Zahnung',sub:'Übersicht und Tipps',sp:'teething'},
-    {icon:'book-heart',label:'Notizen',sub:'Eigene Aufzeichnungen',sp:'notes'},
+    {icon:'notebook-pen',label:'Notizen',sub:'Eigene Aufzeichnungen',sp:'notes'},
   ];
   const appInfo=[
     {icon:'sliders-horizontal',label:'Home anpassen',sub:'Welche Karten angezeigt werden',sp:'homeCustomize'},
@@ -6398,7 +6563,7 @@ function renderNotes(){
     <textarea id="ni" rows="3" placeholder="Was hast du heute beobachtet?"></textarea>
     <button class="btn" style="margin-top:var(--space-2)" onclick="tapFeedback();addNote()">Speichern</button>
   </div>
-  <div class="card"><div class="ct"><div class="ct-left">${iconInline('book-heart')} Notizen (${S.notes.length})</div></div>
+  <div class="card"><div class="ct"><div class="ct-left">${iconInline('notebook-pen')} Notizen (${S.notes.length})</div></div>
     ${S.notes.length===0?`<div style="font-size:13px;color:var(--text-l)">Noch keine Notizen!</div>`
     :S.notes.map(n=>`<div class="nitem"><div class="ndate">${escHtml(n.date)}</div><div class="ntext">${escHtml(n.text)}</div><button class="ndel" onclick="delNote(${escHtml(JSON.stringify(n.id))})" aria-label="Notiz löschen">${icon('x','icon-sm')}</button></div>`).join('')}
   </div>`;
@@ -7347,7 +7512,7 @@ if(typeof window!=='undefined'){
     openBeikostNitratePop,closeBeikostNitratePop,
     openBeikostTriedPop,closeBeikostTriedPop,confirmBeikostTried,
     markRecipeCooked,toggleRecipeExpand,
-    toggleWN,toggleIdeaTried,toggleSongs,toggleToys,momentSetFood,setPortionAdults,openFamFromHome,openKitaFromHome,setMsDate,setMsDateValue,editMsDate,toggleFamStep,hideFam,openBirthdayCelebration,closeBirthdayCelebration,openVorsorge,vsSetTermin,vsAddQ,vsDelQ,vsDone,vsUndone,_vsOpenFromHome,setKitaStart,toggleKitaCheck,kitaEdit,kitaSave,kitaRemove,ackFamRules,toggleFamRules,openFootMeasure,footInput,setStatsConsent,ackSafety,toggleSafety,openDevIdeas,setLegalTab,openLegal,setRoomTemp,openMomentSheet,momentToggleName,momentTogglePhoto,momentPhotoChosen,momentShare,momentSave,toggleMomentsNotify,checkMoments,openSeasonCollection,hideSeasonCard,toggleBkStart,hideBkStart,rfResetSheet,rfToggle,rfToggleCompatible,toggleForHanna,rfReset,rfApplyTag,openFestCollection,openFilterSheet,closeHannaHint,openHannaPrefs,saveHannaPrefs,hpSetDiet,hpToggleAvoid,hpToggleAge,startNap,endNap,toggleSleepNoise,openNapEditor,saveNap,deleteNap,toggleStats,setBkStartMode,toggleReadinessSign,startBeikost,openProfileEdit,peSelectPronoun,saveProfileEdit,toggleMeasureAll,askDeleteMeasure,deleteMeasure,startImport,onBackupFile,confirmImport,
+    toggleWN,toggleIdeaTried,toggleSongs,toggleToys,toggleRecipeBook,cookRecipe,openBookCollection,removeFromBook,undoToast,momentSetFood,setPortionAdults,openFamFromHome,openKitaFromHome,setMsDate,setMsDateValue,editMsDate,toggleFamStep,hideFam,openBirthdayCelebration,closeBirthdayCelebration,openVorsorge,vsSetTermin,vsAddQ,vsDelQ,vsDone,vsUndone,_vsOpenFromHome,setKitaStart,toggleKitaCheck,kitaEdit,kitaSave,kitaRemove,ackFamRules,toggleFamRules,openFootMeasure,footInput,setStatsConsent,ackSafety,toggleSafety,openDevIdeas,setLegalTab,openLegal,setRoomTemp,openMomentSheet,momentToggleName,momentTogglePhoto,momentPhotoChosen,momentShare,momentSave,toggleMomentsNotify,checkMoments,openSeasonCollection,hideSeasonCard,toggleBkStart,hideBkStart,rfResetSheet,rfToggle,rfToggleCompatible,toggleForHanna,rfReset,rfApplyTag,openFestCollection,openFilterSheet,closeHannaHint,openHannaPrefs,saveHannaPrefs,hpSetDiet,hpToggleAvoid,hpToggleAge,startNap,endNap,toggleSleepNoise,openNapEditor,saveNap,deleteNap,toggleStats,setBkStartMode,toggleReadinessSign,startBeikost,openProfileEdit,peSelectPronoun,saveProfileEdit,toggleMeasureAll,askDeleteMeasure,deleteMeasure,startImport,onBackupFile,confirmImport,
     setToothStatus,saveToothDate,openToothMenu,toggleMs,setDevTab,selectPhase,openPhaseMilestones,openPhaseView,resetOutfitLocation,
     addNote,delNote,saveWeight,saveHeight,exportData,
     openSupportLink,dismissSaveWarning,
@@ -7366,13 +7531,16 @@ const SHEET_GROUPS=['frei-von','ernaehrung','gerichtsart','praktisch','anlass','
 const AVOID_TAG={ei:'ohne-ei',milch:'ohne-milch',gluten:'glutenfrei',nuesse:'ohne-nuesse'};
 const AVOID_LABEL={ei:'Ei',milch:'Milch',gluten:'Gluten',nuesse:'Nüsse'};
 const TAG_SHORT={schnell:'Schnell'};
+// Im Filterblatt unter „Ohne“ nur das Hauptwort, sonst stünde dort „Ohne: Ohne Ei“
+const FREI_SHORT={'ohne-ei':'Ei','ohne-milch':'Milch','glutenfrei':'Gluten','ohne-nuesse':'Nüsse'};
 const SENTENCE_LABEL={'ohne-ei':'ohne Ei','ohne-milch':'ohne Milch','glutenfrei':'glutenfrei','ohne-nuesse':'ohne Nüsse',vegetarisch:'vegetarisch',vegan:'vegan',fleisch:'mit Fleisch',fisch:'mit Fisch',schnell:'schnell',einfrierbar:'einfrierbar',unterwegs:'für unterwegs','one-pot':'One-Pot','reste-verwertung':'Resteverwertung',vorkochen:'zum Vorkochen'};
 function recipePrefs(){
   const p=S.recipePrefs||{};
   return{ageOn:p.ageOn!==false,diet:['vegetarisch','vegan'].includes(p.diet)?p.diet:'alles',avoid:Array.isArray(p.avoid)?p.avoid.filter(a=>AVOID_TAG[a]):[]};
 }
 function hasPrefs(){const p=recipePrefs();return p.diet!=='alles'||p.avoid.length>0||!p.ageOn}
-const hasTag=(r,t)=>Array.isArray(r.tags)&&r.tags.includes(t);
+// „kochbuch“ ist kein Rezeptmerkmal, sondern der eigene Eintrag in S.recipeBook (Sammlung „Unser Kochbuch“)
+const hasTag=(r,t)=>t==='kochbuch'?!!S.recipeBook?.[r.id]:(Array.isArray(r.tags)&&r.tags.includes(t));
 // Ernährung und Unverträglichkeiten (ohne Alter): gilt auch für Home-Vorschläge und Lebensmittel-Sheet
 function passesPrefs(r){
   const p=recipePrefs();
@@ -7414,7 +7582,8 @@ function rfCount(g,t){return g==='frei-von'?rfFiltered({extra:r=>hasTag(r,t)}).l
 function rfSheetCount(){return SHEET_GROUPS.reduce((a,g)=>a+rfSel(g).length,0)+(RF.compatible?1:0)}
 function rfAnySession(){return Object.values(RF.sel).some(a=>a.length)||RF.compatible}
 function joinDe(list,word){if(list.length<2)return list.join('');return list.slice(0,-1).join(', ')+` ${word} `+list[list.length-1]}
-function getFilteredRecipeHubRecipes(){const ageM=corrMonths();return rfFiltered().sort((a,b)=>{if(RF.ageOverride){const la=(Number(a.ageRecommendation)||0)>ageM,lb=(Number(b.ageRecommendation)||0)>ageM;if(la!==lb)return la?1:-1}return(a.title||'').localeCompare(b.title||'','de')})}
+function rfBookActive(){return rfSel('meine').includes('kochbuch')}
+function getFilteredRecipeHubRecipes(){const ageM=corrMonths();if(rfBookActive())return rfFiltered().sort((a,b)=>String(S.recipeBook[b.id]||'').localeCompare(String(S.recipeBook[a.id]||'')));return rfFiltered().sort((a,b)=>{if(RF.ageOverride){const la=(Number(a.ageRecommendation)||0)>ageM,lb=(Number(b.ageRecommendation)||0)>ageM;if(la!==lb)return la?1:-1}return(a.title||'').localeCompare(b.title||'','de')})}
 function rfSummaryText(n){
   const name=getBabyName(),ageM=corrMonths();
   const cnt=fmtCount(n,'Rezept','Rezepte');
@@ -7465,7 +7634,11 @@ function rfReset(){tapFeedback();RF.sel={};RF.compatible=false;RF.ageOverride=fa
 // Im Filterfenster: nur die Filter aus dem Fenster zurücksetzen, die Schnellfilter oben bleiben
 function rfResetSheet(){tapFeedback();SHEET_GROUPS.forEach(g=>delete RF.sel[g]);RF.compatible=false;rfRefresh()}
 function rfSheetAny(){return rfSheetCount()>0}
-function rfApplyTag(g,t){tapFeedback();RF.sel={};RF.compatible=false;S.beikostRecipeQuery='';dbSave();RF.sel[g]=[t];if(S.recipeExpanded)S.recipeExpanded={};S.beikostHubTab='recipes';closeModal();goTab(2);setTimeout(()=>{const el=document.querySelector('.rf-active-coll')||document.querySelector('.rf-summary');const c=document.getElementById('cnt');if(el&&c){c.scrollTop=Math.max(0,el.getBoundingClientRect().top-c.getBoundingClientRect().top+c.scrollTop-12)}else if(c)c.scrollTop=0},60)}
+function rfApplyTag(g,t){tapFeedback();RF.sel={};RF.compatible=false;S.beikostRecipeQuery='';dbSave();RF.sel[g]=[t];if(S.recipeExpanded)S.recipeExpanded={};S.beikostHubTab='recipes';closeModal();const from=curTab;goTab(2);const c=document.getElementById('cnt'),tile=document.querySelector('.rf-coll.on');
+  if(tile){const row=tile.parentElement;const tl=tile.offsetLeft-row.offsetLeft,vis=tl>=row.scrollLeft&&tl+tile.offsetWidth<=row.scrollLeft+row.clientWidth;if(!vis)row.scrollLeft=Math.max(0,tl-16)}
+  const el=from===2&&tile?null:(tile?document.querySelector('.rf-colls-l'):document.querySelector('.rf-active-coll')||document.querySelector('.rf-summary'));
+  if(el&&c){const top=el.getBoundingClientRect().top-c.getBoundingClientRect().top;if(from!==2||top<0||top>c.clientHeight*0.6)c.scrollTop=Math.max(0,top+c.scrollTop-12)}else if(!tile&&c)c.scrollTop=0}
+function openBookCollection(){rfApplyTag('meine','kochbuch')}
 function openFestCollection(){RF.forHanna=true;RF.ageOverride=true;rfApplyTag('anlass','fest')}
 // ── Mehr Filter ──
 function renderFilterSheetBody(){
@@ -7485,10 +7658,10 @@ function renderFilterSheetBody(){
   SHEET_GROUPS.forEach(g=>{
     let chips=TAG_CATALOG.filter(t=>t.group===g).filter(t=>!(g==='frei-von'&&p.avoid.some(a=>AVOID_TAG[a]===t.id))).filter(t=>inSeason(t.id)||rfSel(g).includes(t.id))
       .map(t=>({t,c:rfCount(g,t.id),on:rfSel(g).includes(t.id)})).filter(x=>x.c>0||x.on)
-      .map(x=>rfChip(g,x.t.id,TAG_SHORT[x.t.id]||x.t.label,x.c,x.on));
+      .map(x=>rfChip(g,x.t.id,(g==='frei-von'&&FREI_SHORT[x.t.id])||TAG_SHORT[x.t.id]||x.t.label,x.c,x.on));
     if(g==='praktisch'){const c=rfFiltered({compatible:true}).length;if(c>0||RF.compatible)chips.push(rfChip('','','Nur mit Probiertem',c,RF.compatible,'rfToggleCompatible()'))}
     if(!chips.length)return;
-    sec+=`<div class="rf-sec${first?' first':''}"><div class="rf-sec-t">${GROUP_LABEL[g]}</div><div class="rf-chips">${chips.join('')}</div>
+    sec+=`<div class="rf-sec${first?' first':''}"><div class="rf-sec-t">${g==='frei-von'?'Ohne':GROUP_LABEL[g]}</div><div class="rf-chips">${chips.join('')}</div>
 </div>`;
     first=false;
   });
@@ -7535,17 +7708,25 @@ function renderRecipeFilterBar(){
   const season=Object.keys(SEASONS).filter(t=>inSeason(t)).map(t=>({g:'anlass',t,l:SEASONS[t].label,season:true,c:getRecipes().filter(r=>hasTag(r,t)&&(!RF.forHanna||passesPrefs(r))).length}));
   const colls=season.concat([['anlass','familienessen','Familienessen'],['praktisch','unterwegs','Für unterwegs'],['praktisch','vorkochen','Zum Vorkochen'],['anlass','fest','Geburtstag & Fest']]
     .map(([g,t,l])=>({g,t,l,c:(RF.forHanna?rfBase(false):getRecipes()).filter(r=>hasTag(r,t)).length}))).filter(x=>x.c>0);
+  const bookN=getRecipes().filter(r=>S.recipeBook?.[r.id]).length;
+  // Gewählte Sammlung bleibt als Kachel in der Reihe stehen (2.28): Rahmen und Kreuz, erneutes Tippen schließt
+  const onlyOne=Object.keys(RF.sel).filter(k=>rfSel(k).length).length===1;
+  const isAc=(g,t)=>onlyOne&&rfSel(g).length===1&&rfSel(g)[0]===t;
+  const acTile=colls.some(x=>isAc(x.g,x.t))||(bookN>0&&isAc('meine','kochbuch'));
+  const collX=`<span class="rf-coll-xi" aria-hidden="true">${icon('x')}</span>`;
+  const bookOn=isAc('meine','kochbuch');
+  const bookTile=bookN?`<button type="button" class="rf-coll rf-coll-book${bookOn?' on':''}" aria-pressed="${bookOn}" ${bookOn?'aria-label="Unser Kochbuch, Sammlung schließen"':''} onclick="${bookOn?'rfReset()':'openBookCollection()'}">${bookOn?collX:''}<span class="rf-coll-t">Unser Kochbuch</span><span class="rf-coll-c rf-coll-bookc">${icon('book-heart')}${fmtCount(bookN,'Rezept','Rezepte')}</span></button>`:'';
   const n2=getFilteredRecipeHubRecipes().length;
   return`<div class="rf-bar">
-    <div class="bk-search-field"><input id="bk-recipe-search" type="text" class="bk-search-input" value="${escHtml(q)}" placeholder="Rezept oder Zutat suchen" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" oninput="setBeikostRecipeQuery(this.value)"/>
+    <div class="bk-search-field"><span class="bk-search-ic" aria-hidden="true">${icon('search')}</span><input id="bk-recipe-search" type="text" class="bk-search-input" value="${escHtml(q)}" placeholder="Rezept oder Zutat suchen" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" oninput="setBeikostRecipeQuery(this.value)"/>
       <button type="button" class="bk-search-clear" aria-label="Suche leeren" onclick="clearBeikostRecipeQuery()" ${q.length?'':'hidden'}>${icon('x','icon-sm')}</button></div>
     <div class="rf-chips">${rfChip('','',`Für ${getBabyNameRaw()}`,null,RF.forHanna,'toggleForHanna()')}${quick('essform','brei','Brei')}${quick('essform','fingerfood','Fingerfood')}</div>
     <div class="rf-chips">${quick('mahlzeit','fruehstueck','Frühstück')}${quick('mahlzeit','mittagessen','Mittagessen')}${quick('mahlzeit','abendessen','Abendessen')}${quick('mahlzeit','snack','Snack')}</div>
     <div class="rf-chips"><button type="button" class="rf-more" onclick="openFilterSheet()">${icon('sliders-horizontal','icon-sm')} Mehr Filter${n?`<span class="rf-badge">${n}</span>`:''}</button></div>
-    ${colls.length&&!rfAnySession()&&!q.trim()?`<div class="rf-colls-l">Sammlungen</div><div class="rf-colls">${colls.map((x,i)=>`<button type="button" class="rf-coll ${x.season?'rf-coll-xmas':`rf-coll-${i-season.length}`}" onclick="${x.season?`openSeasonCollection('${x.t}')`:`rfApplyTag('${x.g}','${x.t}')`}">${x.season?`<span class="rf-coll-star">${XMAS_STAR}</span>`:''}<span class="rf-coll-t">${escHtml(x.l)}</span><span class="rf-coll-c">${fmtCount(x.c,'Rezept','Rezepte')}</span></button>`).join('')}</div>`:''}
-    ${(()=>{const a=[['anlass','weihnachten','Weihnachten'],['anlass','familienessen','Familienessen'],['praktisch','unterwegs','Für unterwegs'],['praktisch','vorkochen','Zum Vorkochen'],['anlass','fest','Geburtstag & Fest']].find(([g,t])=>rfSel(g).length===1&&rfSel(g)[0]===t&&Object.keys(RF.sel).filter(k=>rfSel(k).length).length===1);return a?`<div class="rf-active-coll">Sammlung <b>${escHtml(a[2])}</b><button type="button" class="rf-coll-x" onclick="rfReset()" aria-label="Sammlung schließen">${icon('x','icon-sm')}</button></div>`:''})()}
+    ${(colls.length||bookN)&&(!rfAnySession()||acTile)&&!q.trim()?`<div class="rf-colls-l">Sammlungen</div><div class="rf-colls">${colls.map((x,i)=>(i===season.length?bookTile:'')+(()=>{const on=isAc(x.g,x.t);return`<button type="button" class="rf-coll ${x.season?'rf-coll-xmas':`rf-coll-${i-season.length}`}${on?' on':''}" aria-pressed="${on}" ${on?'aria-label="'+escHtml(x.l)+', Sammlung schließen"':''} onclick="${on?'rfReset()':x.season?`openSeasonCollection('${x.t}')`:`rfApplyTag('${x.g}','${x.t}')`}">${on?collX:x.season?`<span class="rf-coll-star">${XMAS_STAR}</span>`:''}<span class="rf-coll-t">${escHtml(x.l)}</span><span class="rf-coll-c">${fmtCount(x.c,'Rezept','Rezepte')}</span></button>`})()).join('')}${colls.length===season.length?bookTile:''}</div>`:''}
+    ${(()=>{const a=[['anlass','weihnachten','Weihnachten'],['anlass','familienessen','Familienessen'],['praktisch','unterwegs','Für unterwegs'],['praktisch','vorkochen','Zum Vorkochen'],['anlass','fest','Geburtstag & Fest'],['meine','kochbuch','Unser Kochbuch']].find(([g,t])=>rfSel(g).length===1&&rfSel(g)[0]===t&&Object.keys(RF.sel).filter(k=>rfSel(k).length).length===1);return a&&!acTile?`<div class="rf-active-coll">Sammlung <b>${escHtml(a[2])}</b><button type="button" class="rf-coll-x" onclick="rfReset()" aria-label="Sammlung schließen">${icon('x','icon-sm')}</button></div>`:''})()}
     <div class="rf-summary" data-rf-summary>${rfSummaryText(n2)}</div>
-    ${rfAnySession()?`<button type="button" class="link-btn" style="padding:0" onclick="rfReset()">Filter zurücksetzen</button>`:''}
+    ${rfAnySession()&&!acTile?`<button type="button" class="link-btn" style="padding:0" onclick="rfReset()">Filter zurücksetzen</button>`:''}
   </div>`;
 }
 // ── Rezeptkarte: Merkmale ──
@@ -7556,15 +7737,6 @@ function recipeCardTags(r){
   if(hasTag(r,'fingerfood'))out.push('<span class="rc-tag">Fingerfood</span>');else if(hasTag(r,'brei'))out.push('<span class="rc-tag">Brei</span>');
   else{const pr=['schnell','einfrierbar','unterwegs','vorkochen'].find(t=>hasTag(r,t));if(pr)out.push(`<span class="rc-tag">${pr==='schnell'?'Schnell':TAG_LABEL[pr]}</span>`)}
   return`<div class="rc-tags">${out.join('')}</div>`;
-}
-function recipeTraits(r){
-  const groups=[['Ernährung und frei von',['ernaehrung','frei-von']],['Praktisch',['praktisch','zubereitung']],['Passt zu',['mahlzeit','essform','gerichtsart','anlass']]];
-  const html=groups.map(([label,gs])=>{
-    const tags=(r.tags||[]).filter(t=>gs.includes(TAG_GROUP[t]));
-    if(!tags.length)return'';
-    return`<div class="rt-l">${label}</div><div class="rt-chips">${tags.map(t=>`<button type="button" class="rt-chip" onclick="event.stopPropagation();rfApplyTag('${TAG_GROUP[t]}','${t}')">${escHtml(TAG_SHORT[t]||TAG_LABEL[t])}</button>`).join('')}</div>`;
-  }).join('');
-  return html?`<div class="recipe-section-label">Merkmale</div>${html}<div class="rt-hint">Tippe auf ein Merkmal, um ähnliche Rezepte zu sehen.</div>`:'';
 }
 
 // ════════════════ MOMENTE ZUM TEILEN (2.12) ════════════════
@@ -8139,6 +8311,8 @@ function openAppModal(title,html){
   // Über dem Onboarding anzeigen (z-index 2000)
   m.style.zIndex=needsOnboarding()?'2100':'';
   m.classList.add('open');
+  // Immer oben beginnen, auch wenn das Fenster vorher weiter unten gescrollt war
+  const box=m.querySelector('.modal-box');if(box)box.scrollTop=0;
 }
 function showImportResult(msg){
   openAppModal('Wiederherstellen nicht möglich',`<p class="info-p">${escHtml(msg)}</p><div class="modal-btns"><button type="button" class="btn" onclick="closeModal()">OK</button></div>`);
