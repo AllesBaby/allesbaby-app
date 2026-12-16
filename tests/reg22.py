@@ -1,10 +1,12 @@
 import asyncio,json,datetime
 from playwright.async_api import async_playwright
 # Regression 2.28: ruhige Rezeptkarte, kurze Zeit, kein Springen
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from helfer import BASE, PUBLIC, out
 R=[]
 def ok(n,c,i=''): R.append(('PASS' if c else 'FAIL',n,i))
-PG=json.load(open('/home/claude/repo/public/prep_guide.json'))
-REZ=json.load(open('/home/claude/repo/public/rezepte.json'))
+PG=json.load(open(str(PUBLIC/'prep_guide.json')))
+REZ=json.load(open(str(PUBLIC/'rezepte.json')))
 REZ=REZ if isinstance(REZ,list) else REZ.get('recipes')
 ALL={f['id']:True for f in PG['baseFoods']}
 NOW=datetime.datetime(2026,12,15,10)
@@ -21,7 +23,7 @@ async def main():
         for W in (360,375):
             ctx=await b.new_context(viewport={'width':W,'height':800},is_mobile=True,has_touch=True); await ctx.add_init_script(seed('2025-12-01',st))
             pg=await ctx.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
-            await pg.clock.install(time=NOW); await pg.goto('http://localhost:8765/'); await pg.wait_for_timeout(1500)
+            await pg.clock.install(time=NOW); await pg.goto(BASE); await pg.wait_for_timeout(1500)
             await pg.click('#nb2'); await pg.wait_for_timeout(300)
             await pg.click('.bk-hub-tab:has-text("Rezepte")'); await pg.wait_for_timeout(400)
             # alle Zeiten in der Liste ohne Plus
@@ -45,7 +47,7 @@ async def main():
             ORD=['ZUTATEN','FÜR HANNA BEACHTEN','ZUBEREITUNG','TIPPS UND VARIANTEN','ÄHNLICHE REZEPTE FINDEN']
             heads=[h.split('\n')[0].upper() for h in top['care'] if h.split('\n')[0].upper() in ORD]
             ok(f'{W} B7 Reihenfolge der Abschnitte', heads==sorted(heads,key=ORD.index) and heads[0]=='ZUTATEN', heads)
-            await pg.screenshot(path=f'/home/claude/shots/v228_offen_{W}.png')
+            await pg.screenshot(path=out(f'v228_offen_{W}.png'))
             if kid:
                 kidid=kid[0]['id']
                 await pg.locator(f'#rec-{kidid}').scroll_into_view_if_needed(); await pg.locator(f'#rec-{kidid} .rec-hdr').click(); await pg.wait_for_timeout(300)
@@ -80,7 +82,7 @@ async def main():
             await pg.locator('.rf-coll-book').click(); await pg.wait_for_timeout(300)
             y1=await pg.evaluate("[Math.round(document.querySelector('.rf-colls').getBoundingClientRect().top),Math.round(document.querySelector('.rf-coll-book').getBoundingClientRect().left)]")
             ok(f'{W} E1 Sammlung wählen: Reihe bleibt exakt stehen', y0==y1, [y0,y1])
-            ok(f'{W} E2 Gewählte Kachel mit Rahmen und Kreuz, keine Pille', await pg.locator('.rf-coll-book.on .rf-coll-xi').count()==1 and await pg.locator('.rf-active-coll').count()==0 and await pg.locator('.rf-bar .link-btn').count()==0)
+            ok(f'{W} E2 Gewählte Kachel mit Rahmen und Haken, keine Pille', await pg.locator('.rf-coll-book.on .rf-coll-ck').count()==1 and await pg.locator('.rf-active-coll').count()==0 and await pg.locator('.rf-bar .link-btn').count()==0)
             ids=await pg.evaluate("[...document.querySelectorAll('#bk-recipe-list .rec-card')].map(e=>e.id.slice(4))")
             ok(f'{W} E3 Liste zeigt nur das Kochbuch', ids==[bake['id']], ids)
             await pg.locator('.rf-coll-book').click(); await pg.wait_for_timeout(300)
@@ -88,7 +90,7 @@ async def main():
             await pg.locator('.rf-coll', has_text='Familienessen').click(); await pg.wait_for_timeout(300)
             vis=await pg.evaluate("(()=>{const t=document.querySelector('.rf-coll.on'),r=t.parentElement.getBoundingClientRect(),b=t.getBoundingClientRect();return [t.innerText.split('\\n')[0],b.left>=r.left-1&&b.right<=r.right+1]})()")
             ok(f'{W} E5 Familienessen gewählt und ganz sichtbar', vis[1] and 'Familienessen' in vis[0], vis)
-            await pg.screenshot(path=f'/home/claude/shots/v228_sammlung_{W}.png')
+            await pg.screenshot(path=out(f'v228_sammlung_{W}.png'))
             await pg.evaluate("rfReset()"); await pg.click('#nb0'); await pg.wait_for_timeout(300)
             await pg.evaluate("openSeasonCollection('weihnachten')"); await pg.wait_for_timeout(300)
             r2=await pg.evaluate("(()=>{const t=document.querySelector('.rf-coll.on');const c=document.getElementById('cnt').getBoundingClientRect();return t?[t.innerText.split('\\n')[0],Math.round(t.getBoundingClientRect().top-c.top)]:null})()")

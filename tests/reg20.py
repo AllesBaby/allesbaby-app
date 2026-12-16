@@ -1,6 +1,8 @@
 import asyncio,json,datetime,re
 from playwright.async_api import async_playwright
 # Regression 2.24: Spielideen als runde Sache
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from helfer import BASE, PUBLIC, out
 R=[]
 def ok(n,c,i=''): R.append(('PASS' if c else 'FAIL',n,i))
 def seed(birth,state):
@@ -17,7 +19,7 @@ async def main():
             'evRanks':{'Tuch-Kuckuck':1},'ideaTried':{'Silbenpingpong':'2026-08-01','Wasserspaß zuhause':'2026-08-02'},'ideaFav':{'Wasserspaß zuhause':True}}
         ctx=await b.new_context(viewport={'width':375,'height':812},is_mobile=True,has_touch=True); await ctx.add_init_script(seed('2025-12-01',st))
         pg=await ctx.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
-        await pg.clock.install(time=NOW); await pg.goto('http://localhost:8765/'); await pg.wait_for_timeout(1500)
+        await pg.clock.install(time=NOW); await pg.goto(BASE); await pg.wait_for_timeout(1500)
         s=await pg.evaluate("JSON.parse(localStorage.getItem('h_s'))")
         ok('M1 Umbenennung Silbenpingpong und Wasserspaß', 'Silben-Ping-Pong' in s['ideaTried'] and 'Becher in der Badewanne' in s['ideaTried'], s.get('ideaTried'))
         ok('M2 Alte Pfeil-Markierung macht nichts „ausprobiert“', 'Kuckuck mit dem Tuch' not in s['ideaTried'])
@@ -38,7 +40,7 @@ async def main():
         st2=await pg.evaluate("(()=>{const r=document.querySelector('.idea-row');return[r.querySelector('.idea-t').innerText,r.classList.contains('done')]})()")
         ok('B2 Idee bleibt an ihrem Platz, grau', st2==[first,True], st2)
         ok('B3 Kein Hinweis, keine eigene Sektion', not await pg.is_visible('.toast-success') and 'Schon ausprobiert' not in t)
-        await pg.screenshot(path='/home/claude/shots/i_done_375.png',full_page=False)
+        await pg.screenshot(path=out('i_done_375.png'),full_page=False)
         cards=await pg.evaluate("[...document.querySelectorAll('.play-card')].map(c=>c.querySelector('.play-title').innerText)")
         ok('C1 Lieder und Spielzeug als eigene Karten', cards==['Lieder und Reime','Spielzeug für 12 bis 18 Monate'], cards)
         gap=await pg.evaluate("(()=>{const c=[...document.querySelectorAll('.play-card')];return Math.round(c[1].getBoundingClientRect().top-c[0].getBoundingClientRect().bottom)})()")
@@ -66,19 +68,19 @@ async def main():
         # 7 Monate: 13 Ideen, 360 Pixel ohne Querscrollen
         ctx=await b.new_context(viewport={'width':360,'height':780},is_mobile=True,has_touch=True); await ctx.add_init_script(seed('2026-05-10',{'beikostReady':True,'momentsInit':True,'safetyAck':True,'momentsNotify':False}))
         pg=await ctx.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
-        await pg.clock.install(time=NOW); await pg.goto('http://localhost:8765/'); await pg.wait_for_timeout(1500)
+        await pg.clock.install(time=NOW); await pg.goto(BASE); await pg.wait_for_timeout(1500)
         await open_ideas(pg); t=await pg.inner_text('#cnt-inner')
         ok('G1 7 Monate: 13 Ideen', '0/13' in t and 'Zusammen malen' in t and 'Becher in der Badewanne' in t, t[:200])
         ow=await pg.evaluate("[document.documentElement.scrollWidth,innerWidth]")
         ok('G3 360 Pixel: kein Querscrollen', ow[0]<=ow[1], ow)
-        await pg.screenshot(path='/home/claude/shots/i_list_360.png')
+        await pg.screenshot(path=out('i_list_360.png'))
         await pg.click('.play-head:has-text("Spielzeug")'); await pg.wait_for_timeout(300)
         ok('G2 Spielzeug 6 bis 9 Monate mit Klappenbuch', 'Klappenbuch:' in await pg.inner_text('#cnt-inner'))
         ok('X2 keine JS-Fehler', not errs, errs)
         # Geburtstagskarte: höchstens eine Woche nach dem Geburtstag
         for day,exp,lab in [(datetime.datetime(2026,12,6,10),True,'5 Tage danach sichtbar'),(datetime.datetime(2026,12,9,10),False,'8 Tage danach weg'),(datetime.datetime(2026,11,20,10),True,'11 Tage vorher sichtbar')]:
             c3=await b.new_context(viewport={'width':375,'height':812}); await c3.add_init_script(seed('2025-12-01',{'beikostReady':True,'momentsInit':True,'safetyAck':True,'bdayCeleb':True,'momentsNotify':False}))
-            p3=await c3.new_page(); await p3.clock.install(time=day); await p3.goto('http://localhost:8765/'); await p3.wait_for_timeout(1200)
+            p3=await c3.new_page(); await p3.clock.install(time=day); await p3.goto(BASE); await p3.wait_for_timeout(1200)
             ok('H Geburtstagskarte '+lab, (await p3.evaluate("!!document.querySelector('.bday-card')"))==exp); await c3.close()
         await b.close()
     for s,n,i in R: print(f'{s}  {n}'+(f'   [{i}]' if s=='FAIL' else ''))

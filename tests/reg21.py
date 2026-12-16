@@ -1,9 +1,11 @@
 import asyncio,json,datetime
 from playwright.async_api import async_playwright
 # Regression 2.27: Unser Kochbuch
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from helfer import BASE, PUBLIC, out
 R=[]
 def ok(n,c,i=''): R.append(('PASS' if c else 'FAIL',n,i))
-PG=json.load(open('/home/claude/repo/public/prep_guide.json'))
+PG=json.load(open(str(PUBLIC/'prep_guide.json')))
 ALL={f['id']:True for f in PG['baseFoods']}
 def seed(birth,state):
     return f"""(()=>{{if(sessionStorage.getItem('s'))return;sessionStorage.setItem('s','1');localStorage.clear();localStorage.setItem('babyName','Hanna');localStorage.setItem('birthDate','{birth}');localStorage.setItem('dueDate','{birth}');localStorage.setItem('h_init',new Date().toISOString());localStorage.setItem('h_statsConsent','no');localStorage.setItem('h_statsConsentAt',new Date().toISOString());localStorage.setItem('beikostStartDate','2026-06-01');localStorage.setItem('h_s',{json.dumps(json.dumps(state))})}})()"""
@@ -17,7 +19,7 @@ async def main():
         st={'beikostReady':True,'momentsInit':True,'safetyAck':True,'bdayCeleb':True,'momentsNotify':False,'beikost':{'tried':ALL,'reactions':{}}}
         ctx=await b.new_context(viewport={'width':375,'height':812},is_mobile=True,has_touch=True); await ctx.add_init_script(seed('2025-12-01',st))
         pg=await ctx.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
-        await pg.clock.install(time=NOW); await pg.goto('http://localhost:8765/'); await pg.wait_for_timeout(1500)
+        await pg.clock.install(time=NOW); await pg.goto(BASE); await pg.wait_for_timeout(1500)
         await recipes_tab(pg)
         ok('A1 Ohne Einträge keine Kochbuch-Kachel', await pg.locator('.rf-coll-book').count()==0)
         first=pg.locator('.rec-card').first; rid=(await first.get_attribute('id'))[4:]
@@ -49,7 +51,7 @@ async def main():
         tiles=await pg.evaluate("[...document.querySelectorAll('.rf-coll .rf-coll-t')].map(e=>e.innerText)")
         ok('D1 Kachel hinter Weihnachten', len(tiles)>1 and tiles[0]=='Weihnachten' and tiles[1]=='Unser Kochbuch', tiles)
         ok('D2 Kachel zählt „1 Rezept“', '1 Rezept' in await pg.locator('.rf-coll-book').inner_text())
-        await pg.screenshot(path='/home/claude/shots/kb_liste_375.png')
+        await pg.screenshot(path=out('kb_liste_375.png'))
         await pg.locator('.rf-coll-book').click(); await pg.wait_for_timeout(500)
         ok('D3 Sammlung aktiv als Kachel', 'Unser Kochbuch' in await pg.locator('.rf-coll.on').inner_text() and await pg.locator('.rf-active-coll').count()==0)
         ids=await pg.evaluate("[...document.querySelectorAll('#bk-recipe-list .rec-card')].map(e=>e.id.slice(4))")
@@ -67,14 +69,14 @@ async def main():
         st2={'beikostReady':True,'momentsInit':True,'safetyAck':True,'bdayCeleb':True,'momentsNotify':False}
         ctx=await b.new_context(viewport={'width':360,'height':780},is_mobile=True,has_touch=True); await ctx.add_init_script(seed('2026-05-10',st2))
         pg=await ctx.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
-        await pg.clock.install(time=NOW); await pg.goto('http://localhost:8765/'); await pg.wait_for_timeout(1500)
+        await pg.clock.install(time=NOW); await pg.goto(BASE); await pg.wait_for_timeout(1500)
         await recipes_tab(pg)
         ok('E1 Mit 7 Monaten keine Kachel', await pg.locator('.rf-coll-book').count()==0)
         first=pg.locator('.rec-card').first; rid=(await first.get_attribute('id'))[4:]
         await first.locator('.rec-hdr').click(); await pg.wait_for_timeout(300)
         await pg.locator(f'#rec-{rid} .rec-cook-btn').click(); await pg.wait_for_timeout(400)
         ok('E2 Neue Zutaten: Fenster „Heute gekocht“', await pg.locator('#modal.open').count()==1 and 'Heute gekocht' in await pg.inner_text('#modal-title-text'))
-        await pg.screenshot(path='/home/claude/shots/kb_fenster_360.png')
+        await pg.screenshot(path=out('kb_fenster_360.png'))
         ow=await pg.evaluate("[document.documentElement.scrollWidth,innerWidth]")
         ok('E3 360 Pixel ohne Querscrollen', ow[0]<=ow[1], ow)
         ok('X2 keine JS-Fehler', not errs, errs)

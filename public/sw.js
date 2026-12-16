@@ -1,11 +1,25 @@
 // Bei JEDER Auslieferung hochzählen, sonst sehen installierte Apps den alten Stand.
-const CACHE = 'babyapp-v45';
+const CACHE = 'babyapp-v52';
 const ASSETS = [
   '/',
   '/index.html',
   '/manifest.json',
   '/rezepte.json',
   '/prep_guide.json',
+  '/spielideen.json',
+  '/entwicklung.json',
+  '/tag_katalog.json',
+  '/css/basis.css',
+  '/css/bereiche.css',
+  '/js/01-grundlagen.js',
+  '/js/02-inhalte-zustand.js',
+  '/js/03-oberflaeche-home.js',
+  '/js/04-beikost.js',
+  '/js/05-mehr-entwicklung.js',
+  '/js/06-outfit.js',
+  '/js/07-rezeptfilter.js',
+  '/js/08-momente-erstes-jahr.js',
+  '/js/09-sicherung-statistik-start.js',
   '/fonts/outfit-latin.woff2',
   '/fonts/figtree-latin.woff2',
   '/icon-192.png',
@@ -46,8 +60,9 @@ self.addEventListener('fetch', e => {
     })());
     return;
   }
-  // Network-first for JSON data files so expert updates are picked up automatically
-  if(e.request.url.endsWith('.json')){
+  // Zuerst aus dem Netz: JSON-Inhalte (neue Rezepte kommen ohne Zutun an) und seit der Aufteilung auch
+  // CSS und JavaScript, damit Skripte immer zum Stand der index.html passen (vorher stand der Code in index.html).
+  if(e.request.url.endsWith('.json')||u.pathname.startsWith('/js/')||u.pathname.startsWith('/css/')){
     e.respondWith((async()=>{
       try{
         const fresh = await fetch(e.request);

@@ -1,0 +1,236 @@
+{
+ "activeNap": {
+  "start": "2026-12-15T08:40:00.000Z",
+  "type": "nap"
+ },
+ "bdayCeleb": true,
+ "beikost": {
+  "reactions": {
+   "avocado": {
+    "date": "2026-06-22",
+    "note": "Leichter Ausschlag am Mund"
+   }
+  },
+  "tried": {
+   "amaranth": "2026-07-01",
+   "apfel": "2026-06-15",
+   "avocado": "2026-06-22",
+   "banane": "2026-06-18"
+  }
+ },
+ "beikostAddMsg": null,
+ "beikostAgeOverride": {
+  "ananas": true
+ },
+ "beikostCollapsed": {
+  "fette-wuerzen": false,
+  "gemuese": true,
+  "getreide": false,
+  "obst": false,
+  "proteine": true
+ },
+ "beikostCustom": [
+  {
+   "category": "gemuese",
+   "custom": true,
+   "id": "custom-pastinakenchips",
+   "minAgeMonths": 10,
+   "name": "Pastinakenchips"
+  }
+ ],
+ "beikostHubTab": "recipes",
+ "beikostReady": true,
+ "beikostRecipeFilter": "all",
+ "beikostRecipeQuery": "",
+ "beikostRecipeSearchOpen": false,
+ "beikostSigns": {
+  "interesse": true,
+  "sitzen": true
+ },
+ "bkStartHidden": true,
+ "bkStartOpen": false,
+ "deletedLocalEvents": [],
+ "evRanks": {},
+ "famHidden": false,
+ "famRulesAck": true,
+ "famSteps": {
+  "abend": true,
+  "mittag": false
+ },
+ "feedings": [
+  {
+   "id": 1734240000000,
+   "ml": null,
+   "ts": "2026-12-15T06:00:00.000Z",
+   "type": "breast"
+  },
+  {
+   "id": 1734250000000,
+   "ml": 180,
+   "ts": "2026-12-15T09:30:00.000Z",
+   "type": "bottle"
+  }
+ ],
+ "footCm": 12.5,
+ "homeHidden": [
+  "outfit"
+ ],
+ "icalEvents": [],
+ "icalImport": {
+  "count": 0,
+  "detail": "",
+  "fetchedAt": null,
+  "status": "idle"
+ },
+ "icalUrl": "",
+ "ideaFav": {
+  "Küchenkonzert": true
+ },
+ "ideaTried": {
+  "Kissenlandschaft": "2026-11-02",
+  "Küchenkonzert": "2026-11-10",
+  "Winke, winke": "2026-10-01"
+ },
+ "kitaCheck": {
+  "0": true,
+  "3": false
+ },
+ "kitaStart": "2027-01-11",
+ "memoriesSeen": true,
+ "moments": {
+  "beikost6m": {
+   "date": "2026-12-15",
+   "seen": false
+  },
+  "birthday1": {
+   "date": "2026-12-01",
+   "seen": true
+  },
+  "first-spoon": {
+   "date": "2026-06-15",
+   "food": "Apfel",
+   "seen": true
+  },
+  "first-tooth": {
+   "date": "2026-11-02",
+   "seen": false,
+   "tooth": "Oben links"
+  }
+ },
+ "momentsInit": true,
+ "momentsLastPopup": "2026-11-02",
+ "momentsNotify": false,
+ "ms": {
+  "26-2": true,
+  "4-0": true,
+  "4-1": true,
+  "8-0": true
+ },
+ "msDate": {
+  "26-2": "2026-06-20",
+  "4-0": "2026-01-02"
+ },
+ "naps": [
+  {
+   "end": "2026-12-14T10:05:00.000Z",
+   "start": "2026-12-14T09:10:00.000Z",
+   "type": "nap"
+  },
+  {
+   "end": "2026-12-15T05:30:00.000Z",
+   "start": "2026-12-14T19:00:00.000Z",
+   "type": "night"
+  }
+ ],
+ "notes": [
+  {
+   "date": "02.11.2026",
+   "id": 1730540000000,
+   "text": "Erster Zahn oben links gesehen"
+  },
+  {
+   "date": "20.11.2026",
+   "id": 1732100000000,
+   "text": "Mag Kürbis lieber warm"
+  }
+ ],
+ "portionAdults": 3,
+ "prepNotes": {
+  "apfel": "Gedünstet und püriert am liebsten"
+ },
+ "profileHeight": [
+  {
+   "date": "01.09.2026",
+   "val": 71
+  },
+  {
+   "date": "01.12.2026",
+   "val": 76
+  }
+ ],
+ "profileWeight": [
+  {
+   "date": "01.09.2026",
+   "val": 7.4
+  },
+  {
+   "date": "01.12.2026",
+   "val": 8.9
+  }
+ ],
+ "recipeBook": {
+  "bratapfel-kleinkind": "2026-12-10T18:00:00.000Z"
+ },
+ "recipeExpanded": {},
+ "recipePrefs": {
+  "ageOn": true,
+  "avoid": [
+   "nuesse"
+  ],
+  "diet": "vegetarisch"
+ },
+ "recipesCooked": {
+  "apfelmark-waffeln": "2026-12-01",
+  "bratapfel-kleinkind": "2026-12-10"
+ },
+ "rfHintClosed": true,
+ "roomTemp": {
+  "drinnen": 20,
+  "schlafen": 18
+ },
+ "safetyAck": true,
+ "seasonHidden": {
+  "weihnachten": 2025
+ },
+ "sleepDaily": [
+  {
+   "date": "2026-12-13",
+   "napCount": 2,
+   "totalMin": 150,
+   "typicalStart": "09:15"
+  }
+ ],
+ "teething": {
+  "teeth": {
+   "ul-a": {
+    "date": "2026-11-02",
+    "status": "present"
+   },
+   "ul-b": {
+    "date": null,
+    "status": "teething"
+   }
+  }
+ },
+ "vorsorge": {
+  "u6": {
+   "done": "2026-12-01",
+   "fragen": [
+    "Wie viel Milch noch?"
+   ]
+  },
+  "u7": {
+   "termin": "2027-06-10T09:30"
+  }
+ }
+}

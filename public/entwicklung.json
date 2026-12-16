@@ -1,0 +1,1245 @@
+{
+ "hinweis": [
+  "Inhalte des Bereichs Entwicklung. Regeln in docs/ARCHITEKTUR.md (Abschnitt Inhaltsdateien).",
+  "meilensteine: je Lebenswoche ein Text und die Meilensteine. Abgehakte Meilensteine sind unter Woche und Position gespeichert, deshalb nie umsortieren und nichts aus der Mitte löschen. Neue Meilensteine nur in meilensteinErgaenzungen hinten anhängen.",
+  "phasen: die sechs Phasen in fester Reihenfolge. spielzeug und lieder gehören über die Position zu den Phasen."
+ ],
+ "meilensteine": {
+  "4": {
+   "context": "Die ersten Wochen drehen sich ums Ankommen: Dein Baby lernt, Reize zu verarbeiten, und sendet erste Bindungssignale.",
+   "items": [
+    {
+     "text": "Fixiert Gesichter",
+     "cat": "kognitiv",
+     "tip": "Blickkontakt auf etwa 20 bis 30 Zentimeter Abstand, so weit sieht dein Baby anfangs am besten. Dabei langsam sprechen und Mimik zeigen."
+    },
+    {
+     "text": "Zuckt bei lauten Geräuschen",
+     "cat": "motorik",
+     "tip": "Angeborener Schreckreflex (Moro-Reflex), kein Training nötig. Er verschwindet meist zwischen dem 3. und 6. Monat."
+    },
+    {
+     "text": "Trinkt mindestens 8× täglich",
+     "cat": "sozial",
+     "tip": "Nach Bedarf stillen oder füttern, ein fester Rhythmus ist in diesem Alter noch nicht nötig."
+    },
+    {
+     "text": "Beruhigt sich durch vertraute Stimme oder Körperkontakt",
+     "cat": "sozial",
+     "tip": "Viel Körperkontakt, Tragen und ruhiges Sprechen. Du kannst dein Baby in diesem Alter nicht verwöhnen."
+    }
+   ]
+  },
+  "6": {
+   "context": "Jetzt zeigen sich die ersten bewussten sozialen Reaktionen, für viele Eltern ein besonders schöner Moment.",
+   "items": [
+    {
+     "text": "Erstes soziales Lächeln",
+     "cat": "sozial",
+     "tip": "Lächle zurück und reagiere prompt, so lernt dein Baby: Mein Lächeln bewirkt etwas."
+    },
+    {
+     "text": "Hebt kurz den Kopf in Bauchlage",
+     "cat": "motorik",
+     "tip": "Mehrmals täglich kurze, beaufsichtigte Bauchlage (Tummy Time), solange dein Baby wach und zufrieden ist."
+    },
+    {
+     "text": "Wendet sich vertrauten Stimmen zu",
+     "cat": "kognitiv",
+     "tip": "Viel mit deinem Baby sprechen, auch beim Wickeln und Tragen. Stimme und Gesicht verbinden sich."
+    },
+    {
+     "text": "Öffnet die Fäuste zeitweise",
+     "cat": "motorik",
+     "tip": "Einen Greifling in die Hand legen und die Handflächen sanft streicheln."
+    }
+   ]
+  },
+  "8": {
+   "context": "Die Interaktion wird lebendiger: Dein Baby „erzählt“ mit Lauten und Mimik und interessiert sich stärker für seine Umgebung.",
+   "items": [
+    {
+     "text": "Gurrt & \"erzählt\"",
+     "cat": "sprache",
+     "tip": "Gesprächspausen lassen, damit dein Baby „antworten“ kann, so entsteht der erste Dialogrhythmus."
+    },
+    {
+     "text": "Verfolgt Gegenstände mit Augen",
+     "cat": "kognitiv",
+     "tip": "Kontrastreiche Bilder oder Spielzeuge (zum Beispiel schwarz-weiß) unterstützen das Sehen."
+    },
+    {
+     "text": "Lächelt als Reaktion",
+     "cat": "sozial",
+     "tip": "Grimassen, Singen und sanfte Gesichtsspiele kommen jetzt oft besonders gut an."
+    },
+    {
+     "text": "Öffnet und schließt die Hände bewusster",
+     "cat": "motorik",
+     "tip": "Greiflinge oder Stoffspielzeug in Reichweite legen; gezieltes Greifen kommt erst später."
+    }
+   ]
+  },
+  "10": {
+   "context": "Kopf und Körper werden besser kontrolliert, und das Lachen wird lauter und ansteckender.",
+   "items": [
+    {
+     "text": "Lacht laut",
+     "cat": "sozial",
+     "tip": "Kitzeln, Kuckuck und übertriebene Mimik lösen oft das erste laute Lachen aus."
+    },
+    {
+     "text": "Hält Kopf in Bauchlage stabil",
+     "cat": "motorik",
+     "tip": "Bauchlage weiter täglich üben, auch auf deinem Bauch oder Arm."
+    },
+    {
+     "text": "Verfolgt Dinge 180°",
+     "cat": "kognitiv",
+     "tip": "Ein Spielzeug langsam von einer Seite zur anderen über die gesamte Blickbreite bewegen."
+    },
+    {
+     "text": "Führt die Hände vor dem Körper zusammen",
+     "cat": "motorik",
+     "tip": "In Rückenlage mit freien Armen spielen lassen, ein Spielbogen kann dazu anregen."
+    }
+   ]
+  },
+  "12": {
+   "context": "Mit rund drei Monaten wird dein Baby zum aktiveren Gesprächspartner und erkundet seine Umgebung gezielter.",
+   "items": [
+    {
+     "text": "Dreht Kopf zu Geräuschen",
+     "cat": "kognitiv",
+     "tip": "Leise Geräusche (Rassel, deine Stimme) von der Seite machen und beobachten, ob dein Baby sich zuwendet."
+    },
+    {
+     "text": "Greift nach Gegenständen",
+     "cat": "motorik",
+     "tip": "Einen Greifling in Reichweite halten, statt ihn direkt in die Hand zu drücken."
+    },
+    {
+     "text": "Stützt sich auf Unterarme",
+     "cat": "motorik",
+     "tip": "Weiter kurze, regelmäßige Bauchlage-Einheiten; ein Spielzeug auf Augenhöhe motiviert."
+    },
+    {
+     "text": "Macht erste Vokal-Laute („aaah“, „oooh“)",
+     "cat": "sprache",
+     "tip": "Laute nachahmen und kurz warten, dein Baby antwortet oft nach einer Pause."
+    }
+   ]
+  },
+  "14": {
+   "context": "Die Neugier wächst spürbar: Hände, Füße und alles in Reichweite werden jetzt intensiv erkundet.",
+   "items": [
+    {
+     "text": "Hält Rassel kurz",
+     "cat": "motorik",
+     "tip": "Leichte Rasseln oder Greiflinge anbieten, die gut in kleine Hände passen."
+    },
+    {
+     "text": "Erkennt Eltern sicher",
+     "cat": "sozial",
+     "tip": "Vertraute Gesichter und Stimmen geben Sicherheit, kleine Rituale (zum Beispiel dasselbe Begrüßungslied) helfen."
+    },
+    {
+     "text": "Babbelt erste Vokale",
+     "cat": "sprache",
+     "tip": "Antworten, nachsprechen, Pausen lassen, so üben beide den Gesprächswechsel."
+    },
+    {
+     "text": "Bringt Hände und Gegenstände zum Mund",
+     "cat": "motorik",
+     "tip": "Normales Erkunden. Spielzeug sauber halten und darauf achten, dass nichts klein genug zum Verschlucken ist."
+    }
+   ]
+  },
+  "16": {
+   "context": "Viele Babys werden jetzt aktiver und mobiler. Auch der Schlaf kann sich in dieser Phase noch einmal verändern (häufig als „4-Monats-Schub“ bekannt).",
+   "items": [
+    {
+     "text": "Rollt Seite→Rücken",
+     "cat": "motorik",
+     "tip": "Genug freie, feste Fläche zum Üben geben, und nie unbeaufsichtigt auf erhöhten Flächen wie Wickeltisch oder Sofa lassen."
+    },
+    {
+     "text": "Greift gezielt",
+     "cat": "motorik",
+     "tip": "Verschiedene Materialien und Formen zum Greifen anbieten (weich, glatt, geriffelt)."
+    },
+    {
+     "text": "Lacht bei Versteckspiel",
+     "cat": "sozial",
+     "tip": "Kuckuck-Spiele mit Tuch oder Händen, die Überraschung macht den Spaß."
+    },
+    {
+     "text": "Erkennt vertraute Gesichter und Stimmen deutlich",
+     "cat": "kognitiv",
+     "tip": "Auch Fremdeln kann sich in den nächsten Monaten ankündigen, ein gutes Zeichen für die Bindung."
+    }
+   ]
+  },
+  "18": {
+   "context": "Die Welt wird „begreifbarer“: Dein Baby richtet sich auf, probiert Laute aus und reagiert gezielt auf Stimmen.",
+   "items": [
+    {
+     "text": "Stützt sich auf Händen",
+     "cat": "motorik",
+     "tip": "In Bauchlage ein Spielzeug etwas höher legen, damit dein Baby sich aufstützt."
+    },
+    {
+     "text": "Babbelt Doppelsilben",
+     "cat": "sprache",
+     "tip": "Silben zurückgeben und leicht variieren („ba-ba“ → „ba-da“)."
+    },
+    {
+     "text": "Dreht sich nach Stimmen",
+     "cat": "kognitiv",
+     "tip": "Von verschiedenen Seiten ansprechen; vertraute Stimmen und Lieder sind besonders spannend."
+    },
+    {
+     "text": "Zeigt Interesse an Spiegelbildern",
+     "cat": "sozial",
+     "tip": "Ein bruchsicherer Spiegel in Bodenhöhe ist jetzt ein tolles Spielzeug."
+    }
+   ]
+  },
+  "20": {
+   "context": "Rumpfkontrolle und Freude am Greifen nehmen zu. Auch das Interesse an Essen deutet sich an, ob dein Baby bereit für Beikost ist, zeigen mehrere Anzeichen, nicht allein das Alter.",
+   "items": [
+    {
+     "text": "Rollt Rücken→Bauch",
+     "cat": "motorik",
+     "tip": "Auf dem Boden ein Spielzeug seitlich legen, damit dein Baby sich dreht, um es zu erreichen."
+    },
+    {
+     "text": "Hält Spielzeug mit beiden Händen",
+     "cat": "motorik",
+     "tip": "Größere, leichte Spielzeuge anbieten, die beide Hände brauchen."
+    },
+    {
+     "text": "Zeigt Freude deutlich",
+     "cat": "sozial",
+     "tip": "Auf die Freude eingehen und mitlachen, das stärkt die Bindung."
+    },
+    {
+     "text": "Zeigt Interesse am Essen der Erwachsenen",
+     "cat": "sozial",
+     "tip": "Allein noch kein Startsignal für Beikost, die Bereitschaft hängt von mehreren Anzeichen ab, nicht nur vom Interesse."
+    }
+   ]
+  },
+  "24": {
+   "context": "Die Hälfte des ersten Jahres ist geschafft. Viele Babys werden jetzt mobiler und erkunden vieles mit dem Mund.",
+   "items": [
+    {
+     "text": "Sitzt mit Unterstützung",
+     "cat": "motorik",
+     "tip": "Angelehnt sitzen (zum Beispiel im Schoß) üben; auf weiche Unterlage und Reichweite achten."
+    },
+    {
+     "text": "Kaut auf Beißringen",
+     "cat": "motorik",
+     "tip": "Kühle (nicht gefrorene) Beißringe anbieten, das tut beim Zahnen gut und trainiert die Mundmotorik."
+    },
+    {
+     "text": "Ahmt Mimik nach",
+     "cat": "sozial",
+     "tip": "Gesichter schneiden und Mimik spiegeln, dein Baby übt durch Nachahmen."
+    },
+    {
+     "text": "Zeigt erste Anzeichen von Fremdeln",
+     "cat": "sozial",
+     "tip": "Völlig normal und ein Zeichen starker Bindung. Nähe geben, nicht zur Begrüßung drängen."
+    }
+   ]
+  },
+  "28": {
+   "context": "Mobilität steht im Fokus: Sitzen, Drehen und der Wunsch, Dinge zu erreichen, nehmen deutlich zu.",
+   "items": [
+    {
+     "text": "Sitzt kurz alleine",
+     "cat": "motorik",
+     "tip": "Auf weichem Untergrund üben lassen; Spielzeug leicht außer Reichweite legen, um Bewegung zu motivieren."
+    },
+    {
+     "text": "Gibt Spielzeug von Hand zu Hand",
+     "cat": "motorik",
+     "tip": "Verschiedene Spielzeuge anbieten und zusehen, das Übergeben fördert die Handkoordination."
+    },
+    {
+     "text": "Reagiert auf Namen",
+     "cat": "sprache",
+     "tip": "Den Namen im Alltag oft verwenden; wenn dein Baby sich umdreht, freudig reagieren."
+    },
+    {
+     "text": "Spielt „Kuckuck“ aktiv mit",
+     "cat": "sozial",
+     "tip": "Versteckspiele fördern das Verständnis, dass Dinge auch da sind, wenn man sie nicht sieht."
+    }
+   ]
+  },
+  "32": {
+   "context": "Dein Baby experimentiert mit Ursache und Wirkung, und mit seiner Beweglichkeit.",
+   "items": [
+    {
+     "text": "Robbt oder krabbelt",
+     "cat": "motorik",
+     "tip": "Nicht jedes Baby krabbelt klassisch: Robben, Rutschen oder Überspringen sind ebenfalls normale Wege."
+    },
+    {
+     "text": "Zieht sich hoch",
+     "cat": "motorik",
+     "tip": "Stabile, nicht kippende Möbel als Haltehilfe zulassen und Kanten sichern."
+    },
+    {
+     "text": "Sagt \"mama\"/\"dada\"",
+     "cat": "sprache",
+     "tip": "Meist zunächst noch unspezifisches Brabbeln, ob es schon „gemeint“ ist, zeigt sich oft erst später. Silben einfach zurückgeben."
+    },
+    {
+     "text": "Versteht einfache Zusammenhänge (zum Beispiel Klappern macht Geräusch)",
+     "cat": "kognitiv",
+     "tip": "Spielzeug mit Ursache und Wirkung anbieten: Rasseln, Stapelbecher, Quietschtiere."
+    }
+   ]
+  },
+  "36": {
+   "context": "Der Wunsch nach Selbstständigkeit meldet sich: beim Essen, beim Spielen und beim Erkunden.",
+   "items": [
+    {
+     "text": "Krabbelt sicher",
+     "cat": "motorik",
+     "tip": "Eine sichere, freie Bodenfläche lädt zum Krabbeln ein; Treppen sichern."
+    },
+    {
+     "text": "Steht mit Unterstützung",
+     "cat": "motorik",
+     "tip": "Beim Hochziehen Möbelkanten sichern. Drinnen barfuß fördert Gleichgewicht und Fußmuskulatur."
+    },
+    {
+     "text": "Versteht \"nein\"",
+     "cat": "sprache",
+     "tip": "Ruhig und mit Gestik begleiten; Gefahrenquellen lieber aus dem Weg räumen, als ständig „nein“ zu sagen."
+    },
+    {
+     "text": "Winkt \"tschüss\"",
+     "cat": "sozial",
+     "tip": "Winken, Klatschen und „Patschehändchen“ vormachen, das Nachahmen kommt oft erst nach einigen Wochen."
+    }
+   ]
+  },
+  "40": {
+   "context": "Stehen, Entlanglaufen und erste Wörter rücken näher, jedes Baby hat dabei sein ganz eigenes Tempo.",
+   "items": [
+    {
+     "text": "Läuft an Möbeln entlang",
+     "cat": "motorik",
+     "tip": "Möbelreihen ohne große Lücken erleichtern das Üben; auf weichen Boden darunter achten."
+    },
+    {
+     "text": "Pinzettengriff",
+     "cat": "motorik",
+     "tip": "Weiche, kleine Fingerfood-Stücke zum Selbstessen anbieten, immer unter Aufsicht (Verschluckungsgefahr)."
+    },
+    {
+     "text": "Ahmt Gesten nach",
+     "cat": "sozial",
+     "tip": "Vormachen und zum Nachmachen einladen (Klatschen, Winken, Turm umwerfen)."
+    },
+    {
+     "text": "Legt Gegenstände in einen Behälter und nimmt sie wieder heraus",
+     "cat": "kognitiv",
+     "tip": "Dosen, Körbchen und Bausteine zum Ein- und Ausräumen anbieten."
+    }
+   ]
+  },
+  "44": {
+   "context": "Kurz vor dem ersten Geburtstag zeigen viele Babys wachsendes Interesse an Sprache und ersten eigenen Schritten.",
+   "items": [
+    {
+     "text": "Steht kurz alleine",
+     "cat": "motorik",
+     "tip": "Genug Zeit ohne Schuhe auf sicherem Boden für ein gutes Gleichgewichtsgefühl."
+    },
+    {
+     "text": "Erste bedeutungsvolle Worte",
+     "cat": "sprache",
+     "tip": "Große Spannbreite: Manche Kinder sprechen erst deutlich später. Vorlesen und Benennen im Alltag hilft."
+    },
+    {
+     "text": "Zeigt auf Dinge",
+     "cat": "sprache",
+     "tip": "Auf das Gezeigte eingehen und es benennen („Ja, das ist ein Ball!“)."
+    },
+    {
+     "text": "Sucht Verstecktes (Spielzeug unter einem Tuch)",
+     "cat": "kognitiv",
+     "tip": "Ein Spielzeug vor den Augen deines Babys unter einem Tuch verstecken und gemeinsam suchen."
+    }
+   ]
+  },
+  "48": {
+   "context": "Der erste Geburtstag rückt näher: Viele Kinder machen jetzt große Sprünge bei Mobilität und Sprache, aber auch hier gilt: Jedes Tempo ist in Ordnung.",
+   "items": [
+    {
+     "text": "Erste Schritte alleine",
+     "cat": "motorik",
+     "tip": "Drinnen barfuß laufen lassen, das fördert Balance und Fußmuskulatur."
+    },
+    {
+     "text": "Versteht einfache Aufgaben",
+     "cat": "kognitiv",
+     "tip": "Im Alltag kleine Mitmach-Aufgaben geben („Gibst du Papa den Ball?“)."
+    },
+    {
+     "text": "Sagt 5 bis 10 Wörter",
+     "cat": "sprache",
+     "tip": "Eher ein Ziel für die nächsten Monate, mit etwa einem Jahr sind es oft erst 1 bis 3 Wörter. Vorlesen und Benennen hilft."
+    },
+    {
+     "text": "Benutzt Alltagsgegenstände richtig (Löffel, Becher, Telefon-Spiel)",
+     "cat": "kognitiv",
+     "tip": "Alltagsgegenstände zum Nachahmen anbieten (Löffel, Haarbürste, Spielzeugtelefon)."
+    }
+   ]
+  },
+  "52": {
+   "context": "Der erste Geburtstag ist da, ein guter Moment, um auf ein ereignisreiches erstes Jahr zurückzublicken.",
+   "items": [
+    {
+     "text": "Läuft sicher",
+     "cat": "motorik",
+     "tip": "Jedes Tempo ist normal, manche Kinder laufen erst mit 15 bis 18 Monaten sicher."
+    },
+    {
+     "text": "Trinkt aus Becher selbst",
+     "cat": "motorik",
+     "tip": "Weiter geduldig üben lassen; Kleckern gehört dazu."
+    },
+    {
+     "text": "Zeigt auf Bilder",
+     "cat": "sprache",
+     "tip": "Bilderbücher gemeinsam anschauen und benennen, was zu sehen ist."
+    },
+    {
+     "text": "Stapelt 2 bis 3 Würfel",
+     "cat": "kognitiv",
+     "tip": "Oft klappt das erst im Laufe des zweiten Lebensjahres, einfach spielerisch anbieten, ohne Druck."
+    }
+   ]
+  },
+  "56": {
+   "context": "Mit dem ersten Geburtstag beginnt die Kleinkindzeit: Viele Kinder üben jetzt das Gehen, probieren erste Wörter aus und wollen vieles selbst machen.",
+   "items": [
+    {
+     "text": "Geht an einer Hand oder macht freie Schritte",
+     "cat": "motorik",
+     "tip": "Auf sicherem Boden üben lassen, barfuß oder mit rutschfesten Socken. Das Tempo bestimmt dein Kind, das Laufen beginnt bei gesunden Kindern in einem weiten Zeitfenster, oft zwischen etwa 9 und 17 Monaten."
+    },
+    {
+     "text": "Isst einen Teil des Essens selbst mit den Fingern",
+     "cat": "motorik",
+     "tip": "Weiche, mundgerechte Stücke anbieten und Kleckern aushalten, das übt Greifen und Selbstständigkeit. Beim Essen immer in der Nähe bleiben (Verschluckungsgefahr)."
+    },
+    {
+     "text": "Zeigt mit dem Finger, wenn es etwas haben möchte",
+     "cat": "sprache",
+     "tip": "Das Gezeigte benennen und kurz antworten („Ja, der Ball!“), so lernt dein Kind, dass Zeigen und Sprechen etwas bewirken."
+    },
+    {
+     "text": "Rollt oder wirft einen Ball hin und her",
+     "cat": "sozial",
+     "tip": "Einen weichen Ball zurückrollen und abwechselnd „dran sein“, das übt Abwarten und gemeinsames Spielen."
+    }
+   ]
+  },
+  "60": {
+   "context": "Dein Kind wird selbstständiger: Es probiert aus, was geht, und testet dabei auch, wo Grenzen liegen.",
+   "items": [
+    {
+     "text": "Läuft frei durch das Zimmer",
+     "cat": "motorik",
+     "tip": "Ecken und Kanten sichern und Platz schaffen. Hinfallen gehört zum Lernen dazu."
+    },
+    {
+     "text": "Macht Kritzelstriche mit einem dicken Stift",
+     "cat": "motorik",
+     "tip": "Dicke Wachsmalstifte und großes Papier auf dem Boden anbieten, nur unter Aufsicht, weil Stifte schnell im Mund landen."
+    },
+    {
+     "text": "Zeigt Zuneigung (Umarmen, Küsschen, Kuscheltier drücken)",
+     "cat": "sozial",
+     "tip": "Zuneigung erwidern und benennen („Das war ein lieber Kuss“)."
+    },
+    {
+     "text": "Schaut zu einem bekannten Gegenstand, wenn du ihn benennst",
+     "cat": "kognitiv",
+     "tip": "Im Alltag Dinge benennen („Wo ist der Ball?“) und kurz warten, bis dein Kind hinschaut."
+    }
+   ]
+  },
+  "65": {
+   "context": "Mit etwa 15 Monaten verstehen viele Kinder schon mehr, als sie sagen können, erst kommt das Verstehen, dann das Sprechen.",
+   "items": [
+    {
+     "text": "Hockt sich hin und steht wieder auf",
+     "cat": "motorik",
+     "tip": "Spielzeug auf den Boden legen, damit dein Kind sich bücken und wieder aufrichten übt."
+    },
+    {
+     "text": "Sagt ein bis zwei Wörter außer „Mama“ und „Papa“",
+     "cat": "sprache",
+     "tip": "Auch Lautmalereien zählen („wau“, „brumm“). Die Spannbreite ist groß, wichtig ist, dass dein Kind zeigt, schaut und sich verständlich macht."
+    },
+    {
+     "text": "Folgt einfachen Aufforderungen mit Wort und Geste („Gib mir den Ball“)",
+     "cat": "kognitiv",
+     "tip": "Wort und Geste kombinieren und nur eine Aufgabe auf einmal stellen."
+    },
+    {
+     "text": "Zeigt dir Dinge, die es mag",
+     "cat": "sozial",
+     "tip": "Hinschauen, benennen und gemeinsam bestaunen, so entsteht geteilte Aufmerksamkeit, eine wichtige Grundlage fürs Sprechenlernen."
+    }
+   ]
+  },
+  "74": {
+   "context": "Bewegung wird vielfältiger: Klettern, Schieben und Tragen stehen hoch im Kurs, und der Wortschatz wächst Stück für Stück.",
+   "items": [
+    {
+     "text": "Klettert auf Sofa oder Stuhl",
+     "cat": "motorik",
+     "tip": "Weiche Kissen am Boden und eine „Kletterlandschaft“ anbieten; Fenster, Regale und Treppen sichern. Kletterer sind schneller höher als gedacht."
+    },
+    {
+     "text": "Schiebt oder zieht Spielzeug beim Gehen",
+     "cat": "motorik",
+     "tip": "Ein stabiles Schiebe- oder Ziehspielzeug oder eine leere Kiste zum Schieben anbieten."
+    },
+    {
+     "text": "Sagt drei oder mehr Wörter außer „Mama“ und „Papa“",
+     "cat": "sprache",
+     "tip": "Vorlesen, singen und den Alltag begleitend kommentieren („Jetzt ziehen wir die Schuhe an“). Jedes Kind lernt in seinem Tempo."
+    },
+    {
+     "text": "Ahmt Hausarbeit nach (Fegen, Wischen, Kochen)",
+     "cat": "kognitiv",
+     "tip": "Kleine Besen, Tücher oder Töpfe zum Mitmachen bereitlegen. Nachahmen ist Lernen."
+    }
+   ]
+  },
+  "78": {
+   "context": "Mit anderthalb Jahren erkunden viele Kinder selbstbewusst die Welt, bleiben aber gern in deiner Nähe. Auch die ersten Trotzmomente gehören oft dazu.",
+   "items": [
+    {
+     "text": "Versucht, mit dem Löffel zu essen",
+     "cat": "motorik",
+     "tip": "Einen Löffel in die Hand geben und üben lassen, auch wenn vieles danebengeht. Ein zweiter Löffel für dich hilft beim Füttern."
+    },
+    {
+     "text": "Hilft beim Anziehen (Arm in den Ärmel, Fuß heben)",
+     "cat": "sozial",
+     "tip": "Kleidungsstücke benennen, genug Zeit einplanen und das Mitmachen loben."
+    },
+    {
+     "text": "Folgt einfachen Anweisungen ohne Gesten",
+     "cat": "kognitiv",
+     "tip": "Kurze Sätze mit nur einem Schritt („Bring mir den Ball“)."
+    },
+    {
+     "text": "Entfernt sich von dir, schaut aber immer wieder nach dir",
+     "cat": "sozial",
+     "tip": "Das ist gesunde Bindung: sicherer Hafen und Entdeckerlust. Ein freundliches Zurücknicken reicht meist."
+    }
+   ]
+  },
+  "87": {
+   "context": "Die Sprache nimmt oft Fahrt auf: Viele Kinder lernen jetzt fast täglich neue Wörter. Gleichzeitig wächst der eigene Wille.",
+   "items": [
+    {
+     "text": "Wirft einen Ball",
+     "cat": "motorik",
+     "tip": "Weiche Bälle im Garten oder Flur anbieten; gemeinsam zielen und hin- und herwerfen."
+    },
+    {
+     "text": "Beginnt, zwei Wörter zu verbinden („mehr Milch“)",
+     "cat": "sprache",
+     "tip": "Wiederholen und ergänzen, ohne zu korrigieren: Kind „Ball“, du „Ja, ein roter Ball!“."
+    },
+    {
+     "text": "Zeigt auf Körperteile, wenn du danach fragst",
+     "cat": "kognitiv",
+     "tip": "Beim Baden und Anziehen Körperteile benennen; Lieder wie „Kopf, Schulter, Knie und Fuß“ machen es zum Spiel."
+    },
+    {
+     "text": "Möchte vieles selbst machen („selber!“)",
+     "cat": "sozial",
+     "tip": "Selbstständigkeit zulassen, wo es sicher ist, und Wahlmöglichkeiten statt Befehle geben („Rote oder blaue Socken?“). Das nimmt Druck aus Trotzsituationen."
+    }
+   ]
+  },
+  "95": {
+   "context": "Kurz vor dem zweiten Geburtstag zeigen viele Kinder Interesse an anderen Kindern, am Rollenspiel und am Mitfühlen.",
+   "items": [
+    {
+     "text": "Steigt Treppenstufen mit Festhalten oder Hilfe",
+     "cat": "motorik",
+     "tip": "Treppen mit Gitter sichern und nur mit dir daneben üben lassen."
+    },
+    {
+     "text": "Spielt mit mehreren Spielsachen zusammen (zum Beispiel Essen auf dem Teller)",
+     "cat": "kognitiv",
+     "tip": "Puppen, Autos und Spielgeschirr anbieten. Rollenspiele fördern Fantasie und Sprache."
+    },
+    {
+     "text": "Bemerkt, wenn jemand traurig oder verletzt ist",
+     "cat": "sozial",
+     "tip": "Gefühle benennen („Du bist traurig“) und Trösten vormachen, so lernt dein Kind Mitgefühl."
+    },
+    {
+     "text": "Schaut dich an, um zu sehen, wie du auf Neues reagierst",
+     "cat": "sozial",
+     "tip": "Ruhig und freundlich auf Neues reagieren, dein Kind orientiert sich an deiner Mimik."
+    }
+   ]
+  },
+  "104": {
+   "context": "Der zweite Geburtstag: Aus dem Baby ist ein kleiner Mensch mit eigenem Kopf geworden. Sprache, Bewegung und Spiel entwickeln sich in sehr unterschiedlichem Tempo.",
+   "items": [
+    {
+     "text": "Rennt und kickt einen Ball",
+     "cat": "motorik",
+     "tip": "Viel Bewegung an der frischen Luft; ein weicher Ball und ein freier Platz genügen."
+    },
+    {
+     "text": "Spricht in Zwei-Wort-Sätzen",
+     "cat": "sprache",
+     "tip": "Die Spannbreite ist groß. Wenn du dir Sorgen um die Sprache machst (zum Beispiel kaum Wörter oder wenig Verständnis), sprich die Kinderarztpraxis bei der nächsten Vorsorgeuntersuchung darauf an."
+    },
+    {
+     "text": "Baut einen Turm aus drei oder mehr Bausteinen",
+     "cat": "kognitiv",
+     "tip": "Bausteine in verschiedenen Größen anbieten; gemeinsam bauen und umwerfen macht besonders Spaß."
+    },
+    {
+     "text": "Spielt gern neben und mit anderen Kindern",
+     "cat": "sozial",
+     "tip": "Parallelspiel ist in diesem Alter normal. Kinder spielen oft nebeneinander statt miteinander, und Teilen fällt noch schwer."
+    }
+   ]
+  }
+ },
+ "meilensteinErgaenzungen": {
+  "6": [
+   {
+    "text": "Antwortet mit kleinen Gurrlauten, wenn du sprichst",
+    "cat": "sprache",
+    "tip": "Sprich ruhig und mach Pausen, dein Baby antwortet auf seine Art."
+   }
+  ],
+  "8": [
+   {
+    "text": "Schaut kontrastreiche Muster aufmerksam an",
+    "cat": "kognitiv",
+    "tip": "Schwarz-weiße Bilder in etwa 30 Zentimetern Abstand sind jetzt besonders spannend."
+   }
+  ],
+  "10": [
+   {
+    "text": "Lauscht aufmerksam, wenn du singst oder sprichst",
+    "cat": "sprache",
+    "tip": "Ein Lied beim Wickeln: Wiederholung macht es vertraut."
+   }
+  ],
+  "12": [
+   {
+    "text": "Sucht deinen Blick und hält Blickkontakt",
+    "cat": "sozial",
+    "tip": "Nimm dir kleine Momente nur für Blicke und Lächeln, ohne Handy in der Hand."
+   }
+  ],
+  "14": [
+   {
+    "text": "Betrachtet die eigenen Hände",
+    "cat": "kognitiv",
+    "tip": "Die eigenen Hände sind das erste Spielzeug, einfach schauen lassen."
+   }
+  ],
+  "16": [
+   {
+    "text": "Quietscht und probiert die eigene Stimme aus",
+    "cat": "sprache",
+    "tip": "Mach die Laute nach, so entsteht ein erstes Hin und Her."
+   }
+  ],
+  "20": [
+   {
+    "text": "Reagiert mit Lauten, wenn du es ansprichst",
+    "cat": "sprache",
+    "tip": "Warte nach deinem Satz kurz ab und gib Zeit zum Antworten."
+   },
+   {
+    "text": "Untersucht Dinge mit Mund und Händen",
+    "cat": "kognitiv",
+    "tip": "Große, saubere Gegenstände ohne Kleinteile anbieten, der Mund ist jetzt ein Forschungswerkzeug."
+   }
+  ],
+  "28": [
+   {
+    "text": "Plappert lange Silbenketten („ba-ba-ba“, „da-da-da“)",
+    "cat": "sprache",
+    "tip": "Antworte mit denselben Silben und warte, ob es weitergeht."
+   },
+   {
+    "text": "Lässt Dinge fallen und schaut ihnen hinterher",
+    "cat": "kognitiv",
+    "tip": "Ja, das wird oft wiederholt, so lernt dein Baby Ursache und Wirkung."
+   }
+  ],
+  "32": [
+   {
+    "text": "Fremdelt deutlicher und sucht bei dir Schutz",
+    "cat": "sozial",
+    "tip": "Gib Zeit, sich aus deinem Arm heraus an Neue zu gewöhnen. Fremdeln ist ein gutes Zeichen für Bindung."
+   }
+  ],
+  "36": [
+   {
+    "text": "Schlägt zwei Gegenstände aneinander",
+    "cat": "kognitiv",
+    "tip": "Zwei Holzlöffel oder Becher reichen für das erste Konzert."
+   }
+  ],
+  "40": [
+   {
+    "text": "Versteht bekannte Wörter wie „Ball“ oder „Flasche“",
+    "cat": "sprache",
+    "tip": "Benenne beim Spielen immer wieder, was ihr gerade in der Hand habt."
+   }
+  ],
+  "48": [
+   {
+    "text": "Freut sich über Applaus und wiederholt, was andere zum Lachen bringt",
+    "cat": "sozial",
+    "tip": "Zeig deine Freude deutlich, das stärkt das Selbstvertrauen."
+   }
+  ],
+  "52": [
+   {
+    "text": "Versteht einfache Fragen wie „Wo ist der Ball?“",
+    "cat": "sprache",
+    "tip": "Frag nach Dingen in der Nähe und hilf anfangs mit einem Blick oder Zeigen."
+   }
+  ],
+  "56": [
+   {
+    "text": "Probiert aus, wie Dinge funktionieren (Deckel, Schalter, Türen)",
+    "cat": "kognitiv",
+    "tip": "Steckdosen sichern, Türen mit Klemmschutz versehen, und dann erkunden lassen."
+   }
+  ],
+  "60": [
+   {
+    "text": "Ahmt Tiergeräusche nach („wau“, „muh“)",
+    "cat": "sprache",
+    "tip": "Tierbücher mit Geräuschen machen daraus ein gemeinsames Spiel."
+   }
+  ],
+  "65": [
+   {
+    "text": "Plappert in einer eigenen Sprache mit echter Satzmelodie",
+    "cat": "sprache",
+    "tip": "Antworte, als würdest du jedes Wort verstehen, das Gespräch zählt."
+   }
+  ],
+  "74": [
+   {
+    "text": "Benennt bekannte Dinge auf Bildern",
+    "cat": "sprache",
+    "tip": "Gemeinsam Bilderbücher anschauen und fragen: Was ist das?"
+   },
+   {
+    "text": "Steckt einfache Formen in ein Steckspiel",
+    "cat": "kognitiv",
+    "tip": "Mit Kreis und Quadrat anfangen, mehr Formen kommen später."
+   }
+  ],
+  "87": [
+   {
+    "text": "Fragt mit „Das?“ nach den Namen von Dingen",
+    "cat": "sprache",
+    "tip": "Beantworte jede Frage gern auch zum zehnten Mal."
+   },
+   {
+    "text": "Spielt kurz allein, wenn du in der Nähe bist",
+    "cat": "sozial",
+    "tip": "Bleib erreichbar, ohne mitzuspielen, das gibt Sicherheit und Freiraum."
+   }
+  ],
+  "104": [
+   {
+    "text": "Lernt fast täglich neue Wörter dazu",
+    "cat": "sprache",
+    "tip": "Erzähl, was ihr tut: „Jetzt ziehen wir die Schuhe an.“"
+   },
+   {
+    "text": "Beginnt, Dinge nach Farbe oder Form zu sortieren",
+    "cat": "kognitiv",
+    "tip": "Beim Aufräumen sortieren: alle roten Bausteine in die Kiste."
+   }
+  ]
+ },
+ "phasen": [
+  {
+   "n": [
+    "Ankommen"
+   ],
+   "name": "Ankommen",
+   "m": "0–3 Monate",
+   "range": "0 bis 3 Monate",
+   "startM": 0,
+   "from": 4,
+   "to": 12,
+   "wFrom": 0,
+   "wTo": 13,
+   "intro": "Alles ist neu: Licht, Geräusche, Hunger, Nähe. In diesen Wochen lernt ihr euch kennen.",
+   "areas": {
+    "motorik": "Hebt in Bauchlage kurz den Kopf.",
+    "sprache": "Gurrt und reagiert auf deine Stimme.",
+    "sozial": "Schaut Gesichter lange an. Um die 6. bis 8. Woche kommt oft das erste Lächeln.",
+    "kognitiv": "Folgt einem Gesicht mit den Augen."
+   },
+   "calm": "Viele Babys haben abends Schreiphasen, die um die 6. Woche oft am stärksten sind und danach nachlassen. Tragen, Körperkontakt und wenig Reize helfen. Wenn du an deine Grenzen kommst, leg dein Baby sicher ab und hol dir Hilfe. Niemals schütteln."
+  },
+  {
+   "n": [
+    "Neugier",
+    "erwacht"
+   ],
+   "name": "Neugier erwacht",
+   "m": "3–6 Monate",
+   "range": "3 bis 6 Monate",
+   "startM": 3,
+   "from": 14,
+   "to": 24,
+   "wFrom": 13,
+   "wTo": 26,
+   "intro": "Die Welt wird spannender, und dein Baby will dabei sein.",
+   "areas": {
+    "motorik": "Greift gezielt und beginnt sich zu drehen.",
+    "sprache": "Lacht laut, quietscht und spielt mit Lauten.",
+    "sozial": "Lacht zurück und erkennt vertraute Menschen.",
+    "kognitiv": "Steckt alles in den Mund, so wird die Welt erforscht."
+   },
+   "calm": "Viele Babys trinken jetzt abgelenkt und schlafen unruhiger. Eine ruhige Umgebung beim Trinken und feste Abläufe am Abend helfen."
+  },
+  {
+   "n": [
+    "Ich und",
+    "die anderen"
+   ],
+   "name": "Ich und die anderen",
+   "m": "6–9 Monate",
+   "range": "6 bis 9 Monate",
+   "startM": 6,
+   "from": 28,
+   "to": 36,
+   "wFrom": 26,
+   "wTo": 39,
+   "intro": "__BABY__ entdeckt, dass es vertraute Menschen gibt, und fremde. Gleichzeitig wird die Welt in Reichweite immer größer.",
+   "areas": {
+    "motorik": "Sitzt immer sicherer und robbt oder krabbelt los, oft erst rückwärts.",
+    "sprache": "Plappert Silbenketten wie „ba-ba-ba“ und lauscht genau, wenn du sprichst.",
+    "sozial": "Unterscheidet Vertraute und Fremde. Fremdeln ist jetzt ganz normal.",
+    "kognitiv": "Sucht Dinge, die verschwunden sind, und probiert aus: Was passiert, wenn …?"
+   },
+   "calm": "Viele Babys schlafen jetzt unruhiger, wollen mehr Nähe und weinen, wenn du den Raum verlässt. Das ist kein Rückschritt, sondern zeigt, wie viel gerade im Kopf passiert. Sag kurz „Ich bin gleich wieder da“, und halte es ein."
+  },
+  {
+   "n": [
+    "Erste Wege,",
+    "erste Worte"
+   ],
+   "name": "Erste Wege, erste Worte",
+   "m": "9–12 Monate",
+   "range": "9 bis 12 Monate",
+   "startM": 9,
+   "from": 40,
+   "to": 52,
+   "wFrom": 39,
+   "wTo": 52,
+   "intro": "Aufstehen, zeigen, verstehen: Dein Kind wird zum Gesprächspartner.",
+   "areas": {
+    "motorik": "Zieht sich hoch und läuft an Möbeln entlang.",
+    "sprache": "Versteht einfache Wörter und sagt vielleicht gezielt „Mama“ oder „Papa“.",
+    "sozial": "Zeigt dir Dinge und ahmt Winken und Klatschen nach.",
+    "kognitiv": "Greift mit Daumen und Zeigefinger, räumt aus und ein."
+   },
+   "calm": "Manche Kinder wachen jetzt nachts häufiger auf oder üben im Bett das Hochziehen. Tagsüber viel Bewegung ermöglichen, nachts ruhig hinlegen und wenig sprechen."
+  },
+  {
+   "n": [
+    "Großes",
+    "Entdecken"
+   ],
+   "name": "Großes Entdecken",
+   "m": "12–18 Monate",
+   "range": "12 bis 18 Monate",
+   "startM": 12,
+   "from": 56,
+   "to": 78,
+   "wFrom": 52,
+   "wTo": 78,
+   "intro": "Auf eigenen Füßen wird alles erreichbar, und alles will ausprobiert werden.",
+   "areas": {
+    "motorik": "Macht erste freie Schritte (manche mit 9, manche erst mit 18 Monaten) und klettert.",
+    "sprache": "Sagt einige Wörter und versteht viel mehr, als es sagen kann.",
+    "sozial": "Will helfen und ahmt Alltagsdinge nach.",
+    "kognitiv": "Stapelt, räumt ein, macht Deckel auf und zu."
+   },
+   "calm": "Der Wille wächst schneller als die Worte, Frust und Wutanfälle sind jetzt normal. Gefühle benennen („Du bist wütend, weil …“) und kleine Wahlmöglichkeiten helfen."
+  },
+  {
+   "n": [
+    "Selbst",
+    "machen"
+   ],
+   "name": "Selbst machen",
+   "m": "18–24 Monate",
+   "range": "18 bis 24 Monate",
+   "startM": 18,
+   "from": 87,
+   "to": 104,
+   "wFrom": 78,
+   "wTo": 105,
+   "intro": "„Selber!“ wird zum Lieblingswort.",
+   "areas": {
+    "motorik": "Rennt, kickt einen Ball und steigt mit Festhalten Treppen.",
+    "sprache": "Bildet Zwei-Wort-Sätze, der Wortschatz wächst rasant.",
+    "sozial": "Sagt „ich“ und „meins“ und spielt neben anderen Kindern.",
+    "kognitiv": "Spielt „als ob“: füttert den Teddy oder telefoniert."
+   },
+   "calm": "Wutanfälle können heftig werden. Feste Rituale, Zeit fürs Selbermachen und ruhiges Dabeibleiben helfen. Wenn dein Kind mit 2 Jahren kaum Wörter nutzt, sprich das bei der U7 an."
+  }
+ ],
+ "spielzeug": [
+  {
+   "toys": [
+    [
+     "Kontrastkarten",
+     "Kräftige Muster in etwa 30 Zentimetern Abstand. So weit sieht __BABY__ in den ersten Wochen am besten."
+    ],
+    [
+     "Spieluhr",
+     "Eine ruhige Melodie vor dem Schlafen. Immer dieselbe wird zum vertrauten Zeichen."
+    ],
+    [
+     "Spielbogen",
+     "Ab etwa 6 Wochen: etwas zum Anschauen über der Krabbeldecke, später zum Anstupsen."
+    ],
+    [
+     "Tragetuch oder Trage",
+     "Nähe, Bewegung und dein Herzschlag. Für viele Babys das schönste Spielzeug überhaupt."
+    ],
+    [
+     "Weiche Rassel",
+     "Leicht und leise. Erst schaut __BABY__ nur, bald wird danach gegriffen."
+    ]
+   ],
+   "ev": [
+    [
+     "Dein Gesicht",
+     "Nichts ist spannender: lächeln, Grimassen ziehen, Zunge zeigen."
+    ],
+    [
+     "Bunter Waschlappen",
+     "Langsam vor den Augen hin und her bewegen."
+    ],
+    [
+     "Backpapier",
+     "Raschelt herrlich, wenn du es neben __BABY__ knisterst."
+    ],
+    [
+     "Spiegel",
+     "Ein bruchsicherer Spiegel neben der Krabbeldecke."
+    ]
+   ],
+   "safe": "Im Bett liegt nichts außer __BABY__. Bänder und Schnüre gehören nicht in Reichweite."
+  },
+  {
+   "toys": [
+    [
+     "Greifring",
+     "Leicht und mit einer Hand zu fassen. Gut zum Wechseln von einer Hand in die andere."
+    ],
+    [
+     "Beißring",
+     "Kühlt beim Zahnen, wenn er im Kühlschrank lag. Nie ins Gefrierfach legen."
+    ],
+    [
+     "Rassel",
+     "Schütteln und hören, was passiert. So wird Ursache und Wirkung greifbar."
+    ],
+    [
+     "Spielbogen",
+     "Jetzt wird gegriffen und gezogen. Gut befestigen."
+    ],
+    [
+     "Fühlbuch",
+     "Weiche Seiten mit verschiedenen Stoffen zum Tasten, Knistern und Kauen."
+    ],
+    [
+     "Krabbeldecke",
+     "Viel Zeit auf Bauch und Rücken. Freie Bewegung ist besser als lange in der Wippe."
+    ]
+   ],
+   "ev": [
+    [
+     "Holzlöffel",
+     "Fühlt sich anders an als Plastik und liegt gut in der Hand."
+    ],
+    [
+     "Waschlappen",
+     "Weich, nass, kühl: Jeder fühlt sich anders an."
+    ],
+    [
+     "Kleiner Spiegel",
+     "„Wer ist das?“ Lachen mit dem eigenen Spiegelbild."
+    ],
+    [
+     "Leere Küchenrolle",
+     "Zum Durchschauen und Hineinsprechen."
+    ]
+   ],
+   "safe": "Jetzt wandert alles in den Mund. Was durch eine leere Klopapierrolle passt, ist zu klein zum Spielen."
+  },
+  {
+   "toys": [
+    [
+     "Stapelbecher",
+     "Stapeln, ineinanderstecken, in der Badewanne mit Wasser füllen und ausgießen."
+    ],
+    [
+     "Weicher Ball",
+     "Rollt langsam weg und lockt zum Robben und Krabbeln."
+    ],
+    [
+     "Knistertuch",
+     "Raschelt, ist leicht und perfekt für Kuckuck."
+    ],
+    [
+     "Klappenbuch",
+     "Hinter jeder Klappe versteckt sich etwas. Passt perfekt zum Kuckuckspielen."
+    ],
+    [
+     "Etwas zum Klopfen",
+     "Zwei Holzklötze oder eine kleine Trommel. Krach machen ist jetzt das Größte."
+    ],
+    [
+     "Badespielzeug",
+     "Becher, Gießkanne und Schwimmtiere für die Wanne."
+    ]
+   ],
+   "ev": [
+    [
+     "Topf und Holzlöffel",
+     "Das erste Schlagzeug."
+    ],
+    [
+     "Schüssel und Becher",
+     "Füllen, ausleeren, wieder füllen."
+    ],
+    [
+     "Tücher",
+     "Zum Verstecken und Wiederfinden."
+    ],
+    [
+     "Leere Schachtel",
+     "Ausräumen, hineinschauen, einräumen."
+    ]
+   ],
+   "safe": "__BABY__ wird mobil. Kleinteile vom Boden räumen und Steckdosen sichern."
+  },
+  {
+   "toys": [
+    [
+     "Holzklötze",
+     "Aufeinanderlegen, umwerfen und in eine Dose räumen."
+    ],
+    [
+     "Pappbilderbuch",
+     "Feste Seiten, die __BABY__ selbst umblättern kann."
+    ],
+    [
+     "Steckbox",
+     "Formen einwerfen und staunen, dass sie verschwinden."
+    ],
+    [
+     "Ball",
+     "Rollen, werfen, hinterherkrabbeln."
+    ],
+    [
+     "Musikinstrumente",
+     "Rassel, Glöckchen, kleine Trommel. Laut und leise ausprobieren."
+    ],
+    [
+     "Schiebewagen",
+     "Stabil und schwer genug, dass er nicht wegrollt. Keine Lauflernhilfe zum Hineinsetzen, die gilt als Unfallrisiko."
+    ]
+   ],
+   "ev": [
+    [
+     "Dose mit Deckel",
+     "Auf, zu, rein, raus."
+    ],
+    [
+     "Kochlöffel und Schneebesen",
+     "Zum Rühren und Klopfen."
+    ],
+    [
+     "Kissen",
+     "Zum Hinaufklettern und Draufplumpsen."
+    ],
+    [
+     "Kiste mit Socken",
+     "Ausräumen macht Spaß, und Einräumen bald auch."
+    ]
+   ],
+   "safe": "Jetzt geht es nach oben: schwere Möbel an der Wand befestigen und Treppen mit einem Gitter sichern."
+  },
+  {
+   "toys": [
+    [
+     "Stapelbecher",
+     "Jetzt werden die Becher gezielt gegriffen und selbst aufeinandergestapelt. Umwerfen gehört dazu."
+    ],
+    [
+     "Bauklötze",
+     "Größere Klötze aus Holz oder Stoff zum Bauen und Umwerfen."
+    ],
+    [
+     "Puppe oder Teddy",
+     "Füttern, zudecken, baden: das erste Rollenspiel."
+    ],
+    [
+     "Perlenlabyrinth",
+     "Holzperlen über die Drähte schieben. Das übt Hände und Augen gemeinsam."
+    ],
+    [
+     "Eimer und Schaufel",
+     "Im Sandkasten oder in der Badewanne füllen und ausleeren."
+    ],
+    [
+     "Tierbilderbuch",
+     "Zeigen, benennen, Tierstimmen machen."
+    ]
+   ],
+   "ev": [
+    [
+     "Holzlöffel und Topf",
+     "Kochen wie die Großen."
+    ],
+    [
+     "Wäschekorb",
+     "Rein, raus, drinsitzen."
+    ],
+    [
+     "Schüsseln",
+     "Zum Sortieren nach Farben."
+    ],
+    [
+     "Großer Karton",
+     "Wird zum Haus, zum Auto oder zum Tunnel."
+    ]
+   ],
+   "safe": "Alles wird erreichbar: Putzmittel und Medikamente hoch oben und verschlossen aufbewahren."
+  },
+  {
+   "toys": [
+    [
+     "Rutschauto",
+     "Mit den Füßen anschieben und lenken lernen."
+    ],
+    [
+     "Dicke Wachsmaler",
+     "Liegen gut in der Faust. Ein großes Blatt auf dem Boden festkleben."
+    ],
+    [
+     "Spielküche und Geschirr",
+     "Kochen, servieren, abwaschen: Rollenspiel wie bei den Großen."
+    ],
+    [
+     "Große Klemmbausteine",
+     "Zusammenstecken, auseinanderziehen, Türme bauen. Die großen Steine passen nicht in den Mund."
+    ],
+    [
+     "Holzpuzzle mit Knöpfen",
+     "Drei bis fünf große Teile mit Griffen."
+    ],
+    [
+     "Ball zum Kicken",
+     "Groß und weich, für drinnen und draußen."
+    ]
+   ],
+   "ev": [
+    [
+     "Kochtöpfe mit Deckeln",
+     "Den passenden Deckel finden."
+    ],
+    [
+     "Kartons",
+     "Zum Stapeln und Hineinsetzen."
+    ],
+    [
+     "Kehrschaufel und Besen",
+     "Helfen macht stolz."
+    ],
+    [
+     "Kleiner Rucksack",
+     "Selbst etwas tragen, wie die Großen."
+    ]
+   ],
+   "safe": "Knopfbatterien und Magnete sicher wegräumen. Verschluckt sind sie besonders gefährlich, dann sofort ärztliche Hilfe holen."
+  }
+ ],
+ "lieder": {
+  "early": [
+   {
+    "title": "Schlaf, Kindlein, schlaf",
+    "type": "Schlaflied",
+    "text": "Schlaf, Kindlein, schlaf\nDer Vater hüt't die Schaf\nDie Mutter schüttelt's Bäumelein\nDa fällt herab ein Träumelein\nSchlaf, Kindlein, schlaf\n\nImmer gleiche Melodie und gleiches Tempo: So wird das Lied zum Zeichen fürs Schlafen."
+   },
+   {
+    "title": "Guten Abend, gute Nacht",
+    "type": "Schlaflied",
+    "text": "Guten Abend, gute Nacht\nMit Rosen bedacht\nMit Näglein besteckt\nSchlupf unter die Deck\nMorgen früh, wenn Gott will\nWirst du wieder geweckt\n\nLetzte Worte jeder Zeile leiser werden lassen!"
+   }
+  ],
+  "mid": [
+   {
+    "title": "Hoppe, hoppe, Reiter",
+    "type": "Kniereiter",
+    "text": "Hoppe, hoppe, Reiter\nWenn er fällt, dann schreit er\nFällt er in den Graben\nFressen ihn die Raben\nFällt er in den Sumpf\nMacht der Reiter. PLUMPS!\n\nBeim Plumps die Beine sanft senken!"
+   },
+   {
+    "title": "Backe, backe Kuchen",
+    "type": "Klatschlied",
+    "text": "Backe, backe Kuchen\nDer Bäcker hat gerufen\nWer will guten Kuchen backen\nDer muss haben sieben Sachen:\nEier und Schmalz, Zucker und Salz\nMilch und Mehl\nSafran macht den Kuchen gel!\n\n__BABY__s Hände sanft zusammenklatschen!"
+   }
+  ],
+  "late": [
+   {
+    "title": "Kuckuck, kuckuck",
+    "type": "Versteckspiel",
+    "text": "Kuckuck, kuckuck\nRuft's aus dem Wald\nLasset uns singen\nTanzen und springen\nFrühling, Frühling wird es bald!\n\nGesicht beim „Kuckuck“ hinter den Händen verstecken!"
+   },
+   {
+    "title": "Alle meine Entchen",
+    "type": "Fingerspiel",
+    "text": "Alle meine Entchen\nSchwimmen auf dem See\nKöpfchen in das Wasser\nSchwänzchen in die Höh!\n\nFinger als Entchen schwimmen lassen!"
+   }
+  ]
+ }
+}

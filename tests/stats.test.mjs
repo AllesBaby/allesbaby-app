@@ -1,5 +1,8 @@
 // Test der Zähl-Logik ohne Netlify (Speicher wird nachgebildet).
-import assert from 'node:assert/strict';
+import A from 'node:assert/strict';
+// Zählt die Prüfungen, damit `npm test` eine Gesamtzahl melden kann
+let n = 0;
+const assert = { equal: (...a) => { n++; A.equal(...a); }, ok: (...a) => { n++; A.ok(...a); } };
 import { counterFor, increment, lastDays, renderStatsPage, dayKey, cleanupOld } from '../netlify/lib/stats.mjs';
 
 const mem = new Map();
@@ -29,3 +32,4 @@ const removed = await cleanupOld(store, d);
 assert.equal(removed, 1); assert.ok(!mem.has('tag/2025-08-01')); assert.ok(mem.has(`tag/${dayKey(d)}`));
 assert.equal(await cleanupOld(store, d), 0, 'nur einmal pro Tag');
 console.log('Alle Statistik-Tests bestanden.');
+console.log(`${n}/${n} bestanden`);

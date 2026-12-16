@@ -1,5 +1,7 @@
 import asyncio,json,datetime,re
 from playwright.async_api import async_playwright
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from helfer import BASE, PUBLIC, out
 R=[]
 def ok(n,c,i=''): R.append(('PASS' if c else 'FAIL',n,i))
 BAD=re.compile(r' [–—] |—|(?<![\w.])(Mon|Wo|Std|Min|ca|bzw|z\.\s?B)\.')
@@ -8,7 +10,7 @@ def seed(birth,state,extra=''):
 async def mk(b,birth,state,extra='',when=datetime.datetime(2026,12,3,10),w=375):
     ctx=await b.new_context(viewport={'width':w,'height':812},is_mobile=True,has_touch=True); await ctx.add_init_script(seed(birth,state,extra))
     pg=await ctx.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
-    await pg.clock.install(time=when); await pg.goto('http://localhost:8765/'); await pg.wait_for_timeout(1500); return ctx,pg,errs
+    await pg.clock.install(time=when); await pg.goto(BASE); await pg.wait_for_timeout(1500); return ctx,pg,errs
 NAVGAP="(()=>{const n=document.getElementById('nav').getBoundingClientRect();return Math.round(innerHeight-n.bottom)})()"
 async def main():
     async with async_playwright() as p:
@@ -52,7 +54,7 @@ async def main():
         top=await pg.evaluate("(()=>{const c=document.getElementById('cnt').getBoundingClientRect(),e=document.querySelector('.fam-card').getBoundingClientRect();return Math.round(e.top-c.top)})()")
         ok('F1 Sprung von Home landet bei der Familienkarte', 0<=top<=40, top)
         ok('F2 Keine Häkchen mehr, Schritte als Liste', await pg.evaluate("document.querySelectorAll('.fam-card .readiness-item').length")==0 and await pg.evaluate("document.querySelectorAll('.fam-card .fam-steps li').length")==3)
-        await scan(pg,'fam'); await pg.screenshot(path='/home/claude/tests/f_fam.png')
+        await scan(pg,'fam'); await pg.screenshot(path=out('f_fam.png'))
         await pg.click('.fam-card .icon-btn'); await pg.wait_for_timeout(300); await pg.click('#nb0'); await pg.wait_for_timeout(300)
         ok('F3 Ausgeblendet: auch kein Hinweis auf Home', 'Familientisch' not in await pg.inner_text('#cnt-inner'))
         ok('X2 keine JS-Fehler', not errs, errs); await ctx.close()

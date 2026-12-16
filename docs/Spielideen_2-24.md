@@ -1,6 +1,6 @@
 # Spielideen 2.24 (14.12.2026)
 
-Stand der App ab Cache-Version 36. 75 Ideen, je Phase 12 bis 14. „Kern“ = eine der 4 Ideen mit Bezug zu einem Meilenstein. Der Titel ist die Identität für „ausprobiert“ und „Lieblinge“: Titel nur mit Eintrag in der Umbenennungsliste ändern. „Hanna“ steht für den Namen des Kindes.
+Stand der App ab Cache-Version 36. 75 Ideen, je Phase 12 bis 14. „Kern“ = eine der 4 Ideen mit Bezug zu einem Meilenstein. Der Titel ist die Identität für „ausprobiert“ und „Lieblinge“: Titel nur mit Eintrag in der Umbenennungsliste ändern. Seit Schritt 3 der Vereinfachung (Dezember 2026) stehen Ideen und Umbenennungsliste in `public/spielideen.json`, der Text hier ist nur noch eine Lesefassung. „Hanna“ steht für den Namen des Kindes.
 
 Noch offen: fachliche Durchsicht, besonders Fliegergriff, Becher in der Badewanne, Mit im Lernturm, Hand in Hand laufen.
 

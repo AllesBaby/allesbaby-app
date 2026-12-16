@@ -1,0 +1,589 @@
+{
+ "hinweis": [
+  "Spielideen der App. Gepflegt vom Inhaltsteam, Regeln in docs/ARCHITEKTUR.md (Abschnitt Inhaltsdateien).",
+  "phase: Nummer der Phase in entwicklung.json (0 = Ankommen). kern: true = eine der Kernideen, die auch in der Phasenansicht stehen. cat: Bereich (motorik, sprache, sozial, kognitiv). ms: optional, Text eines Meilensteins, zu dem die Idee passt.",
+  "Der Titel ist die Kennung für „ausprobiert“ und „Lieblinge“. Wer einen Titel ändert, trägt den alten Titel in umbenennungen ein: „alter Titel“: „neuer Titel“. Einträge dort nie löschen."
+ ],
+ "umbenennungen": {
+  "Kissen-Landschaft": "Kissenlandschaft",
+  "Winke-winke": "Winke, winke",
+  "Küchen-Konzert": "Küchenkonzert",
+  "Socken-Handpuppe": "Sockenhandpuppe",
+  "Sofa-Wanderung": "Sofawanderung",
+  "Nachmach-Spiel": "Nachmachspiel",
+  "Ausräum-Dose": "Ausräumdose",
+  "Ball-Kick": "Ball kicken",
+  "Benenn-Spaziergang": "Benennspaziergang",
+  "Bücherei-Besuch": "Besuch in der Bücherei",
+  "Baby-Café-Besuch": "Babytreff",
+  "Fingerfarben-Kunstwerk": "Malen mit Joghurt",
+  "Greifring-Tausch": "Greifringtausch",
+  "Herbst-Basteln": "Herbstbasteln",
+  "Laute-Echo": "Lautecho",
+  "Natur-Texturen erkunden": "Naturschätze",
+  "Selber-Ecke": "Ecke zum Selbermachen",
+  "Spiegel-Hallo": "Hallo im Spiegel",
+  "Teddy-Picknick": "Teddy Picknick",
+  "Teddypicknick": "Teddy Picknick",
+  "Silbenpingpong": "Silben-Ping-Pong",
+  "Schwarzweißkarten": "Schwarz-Weiß-Karten",
+  "Wasserspaß zuhause": "Becher in der Badewanne",
+  "Fingerfarbenkunstwerk": "Malen mit Joghurt",
+  "Naturtexturen erkunden": "Naturschätze",
+  "Besuch im Babycafé": "Babytreff",
+  "Tierstimmen-Buch": "Tierstimmenbuch",
+  "Tuch-Kuckuck": "Kuckuck mit dem Tuch",
+  "Spiegel-Entdeckung": "Hallo im Spiegel"
+ },
+ "ideen": [
+  {
+   "phase": 0,
+   "kern": true,
+   "title": "Bauchzeit auf deiner Brust",
+   "cat": "motorik",
+   "text": "Leg __BABY__ bäuchlings auf deine Brust und sprich dabei. So übt __BABY__, den Kopf zu heben.",
+   "ms": "Hebt kurz den Kopf in Bauchlage"
+  },
+  {
+   "phase": 0,
+   "kern": true,
+   "title": "Gesprächspausen",
+   "cat": "sprache",
+   "text": "Sprich langsam, mach Pausen und gib __BABY__ Zeit zum Antworten.",
+   "ms": "Gurrt & \"erzählt\""
+  },
+  {
+   "phase": 0,
+   "kern": true,
+   "title": "Gesicht an Gesicht",
+   "cat": "sozial",
+   "text": "Halte dein Gesicht etwa 30 Zentimeter entfernt, lächle und warte auf eine Antwort.",
+   "ms": "Erstes soziales Lächeln"
+  },
+  {
+   "phase": 0,
+   "kern": true,
+   "title": "Schwarz-Weiß-Karten",
+   "cat": "kognitiv",
+   "text": "Kontrastreiche Bilder in Blickweite stellen und langsam bewegen.",
+   "ms": "Schaut kontrastreiche Muster aufmerksam an"
+  },
+  {
+   "phase": 0,
+   "kern": false,
+   "title": "Strampeln ohne Windel",
+   "cat": "motorik",
+   "text": "Auf einer warmen Unterlage ein paar Minuten ohne Windel strampeln lassen. Die Beine genießen die Freiheit."
+  },
+  {
+   "phase": 0,
+   "kern": false,
+   "title": "Sanftes Radfahren",
+   "cat": "motorik",
+   "text": "Die Beine im Liegen langsam wie beim Radfahren bewegen. Das tut besonders bei Bauchweh gut."
+  },
+  {
+   "phase": 0,
+   "kern": false,
+   "title": "Wickelgespräche",
+   "cat": "sprache",
+   "text": "Beim Wickeln erzählen, was du gerade tust. Deine Stimme ist das Spannendste im Raum."
+  },
+  {
+   "phase": 0,
+   "kern": false,
+   "title": "Summen auf dem Arm",
+   "cat": "sprache",
+   "text": "Ein Lied summen, während __BABY__ an deiner Brust liegt. Das Brummen ist zu spüren und beruhigt."
+  },
+  {
+   "phase": 0,
+   "kern": false,
+   "title": "Hautkontakt",
+   "cat": "sozial",
+   "text": "Mit nacktem Oberkörper kuscheln, eine Decke darüber. Nähe gibt Sicherheit."
+  },
+  {
+   "phase": 0,
+   "kern": false,
+   "title": "Zunge zeigen",
+   "cat": "sozial",
+   "text": "Langsam die Zunge herausstrecken und abwarten. Manche Babys machen es schon nach."
+  },
+  {
+   "phase": 0,
+   "kern": false,
+   "title": "Rassel im Blick",
+   "cat": "kognitiv",
+   "text": "Eine Rassel langsam von einer Seite zur anderen bewegen. __BABY__ folgt mit den Augen."
+  },
+  {
+   "phase": 0,
+   "kern": false,
+   "title": "Licht und Schatten",
+   "cat": "kognitiv",
+   "text": "Am Fenster gemeinsam Blätter oder einen Vorhang im Wind beobachten."
+  },
+  {
+   "phase": 1,
+   "kern": true,
+   "title": "Greifringtausch",
+   "cat": "motorik",
+   "text": "Biete einen Greifring abwechselnd links und rechts an.",
+   "ms": "Greift gezielt"
+  },
+  {
+   "phase": 1,
+   "kern": true,
+   "title": "Lautecho",
+   "cat": "sprache",
+   "text": "Mach die Laute von __BABY__ nach und warte auf die Antwort. So entsteht ein erstes Gespräch.",
+   "ms": "Quietscht und probiert die eigene Stimme aus"
+  },
+  {
+   "phase": 1,
+   "kern": true,
+   "title": "Hallo im Spiegel",
+   "cat": "sozial",
+   "text": "Gemeinsam vor den Spiegel setzen, winken und Grimassen ziehen.",
+   "ms": "Zeigt Interesse an Spiegelbildern"
+  },
+  {
+   "phase": 1,
+   "kern": true,
+   "title": "Fühlkorb",
+   "cat": "kognitiv",
+   "text": "Ein Korb mit sicheren Alltagsdingen: Holzlöffel, Waschlappen, Becher.",
+   "ms": "Untersucht Dinge mit Mund und Händen"
+  },
+  {
+   "phase": 1,
+   "kern": false,
+   "title": "Drehen mit Hilfe",
+   "cat": "motorik",
+   "text": "Ein Spielzeug seitlich hinlegen, sodass __BABY__ sich zum Greifen dreht. Mit der Hand an der Hüfte sanft helfen."
+  },
+  {
+   "phase": 1,
+   "kern": false,
+   "title": "Fliegergriff",
+   "cat": "motorik",
+   "text": "Bäuchlings auf deinem Unterarm langsam durch die Wohnung fliegen, den Kopf gut gestützt. Tolle neue Perspektive!"
+  },
+  {
+   "phase": 1,
+   "kern": false,
+   "title": "Sockenhandpuppe",
+   "cat": "sprache",
+   "text": "Eine Socke wird zur Figur, die mit verstellter Stimme erzählt und kitzelt."
+  },
+  {
+   "phase": 1,
+   "kern": false,
+   "title": "Rundgang durch die Wohnung",
+   "cat": "sprache",
+   "text": "Auf dem Arm durch die Wohnung gehen und benennen, was ihr seht: Lampe, Fenster, Blume."
+  },
+  {
+   "phase": 1,
+   "kern": false,
+   "title": "Kommt ein Mäuschen",
+   "cat": "sozial",
+   "text": "Mit den Fingern den Arm hinaufkrabbeln und vor dem Kitzeln kurz warten. Die Vorfreude ist das Beste."
+  },
+  {
+   "phase": 1,
+   "kern": false,
+   "title": "Babytreff",
+   "cat": "sozial",
+   "text": "Ein Babycafé oder eine Krabbelgruppe besuchen. Babys schauen einander mit großem Interesse an."
+  },
+  {
+   "phase": 1,
+   "kern": false,
+   "title": "Seifenblasen",
+   "cat": "kognitiv",
+   "text": "Langsam Seifenblasen pusten. __BABY__ folgt ihnen mit den Augen und greift danach."
+  },
+  {
+   "phase": 1,
+   "kern": false,
+   "title": "Knistertuch",
+   "cat": "kognitiv",
+   "text": "Ein Knistertuch zum Greifen und Hören. Jede Bewegung macht ein neues Geräusch."
+  },
+  {
+   "phase": 2,
+   "kern": true,
+   "title": "Kissenlandschaft",
+   "cat": "motorik",
+   "text": "Ein paar Kissen am Boden zum Drüberrobben. Das Lieblingsspielzeug ans Ziel legen.",
+   "ms": "Robbt oder krabbelt"
+  },
+  {
+   "phase": 2,
+   "kern": true,
+   "title": "Silben-Ping-Pong",
+   "cat": "sprache",
+   "text": "Plappert __BABY__ „da-da“, antworte „da-da!“ und warte.",
+   "ms": "Plappert lange Silbenketten („ba-ba-ba“, „da-da-da“)"
+  },
+  {
+   "phase": 2,
+   "kern": true,
+   "title": "Winke, winke",
+   "cat": "sozial",
+   "text": "Beim Abschied immer winken und „tschüss“ sagen. Das Nachahmen kommt nach ein paar Wochen.",
+   "ms": "Winkt \"tschüss\""
+  },
+  {
+   "phase": 2,
+   "kern": true,
+   "title": "Kuckuck mit dem Tuch",
+   "cat": "kognitiv",
+   "text": "Tuch über dein Gesicht: „Wo bin ich?“, und wieder weg. Zeigt: Was weg ist, kommt zurück.",
+   "ms": "Spielt „Kuckuck“ aktiv mit"
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Ball rollen",
+   "cat": "motorik",
+   "text": "Einen weichen Ball langsam zurollen und zurückrollen lassen."
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Deckentunnel",
+   "cat": "motorik",
+   "text": "Eine Decke über zwei Stühle legen. Durch den Tunnel zu robben macht mutig."
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Fühlbuch",
+   "cat": "sprache",
+   "text": "Ein Fühlbuch gemeinsam anschauen und benennen, was ihr spürt: weich, rau, glatt."
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Besuch in der Bücherei",
+   "cat": "sprache",
+   "text": "Viele Büchereien haben eine Kinderecke mit Bilderbüchern und Vorlesestunden, oft kostenlos."
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Hin und her geben",
+   "cat": "sozial",
+   "text": "Ein Spielzeug geben, zurückbekommen und „danke“ sagen. So beginnt das Teilen."
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Mit am Tisch",
+   "cat": "sozial",
+   "text": "Beim Essen mit am Tisch sitzen, mit Löffel und Becher zum Spielen. Dabeisein macht stolz."
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Becher in der Badewanne",
+   "cat": "kognitiv",
+   "text": "Becher füllen und ausgießen. Immer mit einer Hand dabei bleiben."
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Zusammen malen",
+   "cat": "kognitiv",
+   "text": "Papier und Fingerfarben in eine Klarsichtfolie geben, gut verschließen und __BABY__ das erste Bild malen lassen. Ganz ohne Kleckern."
+  },
+  {
+   "phase": 2,
+   "kern": false,
+   "title": "Küchenkonzert",
+   "cat": "kognitiv",
+   "text": "Töpfe und Holzlöffel werden zum Schlagzeug. Laut und leise ausprobieren."
+  },
+  {
+   "phase": 3,
+   "kern": true,
+   "title": "Sofawanderung",
+   "cat": "motorik",
+   "text": "Spielzeug am Sofa verteilen, damit __BABY__ daran entlanglaufen kann.",
+   "ms": "Läuft an Möbeln entlang"
+  },
+  {
+   "phase": 3,
+   "kern": true,
+   "title": "Benennspaziergang",
+   "cat": "sprache",
+   "text": "Zeig und benenne beim Spaziergang, was ihr seht: Hund, Auto, Baum.",
+   "ms": "Versteht bekannte Wörter wie „Ball“ oder „Flasche“"
+  },
+  {
+   "phase": 3,
+   "kern": true,
+   "title": "Nachmachspiel",
+   "cat": "sozial",
+   "text": "Klatschen, Kopf schütteln, winken: Du machst vor, dein Kind macht nach.",
+   "ms": "Ahmt Gesten nach"
+  },
+  {
+   "phase": 3,
+   "kern": true,
+   "title": "Ausräumdose",
+   "cat": "kognitiv",
+   "text": "Eine Dose mit großen Holzklötzen zum Ausräumen und Wiedereinräumen.",
+   "ms": "Legt Gegenstände in einen Behälter und nimmt sie wieder heraus"
+  },
+  {
+   "phase": 3,
+   "kern": false,
+   "title": "Kissenberg",
+   "cat": "motorik",
+   "text": "Kissen und Decken zu einem kleinen Berg stapeln und hinaufklettern, mit dir direkt daneben."
+  },
+  {
+   "phase": 3,
+   "kern": false,
+   "title": "Hand in Hand laufen",
+   "cat": "motorik",
+   "text": "__BABY__ an beiden Händen halten und ein paar Schritte gemeinsam gehen. Barfuß ist der Boden am besten zu spüren."
+  },
+  {
+   "phase": 3,
+   "kern": false,
+   "title": "Wo ist die Nase?",
+   "cat": "sprache",
+   "text": "Nase, Ohren und Bauch zeigen und benennen, erst bei dir, dann bei __BABY__."
+  },
+  {
+   "phase": 3,
+   "kern": false,
+   "title": "Lieblingsbuch",
+   "cat": "sprache",
+   "text": "Dasselbe Buch immer wieder anschauen. Wiederholung hilft beim Verstehen."
+  },
+  {
+   "phase": 3,
+   "kern": false,
+   "title": "Fangen auf allen vieren",
+   "cat": "sozial",
+   "text": "Hinterherkrabbeln und sich fangen lassen. Gemeinsames Lachen verbindet."
+  },
+  {
+   "phase": 3,
+   "kern": false,
+   "title": "Teddy liebhaben",
+   "cat": "sozial",
+   "text": "Den Teddy umarmen, streicheln und ins Bett legen. __BABY__ schaut zu und macht bald mit."
+  },
+  {
+   "phase": 3,
+   "kern": false,
+   "title": "Naturschätze",
+   "cat": "kognitiv",
+   "text": "Draußen Blätter, Rinde und Moos ertasten. Kleine Dinge danach wieder weglegen."
+  },
+  {
+   "phase": 3,
+   "kern": false,
+   "title": "Malen mit Joghurt",
+   "cat": "kognitiv",
+   "text": "Naturjoghurt auf einem Tablett verteilen und mit den Fingern malen. Probieren ist erlaubt."
+  },
+  {
+   "phase": 4,
+   "kern": true,
+   "title": "Schiebewagen",
+   "cat": "motorik",
+   "text": "Einen stabilen Karton mit Büchern beschweren und schieben lassen.",
+   "ms": "Schiebt oder zieht Spielzeug beim Gehen"
+  },
+  {
+   "phase": 4,
+   "kern": true,
+   "title": "Tierstimmenbuch",
+   "cat": "sprache",
+   "text": "Tiere im Buch zeigen und die Geräusche gemeinsam machen.",
+   "ms": "Ahmt Tiergeräusche nach („wau“, „muh“)"
+  },
+  {
+   "phase": 4,
+   "kern": true,
+   "title": "Kleine Helfer",
+   "cat": "sozial",
+   "text": "Socken in den Wäschekorb, Löffel auf den Tisch: kleine Aufgaben machen stolz.",
+   "ms": "Ahmt Hausarbeit nach (Fegen, Wischen, Kochen)"
+  },
+  {
+   "phase": 4,
+   "kern": true,
+   "title": "Turmbau",
+   "cat": "kognitiv",
+   "text": "Becher oder weiche Bausteine stapeln, und mit Begeisterung umwerfen lassen.",
+   "ms": "Stapelt 2 bis 3 Würfel"
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Tanzen",
+   "cat": "motorik",
+   "text": "Musik an und gemeinsam wippen, drehen und stampfen."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Hindernisparcours",
+   "cat": "motorik",
+   "text": "Kissen, Decke und Karton: drüber, drunter, durch."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Das ist der Daumen",
+   "cat": "sprache",
+   "text": "Das Fingerspiel mit den Fingern zählen. Reime mit Bewegung bleiben gut im Kopf."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Was ist da?",
+   "cat": "sprache",
+   "text": "Sagt __BABY__ „Da!“ und zeigt auf etwas, benenne es: „Da ist ein Bagger.“ So wird aus dem Zeigen bald ein Wort."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Telefonieren",
+   "cat": "sprache",
+   "text": "Mit einem Bauklotz telefonieren: „Hallo, wer ist da?“ Dann den Hörer weitergeben."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Puppe baden",
+   "cat": "sozial",
+   "text": "Eine Puppe in einer Schüssel baden, abtrocknen und anziehen."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Mit im Lernturm",
+   "cat": "sozial",
+   "text": "Im Lernturm steht __BABY__ sicher auf Höhe der Arbeitsplatte, ist beim Kochen dabei und hat alles im Blick. Gemüse waschen macht stolz."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Auf dem Spielplatz",
+   "cat": "sozial",
+   "text": "Andere Kinder beobachten. Zusammen spielen kommt später, das Zuschauen ist schon wichtig."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Farben sortieren",
+   "cat": "kognitiv",
+   "text": "Socken oder große Bauklötze nach Farben in Schüsseln sortieren."
+  },
+  {
+   "phase": 4,
+   "kern": false,
+   "title": "Sandkasten",
+   "cat": "kognitiv",
+   "text": "Eimer mit Sand füllen, ausleeren und wieder von vorne beginnen."
+  },
+  {
+   "phase": 5,
+   "kern": true,
+   "title": "Ball kicken",
+   "cat": "motorik",
+   "text": "Einen großen, weichen Ball hin und her kicken.",
+   "ms": "Rennt und kickt einen Ball"
+  },
+  {
+   "phase": 5,
+   "kern": true,
+   "title": "Was machen wir gerade?",
+   "cat": "sprache",
+   "text": "Begleite den Alltag mit kurzen Sätzen: „Jetzt waschen wir die Hände.“",
+   "ms": "Lernt fast täglich neue Wörter dazu"
+  },
+  {
+   "phase": 5,
+   "kern": true,
+   "title": "Ecke zum Selbermachen",
+   "cat": "sozial",
+   "text": "Lass __BABY__ Kleinigkeiten selbst machen: Schuhe holen, Becher halten.",
+   "ms": "Möchte vieles selbst machen („selber!“)"
+  },
+  {
+   "phase": 5,
+   "kern": true,
+   "title": "Teddy Picknick",
+   "cat": "kognitiv",
+   "text": "Teddy füttern, Tee einschenken, zudecken. Fantasie in Aktion.",
+   "ms": "Spielt mit mehreren Spielsachen zusammen (zum Beispiel Essen auf dem Teller)"
+  },
+  {
+   "phase": 5,
+   "kern": false,
+   "title": "Froschhüpfen",
+   "cat": "motorik",
+   "text": "Gemeinsam in die Hocke gehen und wie Frösche hüpfen."
+  },
+  {
+   "phase": 5,
+   "kern": false,
+   "title": "Balancieren",
+   "cat": "motorik",
+   "text": "An der Hand über ein Seil am Boden oder einen Bordstein balancieren."
+  },
+  {
+   "phase": 5,
+   "kern": false,
+   "title": "Was macht der Hund?",
+   "cat": "sprache",
+   "text": "Im Bilderbuch fragen, was passiert, und Zeit für die Antwort lassen."
+  },
+  {
+   "phase": 5,
+   "kern": false,
+   "title": "Lied mit Lücke",
+   "cat": "sprache",
+   "text": "Ein bekanntes Lied singen und das letzte Wort weglassen. __BABY__ ergänzt es."
+  },
+  {
+   "phase": 5,
+   "kern": false,
+   "title": "Kochen spielen",
+   "cat": "sozial",
+   "text": "Mit Töpfen und Löffeln Essen kochen und es dir servieren."
+  },
+  {
+   "phase": 5,
+   "kern": false,
+   "title": "Aufräumlied",
+   "cat": "sozial",
+   "text": "Mit einem Lied gemeinsam das Spielzeug in die Kiste räumen."
+  },
+  {
+   "phase": 5,
+   "kern": false,
+   "title": "Steckspiel aus Karton",
+   "cat": "kognitiv",
+   "text": "Schlitze in einen Kartondeckel schneiden und große Bierdeckel hineinstecken."
+  },
+  {
+   "phase": 5,
+   "kern": false,
+   "title": "Malen mit Wachsmalern",
+   "cat": "kognitiv",
+   "text": "Dicke Wachsmalstifte und ein großes Blatt Papier, am besten auf dem Boden."
+  }
+ ]
+}

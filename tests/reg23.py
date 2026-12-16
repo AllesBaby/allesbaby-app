@@ -1,10 +1,12 @@
 import asyncio,json,datetime,re
 from playwright.async_api import async_playwright
 # Regression 2.29: geöffnetes Rezept mit Hinweisen, Familientipp, Zeiten, Startseite
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from helfer import BASE, PUBLIC, out
 R=[]
 def ok(n,c,i=''): R.append(('PASS' if c else 'FAIL',n,i))
-PG=json.load(open('/home/claude/repo/public/prep_guide.json'))
-REZ=json.load(open('/home/claude/repo/public/rezepte.json'))
+PG=json.load(open(str(PUBLIC/'prep_guide.json')))
+REZ=json.load(open(str(PUBLIC/'rezepte.json')))
 ALL={f['id']:True for f in PG['baseFoods']}
 NOW=datetime.datetime(2026,12,15,10)
 def seed(birth,state):
@@ -15,7 +17,7 @@ async def main():
         st={'beikostReady':True,'momentsInit':True,'safetyAck':True,'bdayCeleb':True,'momentsNotify':False,'beikost':{'tried':ALL,'reactions':{}}}
         ctx=await b.new_context(viewport={'width':360,'height':780},is_mobile=True,has_touch=True); await ctx.add_init_script(seed('2025-06-01',st))
         pg=await ctx.new_page(); errs=[]; pg.on('pageerror',lambda e:errs.append(str(e)[:200]))
-        await pg.clock.install(time=NOW); await pg.goto('http://localhost:8765/'); await pg.wait_for_timeout(1500)
+        await pg.clock.install(time=NOW); await pg.goto(BASE); await pg.wait_for_timeout(1500)
         await pg.click('#nb2'); await pg.wait_for_timeout(300)
         await pg.click('.bk-hub-tab:has-text("Rezepte")'); await pg.wait_for_timeout(400)
         ids=await pg.evaluate("[...document.querySelectorAll('#bk-recipe-list .rec-card')].map(e=>e.id.slice(4))")

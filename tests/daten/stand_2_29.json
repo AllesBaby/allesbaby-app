@@ -1,0 +1,245 @@
+{
+ "beschreibung": "Gespeicherter Stand einer Familie mit Version 2.29, alle Bereiche mit Beispieldaten befüllt. Nicht ändern, sonst prüft der Datentest nichts mehr.",
+ "localStorage": {
+  "babyName": "Hanna",
+  "birthDate": "2025-12-01",
+  "dueDate": "2025-12-05",
+  "beikostStartDate": "2026-06-15",
+  "babyPronoun": "sie",
+  "h_init": "2025-12-10T10:00:00.000Z",
+  "h_statsConsent": "no",
+  "h_statsConsentAt": "2026-11-01T10:00:00.000Z",
+  "h_avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==",
+  "h_lastBackup": "2026-11-20T10:00:00.000Z",
+  "h_backupSnooze": "2026-12-01T10:00:00.000Z",
+  "outfitLocationCache": "{\"lat\": 52.52, \"lon\": 13.405, \"name\": \"Berlin\", \"savedAt\": 1734200000000}",
+  "h_s": {
+   "notes": [
+    {
+     "text": "Erster Zahn oben links gesehen",
+     "date": "02.11.2026",
+     "id": 1730540000000
+    },
+    {
+     "text": "Mag Kürbis lieber warm",
+     "date": "20.11.2026",
+     "id": 1732100000000
+    }
+   ],
+   "ms": {
+    "4-0": true,
+    "4-1": true,
+    "8-0": true,
+    "26-2": true
+   },
+   "msDate": {
+    "4-0": "2026-01-02",
+    "26-2": "2026-06-20"
+   },
+   "naps": [
+    {
+     "start": "2026-12-14T09:10:00.000Z",
+     "end": "2026-12-14T10:05:00.000Z",
+     "type": "nap"
+    },
+    {
+     "start": "2026-12-14T19:00:00.000Z",
+     "end": "2026-12-15T05:30:00.000Z",
+     "type": "night"
+    }
+   ],
+   "activeNap": {
+    "start": "2026-12-15T08:40:00.000Z",
+    "type": "nap"
+   },
+   "evRanks": {},
+   "ideaTried": {
+    "Kissenlandschaft": "2026-11-02",
+    "Küchenkonzert": "2026-11-10",
+    "Winke-winke": "2026-10-01"
+   },
+   "ideaFav": {
+    "Küchenkonzert": true
+   },
+   "icalUrl": "",
+   "icalEvents": [],
+   "icalImport": {
+    "status": "idle",
+    "detail": "",
+    "count": 0,
+    "fetchedAt": null
+   },
+   "teething": {
+    "teeth": {
+     "ul-a": {
+      "status": "present",
+      "date": "2026-11-02"
+     },
+     "ul-b": {
+      "status": "teething",
+      "date": null
+     }
+    }
+   },
+   "profileWeight": [
+    {
+     "val": 7.4,
+     "date": "01.09.2026"
+    },
+    {
+     "val": 8.9,
+     "date": "01.12.2026"
+    }
+   ],
+   "profileHeight": [
+    {
+     "val": 71,
+     "date": "01.09.2026"
+    },
+    {
+     "val": 76,
+     "date": "01.12.2026"
+    }
+   ],
+   "deletedLocalEvents": [],
+   "sleepDaily": [
+    {
+     "date": "2026-12-13",
+     "napCount": 2,
+     "totalMin": 150,
+     "typicalStart": "09:15"
+    }
+   ],
+   "beikost": {
+    "tried": {
+     "apfel": "2026-06-15",
+     "banane": "2026-06-18",
+     "avocado": "2026-06-22",
+     "amaranth": "2026-07-01"
+    },
+    "reactions": {
+     "avocado": {
+      "note": "Leichter Ausschlag am Mund",
+      "date": "2026-06-22"
+     }
+    }
+   },
+   "beikostCollapsed": {
+    "gemuese": true,
+    "obst": false,
+    "getreide": false,
+    "proteine": true,
+    "fette-wuerzen": false
+   },
+   "beikostCustom": [
+    {
+     "id": "custom-pastinakenchips",
+     "name": "Pastinakenchips",
+     "category": "gemuese",
+     "minAgeMonths": 10,
+     "custom": true
+    }
+   ],
+   "beikostAgeOverride": {
+    "ananas": true
+   },
+   "beikostAddMsg": null,
+   "beikostHubTab": "recipes",
+   "beikostRecipeSearchOpen": false,
+   "beikostRecipeQuery": "",
+   "beikostRecipeFilter": "all",
+   "recipesCooked": {
+    "apfelmark-waffeln": "2026-12-01",
+    "bratapfel-kleinkind": "2026-12-10"
+   },
+   "recipeBook": {
+    "bratapfel-kleinkind": "2026-12-10T18:00:00.000Z"
+   },
+   "recipeExpanded": {},
+   "homeHidden": [
+    "outfit"
+   ],
+   "feedings": [
+    {
+     "id": 1734240000000,
+     "ts": "2026-12-15T06:00:00.000Z",
+     "type": "breast",
+     "ml": null
+    },
+    {
+     "id": 1734250000000,
+     "ts": "2026-12-15T09:30:00.000Z",
+     "type": "bottle",
+     "ml": 180
+    }
+   ],
+   "prepNotes": {
+    "apfel": "Gedünstet und püriert am liebsten"
+   },
+   "beikostSigns": {
+    "sitzen": true,
+    "interesse": true
+   },
+   "beikostReady": true,
+   "recipePrefs": {
+    "ageOn": true,
+    "diet": "vegetarisch",
+    "avoid": [
+     "nuesse"
+    ]
+   },
+   "rfHintClosed": true,
+   "bkStartOpen": false,
+   "bkStartHidden": true,
+   "seasonHidden": {
+    "weihnachten": 2025
+   },
+   "moments": {
+    "first-spoon": {
+     "date": "2026-06-15",
+     "seen": true,
+     "food": "Apfel"
+    },
+    "first-tooth": {
+     "date": "2026-11-02",
+     "seen": false,
+     "tooth": "Oben links"
+    }
+   },
+   "momentsInit": true,
+   "momentsNotify": false,
+   "momentsLastPopup": "2026-11-02",
+   "memoriesSeen": true,
+   "portionAdults": 3,
+   "roomTemp": {
+    "drinnen": 20,
+    "schlafen": 18
+   },
+   "safetyAck": true,
+   "famSteps": {
+    "abend": true,
+    "mittag": false
+   },
+   "famHidden": false,
+   "famRulesAck": true,
+   "bdayCeleb": true,
+   "vorsorge": {
+    "u6": {
+     "done": "2026-12-01",
+     "fragen": [
+      "Wie viel Milch noch?"
+     ]
+    },
+    "u7": {
+     "termin": "2027-06-10T09:30"
+    }
+   },
+   "kitaStart": "2027-01-11",
+   "kitaCheck": {
+    "0": true,
+    "3": false
+   },
+   "footCm": 12.5
+  }
+ }
+}
